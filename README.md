@@ -1,0 +1,124 @@
+<!-- Profile README for github.com/aijacob. Lives in a public repo named exactly "aijacob". -->
+
+<h1 align="center">Athul Iyju Jacob</h1>
+
+<p align="center">
+  Marketer who ships code. I build open-source tools for marketers, founders and Claude Code users.<br/>
+  Managing Director, <a href="https://oldport.ae">Old Port Solutions</a> · Dubai, UAE
+</p>
+
+<p align="center">
+  <a href="https://athuliyjujacob.com"><img src="https://img.shields.io/badge/Website-athuliyjujacob.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://oldport.ae"><img src="https://img.shields.io/badge/Old%20Port-oldport.ae-0B3D91?style=for-the-badge&logo=anchor&logoColor=white" alt="Old Port"/></a>
+  <a href="mailto:aijacob@oldport.ae"><img src="https://img.shields.io/badge/Email-aijacob%40oldport.ae-D14836?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/athuliyjujacob"><img src="https://img.shields.io/badge/LinkedIn-athuliyjujacob-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.behance.net/athuliyju05"><img src="https://img.shields.io/badge/Behance-athuliyju05-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
+  <a href="https://instagram.com/athuliyjujacob"><img src="https://img.shields.io/badge/Instagram-@athuliyjujacob-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aijacob&style=flat-square&color=0B3D91&label=Profile+views" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/aijacob?style=flat-square&logo=github&label=Followers&color=111111" alt="Followers"/>
+  <img src="https://img.shields.io/badge/Open%20source%20tools-26-2EA043?style=flat-square" alt="Open source tools"/>
+  <img src="https://img.shields.io/badge/Websites%20shipped-100%2B-8957E5?style=flat-square" alt="Websites shipped"/>
+  <img src="https://img.shields.io/badge/AI%20certified-Dubai%20Future%20Foundation-F2A900?style=flat-square" alt="AI certified"/>
+</p>
+
+---
+
+### About me
+
+- 6+ years in marketing across e-commerce, EdTech, healthcare, B2B and tech
+- Performance marketing, Meta ads, analytics, brand strategy and web builds
+- Background in animation and graphic design, so the tools I ship are meant to look good too
+- Founder of Old Port Design LLP, MD of Old Port Solutions LLC, co-founder of Gaatly
+- Featured in Gulf Magazine and Indian Express for branding work
+- Independent researcher on LLMs, brand visibility in AI answers, and digital wellbeing
+
+---
+
+### Tools for Claude Code and AI agents
+
+| Repo | What it does |
+|---|---|
+| [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch |
+| [optrix](https://github.com/aijacob/optrix) | Twelve least-privilege Claude Code helpers with a guard written in code |
+| [receipts](https://github.com/aijacob/receipts) | Makes coding agents show proof before they claim "done" |
+| [handoff](https://github.com/aijacob/handoff) | Restores your coding agent's context after /clear, compaction or a closed session |
+| [slopguard](https://github.com/aijacob/slopguard) | Stops hallucinated package installs (slopsquatting guard) |
+| [bilge](https://github.com/aijacob/bilge) | Dead code and unused dependency remover |
+| [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs |
+| [agentpulse](https://github.com/aijacob/agentpulse) | Self-hosted observability for AI agents and LLM apps |
+| [unslop-kit](https://github.com/aijacob/unslop-kit) | 28 free Claude Code skills that find and fix AI-looking UI and copy |
+
+### Tools for marketers
+
+| Repo | What it does |
+|---|---|
+| [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok |
+| [citable](https://github.com/aijacob/citable) | GEO audit: will AI answers cite your site? |
+| [unbot](https://github.com/aijacob/unbot) | Finds and removes the tells of AI-written prose |
+| [onbrand](https://github.com/aijacob/onbrand) | Brand voice checker |
+| [pagelift](https://github.com/aijacob/pagelift) | Landing page CRO audit |
+| [signalflag](https://github.com/aijacob/signalflag) | Audits Meta, GA4, GTM and TikTok tracking on live sites |
+| [hoistline](https://github.com/aijacob/hoistline) | Social link preview checker |
+| [offing](https://github.com/aijacob/offing) | Competitor change monitor |
+| [dhad](https://github.com/aijacob/dhad) | Arabic and RTL website checker |
+
+### Launch and ship
+
+| Repo | What it does |
+|---|---|
+| [golive](https://github.com/aijacob/golive) | One command that scores your site for launch day: go or no-go, with fixes |
+| [figurehead](https://github.com/aijacob/figurehead) | Launch readiness audit for GitHub repos |
+| [preflight](https://github.com/aijacob/preflight) | Pre-launch security audit for AI-built apps |
+| [wakebook](https://github.com/aijacob/wakebook) | Git history to changelog, release notes and launch posts |
+| [berthpass](https://github.com/aijacob/berthpass) | Self-hosted OTP verification (email, WhatsApp, SMS) |
+
+### Self-hosted apps
+
+| Repo | What it does |
+|---|---|
+| [hollr](https://github.com/aijacob/hollr) | Omnichannel support desk in one binary: live chat, email, WhatsApp, Instagram, Arabic built in |
+| [marsad](https://github.com/aijacob/marsad) | Marsad (مرصد): a live globe of earthquakes, storms, ships, aircraft and satellites, in English and Arabic |
+| [wheelhouse](https://github.com/aijacob/wheelhouse) | Remote control between laptop and phone, both ways, encrypted end to end |
+
+---
+
+### Stack
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress"/>
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white" alt="Elementor"/>
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce"/>
+  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"/>
+  <img src="https://img.shields.io/badge/Meta%20Ads-0467DF?style=flat-square&logo=meta&logoColor=white" alt="Meta Ads"/>
+  <img src="https://img.shields.io/badge/Hostinger-673DE6?style=flat-square&logo=hostinger&logoColor=white" alt="Hostinger"/>
+</p>
+
+---
+
+### GitHub stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aijacob&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aijacob&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=aijacob&hide_border=true&theme=transparent" alt="Contribution streak"/>
+</p>
+
+---
+
+<p align="center"><sub>Building in Dubai. Say hi at aijacob@oldport.ae</sub></p>
