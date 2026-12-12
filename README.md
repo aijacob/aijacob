@@ -41,51 +41,53 @@
 
 <!-- Tool tables below are rebuilt daily by .github/workflows/update-readme.yml. Edit profile.config.json, not this block. -->
 <!-- TOOLS:START -->
-### Tools for Claude Code and AI agents
-
-| Repo | What it does |
-|---|---|
-| [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch |
-| [optrix](https://github.com/aijacob/optrix) | Twelve least-privilege Claude Code helpers with a guard written in code |
-| [receipts](https://github.com/aijacob/receipts) | Makes coding agents show proof before they claim "done" |
-| [handoff](https://github.com/aijacob/handoff) | Restores your coding agent's context after /clear, compaction or a closed session |
-| [slopguard](https://github.com/aijacob/slopguard) | Stops hallucinated package installs (slopsquatting guard) |
-| [bilge](https://github.com/aijacob/bilge) | Removes dead files, exports and dependencies only when your build and tests prove it's safe |
-| [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs |
-| [agentpulse](https://github.com/aijacob/agentpulse) | Self-hosted observability for AI agents and LLM apps |
-| [unslop-kit](https://github.com/aijacob/unslop-kit) | 28 free Claude Code skills that find and fix AI-looking UI and copy |
 
 ### Tools for marketers
 
-| Repo | What it does |
-|---|---|
-| [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit |
-| [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? |
-| [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice |
-| [onbrand](https://github.com/aijacob/onbrand) | Learns how your brand writes and keeps every draft on it |
-| [pagelift](https://github.com/aijacob/pagelift) | Finds out why your landing page isn't converting, with fixes |
-| [signalflag](https://github.com/aijacob/signalflag) | Audits Meta, GA4, GTM and TikTok tracking on live sites |
-| [hoistline](https://github.com/aijacob/hoistline) | Checks your link previews as every real crawler sees them |
-| [offing](https://github.com/aijacob/offing) | Watches competitor pricing, headlines, offers, CTAs and pixels |
-| [dhad](https://github.com/aijacob/dhad) | Finds what breaks Arabic websites and fixes what it safely can |
+| Repo | What it does | Stars |
+|---|---|---|
+| [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice | ★ 5 |
+| [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit | ★ 3 |
+| [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? | ★ 3 |
+| [pagelift](https://github.com/aijacob/pagelift) | Finds out why your landing page isn't converting, with fixes | ★ 2 |
+| [dhad](https://github.com/aijacob/dhad) | Finds what breaks Arabic websites and fixes what it safely can | ★ 1 |
+| [hoistline](https://github.com/aijacob/hoistline) | Checks your link previews as every real crawler sees them | ★ 1 |
+| [offing](https://github.com/aijacob/offing) | Watches competitor pricing, headlines, offers, CTAs and pixels | ★ 1 |
+| [onbrand](https://github.com/aijacob/onbrand) | Learns how your brand writes and keeps every draft on it | ★ 1 |
+| [signalflag](https://github.com/aijacob/signalflag) | Audits Meta, GA4, GTM and TikTok tracking on live sites | ★ 1 |
+
+### Tools for Claude Code and AI agents
+
+| Repo | What it does | Stars |
+|---|---|---|
+| [agentpulse](https://github.com/aijacob/agentpulse) | Self-hosted observability for AI agents and LLM apps | ★ 3 |
+| [unslop-kit](https://github.com/aijacob/unslop-kit) | 28 free Claude Code skills that find and fix AI-looking UI and copy | ★ 3 |
+| [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch | ★ 2 |
+| [bilge](https://github.com/aijacob/bilge) | Removes dead files, exports and dependencies only when your build and tests prove it's safe | ★ 1 |
+| [handoff](https://github.com/aijacob/handoff) | Restores your coding agent's context after /clear, compaction or a closed session | ★ 1 |
+| [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs | ★ 1 |
+| [optrix](https://github.com/aijacob/optrix) | Twelve least-privilege Claude Code helpers with a guard written in code | ★ 1 |
+| [receipts](https://github.com/aijacob/receipts) | Makes coding agents show proof before they claim "done" | ★ 1 |
+| [slopguard](https://github.com/aijacob/slopguard) | Stops hallucinated package installs (slopsquatting guard) | ★ 1 |
 
 ### Launch and ship
 
-| Repo | What it does |
-|---|---|
-| [golive](https://github.com/aijacob/golive) | One command that scores your site for launch day: go or no-go, with fixes |
-| [figurehead](https://github.com/aijacob/figurehead) | Launch readiness audit for GitHub repos: README, metadata, community files, releases and CI |
-| [preflight](https://github.com/aijacob/preflight) | Pre-launch security audit for AI-built apps |
-| [wakebook](https://github.com/aijacob/wakebook) | Turns git history into a changelog, release notes and launch posts |
-| [berthpass](https://github.com/aijacob/berthpass) | Self-hosted OTP by email, WhatsApp and SMS, with SDKs and WordPress and Shopify plugins |
+| Repo | What it does | Stars |
+|---|---|---|
+| [berthpass](https://github.com/aijacob/berthpass) | Self-hosted OTP by email, WhatsApp and SMS, with SDKs and WordPress and Shopify plugins | ★ 2 |
+| [golive](https://github.com/aijacob/golive) | One command that scores your site for launch day: go or no-go, with fixes | ★ 2 |
+| [preflight](https://github.com/aijacob/preflight) | Pre-launch security audit for AI-built apps | ★ 2 |
+| [figurehead](https://github.com/aijacob/figurehead) | Launch readiness audit for GitHub repos: README, metadata, community files, releases and CI | ★ 1 |
+| [wakebook](https://github.com/aijacob/wakebook) | Turns git history into a changelog, release notes and launch posts | ★ 1 |
 
 ### Self-hosted apps
 
-| Repo | What it does |
-|---|---|
-| [hollr](https://github.com/aijacob/hollr) | Omnichannel support desk in one binary: live chat, email, WhatsApp, Instagram, Arabic built in |
-| [marsad](https://github.com/aijacob/marsad) | Marsad (مرصد): a live globe of earthquakes, storms, ships, aircraft and satellites, in English and Arabic |
-| [wheelhouse](https://github.com/aijacob/wheelhouse) | Remote control between laptop and phone, both ways, encrypted end to end |
+| Repo | What it does | Stars |
+|---|---|---|
+| [marsad](https://github.com/aijacob/marsad) | Marsad (مرصد): a live globe of earthquakes, storms, ships, aircraft and satellites, in English and Arabic | ★ 2 |
+| [hollr](https://github.com/aijacob/hollr) | Omnichannel support desk in one binary: live chat, email, WhatsApp, Instagram, Arabic built in | ★ 1 |
+| [wheelhouse](https://github.com/aijacob/wheelhouse) | Remote control between laptop and phone, both ways, encrypted end to end | ★ 1 |
+
 <!-- TOOLS:END -->
 
 ---
