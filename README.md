@@ -39,9 +39,9 @@
 ### Featured
 
 <p align="center">
-  <a href="https://github.com/aijacob/unbot"><img src="https://opengraph.githubassets.com/1/aijacob/unbot" alt="unbot" width="32%"/></a>
-  <a href="https://github.com/aijacob/citable"><img src="https://opengraph.githubassets.com/1/aijacob/citable" alt="citable" width="32%"/></a>
-  <a href="https://github.com/aijacob/adproof"><img src="https://opengraph.githubassets.com/1/aijacob/adproof" alt="adproof" width="32%"/></a>
+  <a href="https://github.com/aijacob/unbot"><img src="https://repository-images.githubusercontent.com/1488539920/f08703ca-e130-4ed0-9ca3-1760cf1f815b" alt="unbot" width="32%"/></a>
+  <a href="https://github.com/aijacob/citable"><img src="https://repository-images.githubusercontent.com/1488441944/091ba95d-9063-49e1-a1ed-a41f04f1e98d" alt="citable" width="32%"/></a>
+  <a href="https://github.com/aijacob/adproof"><img src="https://repository-images.githubusercontent.com/1491200282/f77ca1db-3675-430a-88da-814cac242177" alt="adproof" width="32%"/></a>
 </p>
 
 ---
