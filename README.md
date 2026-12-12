@@ -46,7 +46,7 @@
 | [receipts](https://github.com/aijacob/receipts) | Makes coding agents show proof before they claim "done" |
 | [handoff](https://github.com/aijacob/handoff) | Restores your coding agent's context after /clear, compaction or a closed session |
 | [slopguard](https://github.com/aijacob/slopguard) | Stops hallucinated package installs (slopsquatting guard) |
-| [bilge](https://github.com/aijacob/bilge) | Dead code and unused dependency remover |
+| [bilge](https://github.com/aijacob/bilge) | Removes dead files, exports and dependencies only when your build and tests prove it's safe |
 | [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs |
 | [agentpulse](https://github.com/aijacob/agentpulse) | Self-hosted observability for AI agents and LLM apps |
 | [unslop-kit](https://github.com/aijacob/unslop-kit) | 28 free Claude Code skills that find and fix AI-looking UI and copy |
@@ -55,25 +55,25 @@
 
 | Repo | What it does |
 |---|---|
-| [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok |
-| [citable](https://github.com/aijacob/citable) | GEO audit: will AI answers cite your site? |
-| [unbot](https://github.com/aijacob/unbot) | Finds and removes the tells of AI-written prose |
-| [onbrand](https://github.com/aijacob/onbrand) | Brand voice checker |
-| [pagelift](https://github.com/aijacob/pagelift) | Landing page CRO audit |
+| [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit |
+| [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? |
+| [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice |
+| [onbrand](https://github.com/aijacob/onbrand) | Learns how your brand writes and keeps every draft on it |
+| [pagelift](https://github.com/aijacob/pagelift) | Finds out why your landing page isn't converting, with fixes |
 | [signalflag](https://github.com/aijacob/signalflag) | Audits Meta, GA4, GTM and TikTok tracking on live sites |
-| [hoistline](https://github.com/aijacob/hoistline) | Social link preview checker |
-| [offing](https://github.com/aijacob/offing) | Competitor change monitor |
-| [dhad](https://github.com/aijacob/dhad) | Arabic and RTL website checker |
+| [hoistline](https://github.com/aijacob/hoistline) | Checks your link previews as every real crawler sees them |
+| [offing](https://github.com/aijacob/offing) | Watches competitor pricing, headlines, offers, CTAs and pixels |
+| [dhad](https://github.com/aijacob/dhad) | Finds what breaks Arabic websites and fixes what it safely can |
 
 ### Launch and ship
 
 | Repo | What it does |
 |---|---|
 | [golive](https://github.com/aijacob/golive) | One command that scores your site for launch day: go or no-go, with fixes |
-| [figurehead](https://github.com/aijacob/figurehead) | Launch readiness audit for GitHub repos |
+| [figurehead](https://github.com/aijacob/figurehead) | Launch readiness audit for GitHub repos: README, metadata, community files, releases and CI |
 | [preflight](https://github.com/aijacob/preflight) | Pre-launch security audit for AI-built apps |
-| [wakebook](https://github.com/aijacob/wakebook) | Git history to changelog, release notes and launch posts |
-| [berthpass](https://github.com/aijacob/berthpass) | Self-hosted OTP verification (email, WhatsApp, SMS) |
+| [wakebook](https://github.com/aijacob/wakebook) | Turns git history into a changelog, release notes and launch posts |
+| [berthpass](https://github.com/aijacob/berthpass) | Self-hosted OTP by email, WhatsApp and SMS, with SDKs and WordPress and Shopify plugins |
 
 ### Self-hosted apps
 
