@@ -1,10 +1,7 @@
 <!-- Profile README for github.com/aijacob. Lives in a public repo named exactly "aijacob". -->
 
-<h1 align="center">Athul Iyju Jacob</h1>
-
 <p align="center">
-  Marketer who ships code. I build open-source tools for marketers, founders and Claude Code users.<br/>
-  Managing Director, <a href="https://oldport.ae">Old Port Solutions</a> · Dubai, UAE
+  <img src="assets/header.png" alt="Athul Iyju Jacob. Marketer who ships code. Open-source tools for marketers and Claude Code users. MD, Old Port Solutions, Dubai." width="100%"/>
 </p>
 
 <p align="center">
@@ -36,6 +33,16 @@
 - Founder of Old Port Design LLP, MD of Old Port Solutions LLC, co-founder of Gaatly
 - Featured in Gulf Magazine and Indian Express for branding work
 - Independent researcher on LLMs, brand visibility in AI answers, and digital wellbeing
+
+---
+
+### Featured
+
+<p align="center">
+  <a href="https://github.com/aijacob/unbot"><img src="https://opengraph.githubassets.com/1/aijacob/unbot" alt="unbot" width="32%"/></a>
+  <a href="https://github.com/aijacob/citable"><img src="https://opengraph.githubassets.com/1/aijacob/citable" alt="citable" width="32%"/></a>
+  <a href="https://github.com/aijacob/adproof"><img src="https://opengraph.githubassets.com/1/aijacob/adproof" alt="adproof" width="32%"/></a>
+</p>
 
 ---
 
