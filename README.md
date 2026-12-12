@@ -119,7 +119,7 @@
 ### GitHub stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aijacob&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aijacob&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aijacob&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
 </p>
 <p>
