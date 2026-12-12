@@ -1,0 +1,46 @@
+name: Update profile README
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # daily, 06:17 Dubai time
+  workflow_dispatch: # run it anytime from the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - profile.config.json
+      - .github/scripts/build-readme.mjs
+      - .github/workflows/update-readme.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Rebuild tool tables
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/build-readme.mjs
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "README already up to date."
+            exit 0
+          fi
+          git config user.name "Athul Iyju Jacob"
+          git config user.email "aijacob@oldport.ae"
+          git add README.md
+          git commit -m "Update tool list in profile README"
+          git push

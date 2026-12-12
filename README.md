@@ -19,7 +19,9 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=aijacob&style=flat-square&color=0B3D91&label=Profile+views" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/aijacob?style=flat-square&logo=github&label=Followers&color=111111" alt="Followers"/>
+  <!-- COUNT:START -->
   <img src="https://img.shields.io/badge/Open%20source%20tools-26-2EA043?style=flat-square" alt="Open source tools"/>
+  <!-- COUNT:END -->
   <img src="https://img.shields.io/badge/Websites%20shipped-100%2B-8957E5?style=flat-square" alt="Websites shipped"/>
   <img src="https://img.shields.io/badge/AI%20certified-Dubai%20Future%20Foundation-F2A900?style=flat-square" alt="AI certified"/>
 </p>
@@ -37,6 +39,8 @@
 
 ---
 
+<!-- Tool tables below are rebuilt daily by .github/workflows/update-readme.yml. Edit profile.config.json, not this block. -->
+<!-- TOOLS:START -->
 ### Tools for Claude Code and AI agents
 
 | Repo | What it does |
@@ -82,6 +86,7 @@
 | [hollr](https://github.com/aijacob/hollr) | Omnichannel support desk in one binary: live chat, email, WhatsApp, Instagram, Arabic built in |
 | [marsad](https://github.com/aijacob/marsad) | Marsad (مرصد): a live globe of earthquakes, storms, ships, aircraft and satellites, in English and Arabic |
 | [wheelhouse](https://github.com/aijacob/wheelhouse) | Remote control between laptop and phone, both ways, encrypted end to end |
+<!-- TOOLS:END -->
 
 ---
 

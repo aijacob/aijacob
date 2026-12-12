@@ -1,0 +1,59 @@
+{
+  "user": "aijacob",
+  "exclude": ["aijacob"],
+  "categories": [
+    {
+      "id": "marketers",
+      "title": "Tools for marketers",
+      "topics": ["marketing", "seo", "geo", "aeo", "ads", "facebook-ads", "cro", "conversion-rate-optimization", "copywriting", "brand-voice", "marketing-analytics", "content-marketing", "growth", "tracking", "competitive-intelligence", "open-graph", "link-preview", "rtl", "arabic"]
+    },
+    {
+      "id": "agents",
+      "title": "Tools for Claude Code and AI agents",
+      "topics": ["claude-code", "claude-skill", "agent-skills", "ai-agents", "coding-agent", "multi-agent", "mcp", "llm", "agents"]
+    },
+    {
+      "id": "launch",
+      "title": "Launch and ship",
+      "topics": ["launch", "changelog", "release-notes", "semver", "security", "devops", "deployment", "community-health", "developer-tools"]
+    },
+    {
+      "id": "apps",
+      "title": "Self-hosted apps",
+      "topics": ["self-hosted", "app", "webapp", "electron", "android", "ios", "game", "helpdesk"]
+    },
+    {
+      "id": "more",
+      "title": "More tools",
+      "topics": []
+    }
+  ],
+  "overrides": {
+    "sigil": { "category": "agents", "description": "Agent teams for Claude Code that prove their work, with receipts, review and a kill switch" },
+    "optrix": { "category": "agents", "description": "Twelve least-privilege Claude Code helpers with a guard written in code" },
+    "receipts": { "category": "agents", "description": "Makes coding agents show proof before they claim \"done\"" },
+    "handoff": { "category": "agents", "description": "Restores your coding agent's context after /clear, compaction or a closed session" },
+    "slopguard": { "category": "agents", "description": "Stops hallucinated package installs (slopsquatting guard)" },
+    "bilge": { "category": "agents", "description": "Removes dead files, exports and dependencies only when your build and tests prove it's safe" },
+    "nemesis": { "category": "agents", "description": "AI security agent: scans, verifies and fixes findings as tested PRs" },
+    "agentpulse": { "category": "agents", "description": "Self-hosted observability for AI agents and LLM apps" },
+    "unslop-kit": { "category": "agents", "description": "28 free Claude Code skills that find and fix AI-looking UI and copy" },
+    "adproof": { "category": "marketers", "description": "Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit" },
+    "citable": { "category": "marketers", "description": "GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site?" },
+    "unbot": { "category": "marketers", "description": "Scores writing 0 to 100 for AI tells and rewrites it in your voice" },
+    "onbrand": { "category": "marketers", "description": "Learns how your brand writes and keeps every draft on it" },
+    "pagelift": { "category": "marketers", "description": "Finds out why your landing page isn't converting, with fixes" },
+    "signalflag": { "category": "marketers", "description": "Audits Meta, GA4, GTM and TikTok tracking on live sites" },
+    "hoistline": { "category": "marketers", "description": "Checks your link previews as every real crawler sees them" },
+    "offing": { "category": "marketers", "description": "Watches competitor pricing, headlines, offers, CTAs and pixels" },
+    "dhad": { "category": "marketers", "description": "Finds what breaks Arabic websites and fixes what it safely can" },
+    "golive": { "category": "launch", "description": "One command that scores your site for launch day: go or no-go, with fixes" },
+    "figurehead": { "category": "launch", "description": "Launch readiness audit for GitHub repos: README, metadata, community files, releases and CI" },
+    "preflight": { "category": "launch", "description": "Pre-launch security audit for AI-built apps" },
+    "wakebook": { "category": "launch", "description": "Turns git history into a changelog, release notes and launch posts" },
+    "berthpass": { "category": "launch", "description": "Self-hosted OTP by email, WhatsApp and SMS, with SDKs and WordPress and Shopify plugins" },
+    "hollr": { "category": "apps", "description": "Omnichannel support desk in one binary: live chat, email, WhatsApp, Instagram, Arabic built in" },
+    "marsad": { "category": "apps", "description": "Marsad (مرصد): a live globe of earthquakes, storms, ships, aircraft and satellites, in English and Arabic" },
+    "wheelhouse": { "category": "apps", "description": "Remote control between laptop and phone, both ways, encrypted end to end" }
+  }
+}
