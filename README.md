@@ -17,7 +17,7 @@
   <img src="https://komarev.com/ghpvc/?username=aijacob&style=flat-square&color=0B3D91&label=Profile+views" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/aijacob?style=flat-square&logo=github&label=Followers&color=111111" alt="Followers"/>
   <!-- COUNT:START -->
-  <img src="https://img.shields.io/badge/Open%20source%20tools-26-2EA043?style=flat-square" alt="Open source tools"/>
+  <img src="https://img.shields.io/badge/Open%20source%20tools-28-2EA043?style=flat-square" alt="Open source tools"/>
   <!-- COUNT:END -->
   <img src="https://img.shields.io/badge/Websites%20shipped-100%2B-8957E5?style=flat-square" alt="Websites shipped"/>
   <img src="https://img.shields.io/badge/AI%20certified-Dubai%20Future%20Foundation-F2A900?style=flat-square" alt="AI certified"/>
@@ -70,6 +70,7 @@
 | [agentpulse](https://github.com/aijacob/agentpulse) | Self-hosted observability for AI agents and LLM apps | ★ 3 |
 | [unslop-kit](https://github.com/aijacob/unslop-kit) | 28 free Claude Code skills that find and fix AI-looking UI and copy | ★ 3 |
 | [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch | ★ 2 |
+| [baseload](https://github.com/aijacob/baseload) | Know what every agent session costs before you type a word. Token budgets for CLAUDE.md, AGENTS.md, Cursor rules and... | ★ 1 |
 | [bilge](https://github.com/aijacob/bilge) | Removes dead files, exports and dependencies only when your build and tests prove it's safe | ★ 1 |
 | [handoff](https://github.com/aijacob/handoff) | Restores your coding agent's context after /clear, compaction or a closed session | ★ 1 |
 | [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs | ★ 1 |
@@ -84,6 +85,7 @@
 | [berthpass](https://github.com/aijacob/berthpass) | Self-hosted OTP by email, WhatsApp and SMS, with SDKs and WordPress and Shopify plugins | ★ 2 |
 | [golive](https://github.com/aijacob/golive) | One command that scores your site for launch day: go or no-go, with fixes | ★ 2 |
 | [preflight](https://github.com/aijacob/preflight) | Pre-launch security audit for AI-built apps | ★ 2 |
+| [crowsnest](https://github.com/aijacob/crowsnest) | Safe-by-design web security hygiene scanner with verifiable evidence, compliance mapping, and SARIF/HTML/CSV/JUnit... | ★ 1 |
 | [figurehead](https://github.com/aijacob/figurehead) | Launch readiness audit for GitHub repos: README, metadata, community files, releases and CI | ★ 1 |
 | [wakebook](https://github.com/aijacob/wakebook) | Turns git history into a changelog, release notes and launch posts | ★ 1 |
 
