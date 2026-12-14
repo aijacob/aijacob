@@ -17,7 +17,7 @@
   <img src="https://komarev.com/ghpvc/?username=aijacob&style=flat-square&color=0B3D91&label=Profile+views" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/aijacob?style=flat-square&logo=github&label=Followers&color=111111" alt="Followers"/>
   <!-- COUNT:START -->
-  <img src="https://img.shields.io/badge/Open%20source%20tools-28-2EA043?style=flat-square" alt="Open source tools"/>
+  <img src="https://img.shields.io/badge/Open%20source%20tools-29-2EA043?style=flat-square" alt="Open source tools"/>
   <!-- COUNT:END -->
   <img src="https://img.shields.io/badge/Websites%20shipped-100%2B-8957E5?style=flat-square" alt="Websites shipped"/>
   <img src="https://img.shields.io/badge/AI%20certified-Dubai%20Future%20Foundation-F2A900?style=flat-square" alt="AI certified"/>
@@ -54,8 +54,8 @@
 | Repo | What it does | Stars |
 |---|---|---|
 | [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice | ★ 5 |
-| [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit | ★ 3 |
-| [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? | ★ 3 |
+| [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? | ★ 4 |
+| [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit | ★ 2 |
 | [pagelift](https://github.com/aijacob/pagelift) | Finds out why your landing page isn't converting, with fixes | ★ 2 |
 | [dhad](https://github.com/aijacob/dhad) | Finds what breaks Arabic websites and fixes what it safely can | ★ 1 |
 | [hoistline](https://github.com/aijacob/hoistline) | Checks your link previews as every real crawler sees them | ★ 1 |
@@ -77,6 +77,7 @@
 | [optrix](https://github.com/aijacob/optrix) | Twelve least-privilege Claude Code helpers with a guard written in code | ★ 1 |
 | [receipts](https://github.com/aijacob/receipts) | Makes coding agents show proof before they claim "done" | ★ 1 |
 | [slopguard](https://github.com/aijacob/slopguard) | Stops hallucinated package installs (slopsquatting guard) | ★ 1 |
+| [vesyra](https://github.com/aijacob/vesyra) | Virtual Execution, Security & Yield Routing Assistant. The frugal, secure control plane for coding agents (Claude Code... | ★ 1 |
 
 ### Launch and ship
 
