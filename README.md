@@ -68,12 +68,12 @@
 | Repo | What it does | Stars |
 |---|---|---|
 | [agentpulse](https://github.com/aijacob/agentpulse) | Self-hosted observability for AI agents and LLM apps | ★ 3 |
+| [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs | ★ 3 |
 | [unslop-kit](https://github.com/aijacob/unslop-kit) | 28 free Claude Code skills that find and fix AI-looking UI and copy | ★ 3 |
 | [ada](https://github.com/aijacob/ada) | ADA (Adaptive Digital Ally): a multi-agent companion with living light-figure avatars, a cortex, memory and a full... | ★ 2 |
 | [baseload](https://github.com/aijacob/baseload) | Know what every agent session costs before you type a word. Token budgets for CLAUDE.md, AGENTS.md, Cursor rules and... | ★ 2 |
 | [bilge](https://github.com/aijacob/bilge) | Removes dead files, exports and dependencies only when your build and tests prove it's safe | ★ 2 |
 | [handoff](https://github.com/aijacob/handoff) | Restores your coding agent's context after /clear, compaction or a closed session | ★ 2 |
-| [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs | ★ 2 |
 | [optrix](https://github.com/aijacob/optrix) | Twelve least-privilege Claude Code helpers with a guard written in code | ★ 2 |
 | [receipts](https://github.com/aijacob/receipts) | Makes coding agents show proof before they claim "done" | ★ 2 |
 | [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch | ★ 2 |
