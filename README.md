@@ -17,7 +17,7 @@
   <img src="https://komarev.com/ghpvc/?username=aijacob&style=flat-square&color=0B3D91&label=Profile+views" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/aijacob?style=flat-square&logo=github&label=Followers&color=111111" alt="Followers"/>
   <!-- COUNT:START -->
-  <img src="https://img.shields.io/badge/Open%20source%20tools-30-2EA043?style=flat-square" alt="Open source tools"/>
+  <img src="https://img.shields.io/badge/Open%20source%20tools-31-2EA043?style=flat-square" alt="Open source tools"/>
   <!-- COUNT:END -->
   <img src="https://img.shields.io/badge/Websites%20shipped-100%2B-8957E5?style=flat-square" alt="Websites shipped"/>
   <img src="https://img.shields.io/badge/AI%20certified-Dubai%20Future%20Foundation-F2A900?style=flat-square" alt="AI certified"/>
@@ -85,7 +85,7 @@
 | Repo | What it does | Stars |
 |---|---|---|
 | [berthpass](https://github.com/aijacob/berthpass) | Self-hosted OTP by email, WhatsApp and SMS, with SDKs and WordPress and Shopify plugins | ★ 3 |
-| [crowsnest](https://github.com/aijacob/crowsnest) | Safe-by-design web security hygiene scanner with verifiable evidence, compliance mapping, and SARIF/HTML/CSV/JUnit... | ★ 2 |
+| [crowsnest](https://github.com/aijacob/crowsnest) | Safe-by-design web security hygiene scanner with verifiable evidence, compliance mapping, and SARIF/HTML/CSV/JUnit... | ★ 3 |
 | [figurehead](https://github.com/aijacob/figurehead) | Launch readiness audit for GitHub repos: README, metadata, community files, releases and CI | ★ 2 |
 | [golive](https://github.com/aijacob/golive) | One command that scores your site for launch day: go or no-go, with fixes | ★ 2 |
 | [preflight](https://github.com/aijacob/preflight) | Pre-launch security audit for AI-built apps | ★ 2 |
@@ -98,6 +98,12 @@
 | [hollr](https://github.com/aijacob/hollr) | Omnichannel support desk in one binary: live chat, email, WhatsApp, Instagram, Arabic built in | ★ 2 |
 | [marsad](https://github.com/aijacob/marsad) | Marsad (مرصد): a live globe of earthquakes, storms, ships, aircraft and satellites, in English and Arabic | ★ 2 |
 | [wheelhouse](https://github.com/aijacob/wheelhouse) | Remote control between laptop and phone, both ways, encrypted end to end | ★ 2 |
+
+### More tools
+
+| Repo | What it does | Stars |
+|---|---|---|
+| [flexit](https://github.com/aijacob/flexit) | Turn any project into a launch video with voiceover, music, subtitles and every social format. CLI, agent skill and... |  |
 
 <!-- TOOLS:END -->
 
