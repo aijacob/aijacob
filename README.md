@@ -103,7 +103,7 @@
 
 | Repo | What it does | Stars |
 |---|---|---|
-| [flexit](https://github.com/aijacob/flexit) | Turn any project into a launch video with voiceover, music, subtitles and every social format. CLI, agent skill and... |  |
+| [flexit](https://github.com/aijacob/flexit) | Turn any project into a launch video with voiceover, music, subtitles and every social format. CLI, agent skill and... | ★ 2 |
 
 <!-- TOOLS:END -->
 
