@@ -17,7 +17,7 @@
   <img src="https://komarev.com/ghpvc/?username=aijacob&style=flat-square&color=0B3D91&label=Profile+views" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/aijacob?style=flat-square&logo=github&label=Followers&color=111111" alt="Followers"/>
   <!-- COUNT:START -->
-  <img src="https://img.shields.io/badge/Open%20source%20tools-31-2EA043?style=flat-square" alt="Open source tools"/>
+  <img src="https://img.shields.io/badge/Open%20source%20tools-32-2EA043?style=flat-square" alt="Open source tools"/>
   <!-- COUNT:END -->
   <img src="https://img.shields.io/badge/Websites%20shipped-100%2B-8957E5?style=flat-square" alt="Websites shipped"/>
   <img src="https://img.shields.io/badge/AI%20certified-Dubai%20Future%20Foundation-F2A900?style=flat-square" alt="AI certified"/>
@@ -79,6 +79,7 @@
 | [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch | ★ 2 |
 | [slopguard](https://github.com/aijacob/slopguard) | Stops hallucinated package installs (slopsquatting guard) | ★ 2 |
 | [vesyra](https://github.com/aijacob/vesyra) | Virtual Execution, Security & Yield Routing Assistant. The frugal, secure control plane for coding agents (Claude Code... | ★ 2 |
+| [tokenpulse](https://github.com/aijacob/tokenpulse) | Real limits and token counts for Claude, ChatGPT, Gemini, Grok, Claude Code and Codex. Pace, peak hours and alerts... | ★ 1 |
 
 ### Launch and ship
 
