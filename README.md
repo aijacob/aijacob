@@ -53,8 +53,8 @@
 
 | Repo | What it does | Stars |
 |---|---|---|
-| [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice | ★ 5 |
-| [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? | ★ 4 |
+| [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice | ★ 6 |
+| [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? | ★ 5 |
 | [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit | ★ 3 |
 | [dhad](https://github.com/aijacob/dhad) | Finds what breaks Arabic websites and fixes what it safely can | ★ 2 |
 | [hoistline](https://github.com/aijacob/hoistline) | Checks your link previews as every real crawler sees them | ★ 2 |
@@ -67,28 +67,28 @@
 
 | Repo | What it does | Stars |
 |---|---|---|
-| [agentpulse](https://github.com/aijacob/agentpulse) | Self-hosted observability for AI agents and LLM apps | ★ 3 |
+| [agentpulse](https://github.com/aijacob/agentpulse) | Self-hosted observability for AI agents and LLM apps | ★ 4 |
+| [unslop-kit](https://github.com/aijacob/unslop-kit) | 28 free Claude Code skills that find and fix AI-looking UI and copy | ★ 4 |
+| [ada](https://github.com/aijacob/ada) | ADA (Adaptive Digital Ally): a multi-agent companion with living light-figure avatars, a cortex, memory and a full... | ★ 3 |
 | [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs | ★ 3 |
-| [unslop-kit](https://github.com/aijacob/unslop-kit) | 28 free Claude Code skills that find and fix AI-looking UI and copy | ★ 3 |
-| [ada](https://github.com/aijacob/ada) | ADA (Adaptive Digital Ally): a multi-agent companion with living light-figure avatars, a cortex, memory and a full... | ★ 2 |
+| [optrix](https://github.com/aijacob/optrix) | Twelve least-privilege Claude Code helpers with a guard written in code | ★ 3 |
 | [baseload](https://github.com/aijacob/baseload) | Know what every agent session costs before you type a word. Token budgets for CLAUDE.md, AGENTS.md, Cursor rules and... | ★ 2 |
 | [bilge](https://github.com/aijacob/bilge) | Removes dead files, exports and dependencies only when your build and tests prove it's safe | ★ 2 |
 | [handoff](https://github.com/aijacob/handoff) | Restores your coding agent's context after /clear, compaction or a closed session | ★ 2 |
-| [optrix](https://github.com/aijacob/optrix) | Twelve least-privilege Claude Code helpers with a guard written in code | ★ 2 |
 | [receipts](https://github.com/aijacob/receipts) | Makes coding agents show proof before they claim "done" | ★ 2 |
 | [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch | ★ 2 |
 | [slopguard](https://github.com/aijacob/slopguard) | Stops hallucinated package installs (slopsquatting guard) | ★ 2 |
+| [tokenpulse](https://github.com/aijacob/tokenpulse) | Real limits and token counts for Claude, ChatGPT, Gemini, Grok, Claude Code and Codex. Pace, peak hours and alerts... | ★ 2 |
 | [vesyra](https://github.com/aijacob/vesyra) | Virtual Execution, Security & Yield Routing Assistant. The frugal, secure control plane for coding agents (Claude Code... | ★ 2 |
-| [tokenpulse](https://github.com/aijacob/tokenpulse) | Real limits and token counts for Claude, ChatGPT, Gemini, Grok, Claude Code and Codex. Pace, peak hours and alerts... | ★ 1 |
 
 ### Launch and ship
 
 | Repo | What it does | Stars |
 |---|---|---|
+| [crowsnest](https://github.com/aijacob/crowsnest) | Safe-by-design web security hygiene scanner with verifiable evidence, compliance mapping, and SARIF/HTML/CSV/JUnit... | ★ 4 |
 | [berthpass](https://github.com/aijacob/berthpass) | Self-hosted OTP by email, WhatsApp and SMS, with SDKs and WordPress and Shopify plugins | ★ 3 |
-| [crowsnest](https://github.com/aijacob/crowsnest) | Safe-by-design web security hygiene scanner with verifiable evidence, compliance mapping, and SARIF/HTML/CSV/JUnit... | ★ 3 |
+| [golive](https://github.com/aijacob/golive) | One command that scores your site for launch day: go or no-go, with fixes | ★ 3 |
 | [figurehead](https://github.com/aijacob/figurehead) | Launch readiness audit for GitHub repos: README, metadata, community files, releases and CI | ★ 2 |
-| [golive](https://github.com/aijacob/golive) | One command that scores your site for launch day: go or no-go, with fixes | ★ 2 |
 | [preflight](https://github.com/aijacob/preflight) | Pre-launch security audit for AI-built apps | ★ 2 |
 | [wakebook](https://github.com/aijacob/wakebook) | Turns git history into a changelog, release notes and launch posts | ★ 2 |
 
@@ -104,7 +104,7 @@
 
 | Repo | What it does | Stars |
 |---|---|---|
-| [flexit](https://github.com/aijacob/flexit) | Turn any project into a launch video with voiceover, music, subtitles and every social format. CLI, agent skill and... | ★ 2 |
+| [flexit](https://github.com/aijacob/flexit) | Turn any project into a launch video with voiceover, music, subtitles and every social format. CLI, agent skill and... | ★ 3 |
 
 <!-- TOOLS:END -->
 
