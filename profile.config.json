@@ -5,6 +5,7 @@
     {
       "id": "marketers",
       "title": "Tools for marketers",
+      "open": true,
       "topics": ["marketing", "seo", "geo", "aeo", "ads", "facebook-ads", "cro", "conversion-rate-optimization", "copywriting", "brand-voice", "marketing-analytics", "content-marketing", "growth", "tracking", "competitive-intelligence", "open-graph", "link-preview", "rtl", "arabic"]
     },
     {
@@ -29,6 +30,13 @@
     }
   ],
   "overrides": {
+    "primetime": { "category": "marketers", "description": "Self-hosted social media autopilot: 13 platforms, posts at each account's own peak hours" },
+    "ada": { "category": "agents", "description": "A multi-agent companion made of light, with long-term memory, voice and an offline mode" },
+    "baseload": { "category": "agents", "description": "Shows what every agent session costs before you type, and fails PRs that go over budget" },
+    "tokenpulse": { "category": "agents", "description": "Real limits and token counts for Claude, ChatGPT, Gemini, Grok, Claude Code and Codex" },
+    "vesyra": { "category": "agents", "description": "Control plane for coding agents on desktop and phone: metered tokens, approved actions" },
+    "flexit": { "category": "launch", "description": "Turns any project into a launch video with voiceover, music, subtitles and every social format" },
+    "crowsnest": { "category": "launch", "description": "Web security hygiene scanner that backs every finding with reproducible evidence" },
     "sigil": { "category": "agents", "description": "Agent teams for Claude Code that prove their work, with receipts, review and a kill switch" },
     "optrix": { "category": "agents", "description": "Twelve least-privilege Claude Code helpers with a guard written in code" },
     "receipts": { "category": "agents", "description": "Makes coding agents show proof before they claim \"done\"" },

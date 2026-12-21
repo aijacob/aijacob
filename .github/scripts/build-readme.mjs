@@ -76,7 +76,10 @@ for (const cat of config.categories) {
   const list = groups.get(cat.id);
   if (!list.length) continue;
   list.sort((x, y) => (y.stargazers_count - x.stargazers_count) || x.name.localeCompare(y.name));
-  sections.push(`### ${cat.title}\n\n${table(list)}`);
+  const noun = list.length === 1 ? "repo" : "repos";
+  sections.push(
+    `<details${cat.open ? " open" : ""}>\n<summary><b>${cat.title}</b> (${list.length} ${noun})</summary>\n\n${table(list)}\n\n</details>`
+  );
 }
 
 const count = repos.length;
