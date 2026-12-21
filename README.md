@@ -106,8 +106,8 @@
 | [offing](https://github.com/aijacob/offing) | Watches competitor pricing, headlines, offers, CTAs and pixels | ★ 2 |
 | [onbrand](https://github.com/aijacob/onbrand) | Learns how your brand writes and keeps every draft on it | ★ 2 |
 | [pagelift](https://github.com/aijacob/pagelift) | Finds out why your landing page isn't converting, with fixes | ★ 2 |
+| [primetime](https://github.com/aijacob/primetime) | Self-hosted social media autopilot: 13 platforms, posts at each account's own peak hours | ★ 2 |
 | [signalflag](https://github.com/aijacob/signalflag) | Audits Meta, GA4, GTM and TikTok tracking on live sites | ★ 2 |
-| [primetime](https://github.com/aijacob/primetime) | Self-hosted social media autopilot: 13 platforms, posts at each account's own peak hours |  |
 
 </details>
 
@@ -121,13 +121,13 @@
 | [ada](https://github.com/aijacob/ada) | A multi-agent companion made of light, with long-term memory, voice and an offline mode | ★ 3 |
 | [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs | ★ 3 |
 | [optrix](https://github.com/aijacob/optrix) | Twelve least-privilege Claude Code helpers with a guard written in code | ★ 3 |
+| [tokenpulse](https://github.com/aijacob/tokenpulse) | Real limits and token counts for Claude, ChatGPT, Gemini, Grok, Claude Code and Codex | ★ 3 |
 | [baseload](https://github.com/aijacob/baseload) | Shows what every agent session costs before you type, and fails PRs that go over budget | ★ 2 |
 | [bilge](https://github.com/aijacob/bilge) | Removes dead files, exports and dependencies only when your build and tests prove it's safe | ★ 2 |
 | [handoff](https://github.com/aijacob/handoff) | Restores your coding agent's context after /clear, compaction or a closed session | ★ 2 |
 | [receipts](https://github.com/aijacob/receipts) | Makes coding agents show proof before they claim "done" | ★ 2 |
 | [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch | ★ 2 |
 | [slopguard](https://github.com/aijacob/slopguard) | Stops hallucinated package installs (slopsquatting guard) | ★ 2 |
-| [tokenpulse](https://github.com/aijacob/tokenpulse) | Real limits and token counts for Claude, ChatGPT, Gemini, Grok, Claude Code and Codex | ★ 2 |
 | [vesyra](https://github.com/aijacob/vesyra) | Control plane for coding agents on desktop and phone: metered tokens, approved actions | ★ 2 |
 
 </details>
