@@ -17,7 +17,7 @@
   <img src="https://komarev.com/ghpvc/?username=aijacob&style=flat-square&color=0B3D91&label=Profile+views" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/aijacob?style=flat-square&logo=github&label=Followers&color=111111" alt="Followers"/>
   <!-- COUNT:START -->
-  <img src="https://img.shields.io/badge/Open%20source%20tools-34-2EA043?style=flat-square" alt="Open source tools"/>
+  <img src="https://img.shields.io/badge/Open%20source%20tools-35-2EA043?style=flat-square" alt="Open source tools"/>
   <!-- COUNT:END -->
   <img src="https://img.shields.io/badge/Websites%20shipped-100%2B-8957E5?style=flat-square" alt="Websites shipped"/>
   <img src="https://img.shields.io/badge/AI%20certified-Dubai%20Future%20Foundation-F2A900?style=flat-square" alt="AI certified"/>
@@ -94,7 +94,7 @@
 <!-- TOOLS:START -->
 
 <details open>
-<summary><b>Tools for marketers</b> (11 repos)</summary>
+<summary><b>Tools for marketers</b> (12 repos)</summary>
 
 | Repo | What it does | Stars |
 |---|---|---|
@@ -108,6 +108,7 @@
 | [pagelift](https://github.com/aijacob/pagelift) | Finds out why your landing page isn't converting, with fixes | ★ 2 |
 | [primetime](https://github.com/aijacob/primetime) | Self-hosted social media autopilot: 13 platforms, posts at each account's own peak hours | ★ 2 |
 | [signalflag](https://github.com/aijacob/signalflag) | Audits Meta, GA4, GTM and TikTok tracking on live sites | ★ 2 |
+| [adrizz](https://github.com/aijacob/adrizz) | Ten ad styles your coding agent can draw entirely in code, in 35 languages. No image model, no API key | ★ 1 |
 | [doesitclick](https://github.com/aijacob/doesitclick) | Press every button, load every page, see what breaks. Real-browser checks for web pages as an agent skill, CLI and... | ★ 1 |
 
 </details>
