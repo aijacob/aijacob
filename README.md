@@ -17,7 +17,7 @@
   <img src="https://komarev.com/ghpvc/?username=aijacob&style=flat-square&color=0B3D91&label=Profile+views" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/aijacob?style=flat-square&logo=github&label=Followers&color=111111" alt="Followers"/>
   <!-- COUNT:START -->
-  <img src="https://img.shields.io/badge/Open%20source%20tools-35-2EA043?style=flat-square" alt="Open source tools"/>
+  <img src="https://img.shields.io/badge/Open%20source%20tools-37-2EA043?style=flat-square" alt="Open source tools"/>
   <!-- COUNT:END -->
   <img src="https://img.shields.io/badge/Websites%20shipped-100%2B-8957E5?style=flat-square" alt="Websites shipped"/>
   <img src="https://img.shields.io/badge/AI%20certified-Dubai%20Future%20Foundation-F2A900?style=flat-square" alt="AI certified"/>
@@ -98,7 +98,7 @@
 
 | Repo | What it does | Stars |
 |---|---|---|
-| [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice | ★ 6 |
+| [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice | ★ 7 |
 | [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? | ★ 5 |
 | [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit | ★ 3 |
 | [dhad](https://github.com/aijacob/dhad) | Finds what breaks Arabic websites and fixes what it safely can | ★ 2 |
@@ -114,7 +114,7 @@
 </details>
 
 <details>
-<summary><b>Tools for Claude Code and AI agents</b> (13 repos)</summary>
+<summary><b>Tools for Claude Code and AI agents</b> (14 repos)</summary>
 
 | Repo | What it does | Stars |
 |---|---|---|
@@ -131,6 +131,7 @@
 | [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch | ★ 2 |
 | [slopguard](https://github.com/aijacob/slopguard) | Stops hallucinated package installs (slopsquatting guard) | ★ 2 |
 | [vesyra](https://github.com/aijacob/vesyra) | Control plane for coding agents on desktop and phone: metered tokens, approved actions | ★ 2 |
+| [spillcheck](https://github.com/aijacob/spillcheck) | See what your file is secretly giving away before you send it. Finds tracked changes, hidden sheets, text under black... | ★ 1 |
 
 </details>
 
@@ -157,6 +158,15 @@
 | [hollr](https://github.com/aijacob/hollr) | Omnichannel support desk in one binary: live chat, email, WhatsApp, Instagram, Arabic built in | ★ 3 |
 | [marsad](https://github.com/aijacob/marsad) | Marsad (مرصد): a live globe of earthquakes, storms, ships, aircraft and satellites, in English and Arabic | ★ 2 |
 | [wheelhouse](https://github.com/aijacob/wheelhouse) | Remote control between laptop and phone, both ways, encrypted end to end | ★ 2 |
+
+</details>
+
+<details>
+<summary><b>More tools</b> (1 repo)</summary>
+
+| Repo | What it does | Stars |
+|---|---|---|
+| [ai-marketing-116-countries](https://github.com/aijacob/ai-marketing-116-countries) | Replication files: who uses AI for marketing, country by country. Data tables, code and analysis plan for 116... | ★ 1 |
 
 </details>
 
