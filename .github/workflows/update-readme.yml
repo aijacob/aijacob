@@ -9,6 +9,7 @@ on:
     paths:
       - profile.config.json
       - .github/scripts/build-readme.mjs
+      - .github/scripts/build-stats.mjs
       - .github/workflows/update-readme.yml
 
 permissions:
@@ -33,14 +34,20 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node .github/scripts/build-readme.mjs
 
+      - name: Redraw stats cards
+        continue-on-error: true # keep the last good cards if the API is down
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/build-stats.mjs
+
       - name: Commit if changed
         run: |
-          if git diff --quiet README.md; then
+          git add README.md assets/stats.svg assets/top-langs.svg
+          if git diff --cached --quiet; then
             echo "README already up to date."
             exit 0
           fi
           git config user.name "Athul Iyju Jacob"
           git config user.email "aijacob@oldport.ae"
-          git add README.md
-          git commit -m "Update tool list in profile README"
+          git commit -m "Update profile README"
           git push

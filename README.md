@@ -201,8 +201,8 @@
 ### GitHub stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aijacob&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aijacob&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
+  <img align="top" height="165" src="assets/stats.svg" alt="GitHub stats"/>
+  <img align="top" height="165" src="assets/top-langs.svg" alt="Most used languages"/>
 </p>
 <p>
   <img src="https://streak-stats.demolab.com?user=aijacob&hide_border=true&theme=transparent" alt="Contribution streak"/>
