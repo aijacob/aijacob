@@ -219,7 +219,7 @@
   <img align="top" height="165" src="assets/top-langs.svg" alt="Most used languages"/>
 </p>
 <p>
-  <img src="https://streak-stats.demolab.com?user=aijacob&hide_border=true&theme=transparent" alt="Contribution streak"/>
+  <img src="assets/streak.svg" alt="Contribution streak"/>
 </p>
 
 ---

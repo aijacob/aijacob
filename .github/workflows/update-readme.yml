@@ -42,7 +42,7 @@ jobs:
 
       - name: Commit if changed
         run: |
-          git add README.md assets/stats.svg assets/top-langs.svg
+          git add README.md assets/stats.svg assets/top-langs.svg assets/streak.svg
           if git diff --cached --quiet; then
             echo "README already up to date."
             exit 0
