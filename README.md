@@ -17,7 +17,7 @@
   <img src="https://komarev.com/ghpvc/?username=aijacob&style=flat-square&color=0B3D91&label=Profile+views" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/aijacob?style=flat-square&logo=github&label=Followers&color=111111" alt="Followers"/>
   <!-- COUNT:START -->
-  <img src="https://img.shields.io/badge/Open%20source%20tools-51-2EA043?style=flat-square" alt="Open source tools"/>
+  <img src="https://img.shields.io/badge/Open%20source%20tools-54-2EA043?style=flat-square" alt="Open source tools"/>
   <!-- COUNT:END -->
   <img src="https://img.shields.io/badge/Websites%20shipped-100%2B-8957E5?style=flat-square" alt="Websites shipped"/>
   <img src="https://img.shields.io/badge/AI%20certified-Dubai%20Future%20Foundation-F2A900?style=flat-square" alt="AI certified"/>
@@ -98,65 +98,68 @@
 
 | Repo | What it does | Stars |
 |---|---|---|
-| [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice | ★ 8 |
-| [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? | ★ 6 |
-| [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit | ★ 4 |
-| [adrizz](https://github.com/aijacob/adrizz) | Ten ad styles your coding agent can draw entirely in code, in 35 languages. No image model, no API key | ★ 3 |
-| [dhad](https://github.com/aijacob/dhad) | Finds what breaks Arabic websites and fixes what it safely can | ★ 3 |
-| [doesitclick](https://github.com/aijacob/doesitclick) | Press every button, load every page, see what breaks. Real-browser checks for web pages as an agent skill, CLI and... | ★ 3 |
-| [hoistline](https://github.com/aijacob/hoistline) | Checks your link previews as every real crawler sees them | ★ 3 |
-| [offing](https://github.com/aijacob/offing) | Watches competitor pricing, headlines, offers, CTAs and pixels | ★ 3 |
-| [onbrand](https://github.com/aijacob/onbrand) | Learns how your brand writes and keeps every draft on it | ★ 3 |
-| [pagelift](https://github.com/aijacob/pagelift) | Finds out why your landing page isn't converting, with fixes | ★ 3 |
-| [primetime](https://github.com/aijacob/primetime) | Self-hosted social media autopilot: 13 platforms, posts at each account's own peak hours | ★ 3 |
-| [signalflag](https://github.com/aijacob/signalflag) | Audits Meta, GA4, GTM and TikTok tracking on live sites | ★ 3 |
+| [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice | ★ 10 |
+| [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? | ★ 7 |
+| [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit | ★ 5 |
+| [adrizz](https://github.com/aijacob/adrizz) | Ten ad styles your coding agent can draw entirely in code, in 35 languages. No image model, no API key | ★ 5 |
+| [dhad](https://github.com/aijacob/dhad) | Finds what breaks Arabic websites and fixes what it safely can | ★ 4 |
+| [doesitclick](https://github.com/aijacob/doesitclick) | Press every button, load every page, see what breaks. Real-browser checks for web pages as an agent skill, CLI and... | ★ 4 |
+| [hoistline](https://github.com/aijacob/hoistline) | Checks your link previews as every real crawler sees them | ★ 4 |
+| [offing](https://github.com/aijacob/offing) | Watches competitor pricing, headlines, offers, CTAs and pixels | ★ 4 |
+| [onbrand](https://github.com/aijacob/onbrand) | Learns how your brand writes and keeps every draft on it | ★ 4 |
+| [pagelift](https://github.com/aijacob/pagelift) | Finds out why your landing page isn't converting, with fixes | ★ 4 |
+| [primetime](https://github.com/aijacob/primetime) | Self-hosted social media autopilot: 13 platforms, posts at each account's own peak hours | ★ 4 |
+| [signalflag](https://github.com/aijacob/signalflag) | Audits Meta, GA4, GTM and TikTok tracking on live sites | ★ 4 |
 
 </details>
 
 <details>
-<summary><b>Tools for Claude Code and AI agents</b> (24 repos)</summary>
+<summary><b>Tools for Claude Code and AI agents</b> (26 repos)</summary>
 
 | Repo | What it does | Stars |
 |---|---|---|
-| [agentpulse](https://github.com/aijacob/agentpulse) | Self-hosted observability for AI agents and LLM apps | ★ 5 |
-| [unslop-kit](https://github.com/aijacob/unslop-kit) | 28 free Claude Code skills that find and fix AI-looking UI and copy | ★ 5 |
-| [ada](https://github.com/aijacob/ada) | A multi-agent companion made of light, with long-term memory, voice and an offline mode | ★ 4 |
-| [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs | ★ 4 |
-| [optrix](https://github.com/aijacob/optrix) | Twelve least-privilege Claude Code helpers with a guard written in code | ★ 4 |
-| [tokenpulse](https://github.com/aijacob/tokenpulse) | Real limits and token counts for Claude, ChatGPT, Gemini, Grok, Claude Code and Codex | ★ 4 |
-| [aintmathing](https://github.com/aijacob/aintmathing) | Spellcheck for numbers. Check if the totals, percentages and dates in a PDF, Word, Excel or PowerPoint file are right.... | ★ 3 |
-| [baseload](https://github.com/aijacob/baseload) | Shows what every agent session costs before you type, and fails PRs that go over budget | ★ 3 |
-| [bilge](https://github.com/aijacob/bilge) | Removes dead files, exports and dependencies only when your build and tests prove it's safe | ★ 3 |
-| [handoff](https://github.com/aijacob/handoff) | Restores your coding agent's context after /clear, compaction or a closed session | ★ 3 |
-| [nocap](https://github.com/aijacob/nocap) | Security scanner for AI agent skills, plugins and MCP servers. Is that Claude, Cursor or Codex skill safe to install?... | ★ 3 |
-| [nogif](https://github.com/aijacob/nogif) | Turn terminal commands into an animated SVG for your README. Runs your real commands, follows light and dark mode, and... | ★ 3 |
-| [receipts](https://github.com/aijacob/receipts) | Makes coding agents show proof before they claim "done" | ★ 3 |
-| [sellfirst](https://github.com/aijacob/sellfirst) | Validate a startup idea before you build it. Claude skill, plugin and CLI that locks a demand test (landing page smoke... | ★ 3 |
-| [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch | ★ 3 |
-| [skillissue](https://github.com/aijacob/skillissue) | Malware scanner for AI agent skills and plugins. Is that Claude, Codex or Cursor skill safe to install? Finds prompt... | ★ 3 |
-| [slopguard](https://github.com/aijacob/slopguard) | Stops hallucinated package installs (slopsquatting guard) | ★ 3 |
-| [sneakyedit](https://github.com/aijacob/sneakyedit) | Compare two versions of a contract (Word, PDF, text) and find the changes nobody marked. Explains each edit in plain... | ★ 3 |
-| [spillcheck](https://github.com/aijacob/spillcheck) | See what your file is secretly giving away before you send it. Finds tracked changes, hidden sheets, text under black... | ★ 3 |
-| [vesyra](https://github.com/aijacob/vesyra) | Control plane for coding agents on desktop and phone: metered tokens, approved actions | ★ 3 |
-| [womm](https://github.com/aijacob/womm) | Works on my machine? Cross-platform checker that finds what in your repo will break on Windows, macOS or Linux, and... | ★ 3 |
-| [chartcrime](https://github.com/aijacob/chartcrime) | Misleading chart checker for PowerPoint, Excel and Word. Finds truncated axes, 3-D pies, slices over 100% and wrong... | ★ 2 |
-| [toochonky](https://github.com/aijacob/toochonky) | Compress a PDF, PowerPoint, Word, Excel, photo, GIF or video to an exact size: 100 KB, 2 MB or any upload limit. Free... | ★ 2 |
-| [throwshade](https://github.com/aijacob/throwshade) | Get the real CSS box-shadow and border-radius from a screenshot. Measures the pixels and names the Tailwind, Material... | ★ 1 |
+| [agentpulse](https://github.com/aijacob/agentpulse) | Self-hosted observability for AI agents and LLM apps | ★ 6 |
+| [unslop-kit](https://github.com/aijacob/unslop-kit) | 28 free Claude Code skills that find and fix AI-looking UI and copy | ★ 6 |
+| [ada](https://github.com/aijacob/ada) | A multi-agent companion made of light, with long-term memory, voice and an offline mode | ★ 5 |
+| [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs | ★ 5 |
+| [optrix](https://github.com/aijacob/optrix) | Twelve least-privilege Claude Code helpers with a guard written in code | ★ 5 |
+| [tokenpulse](https://github.com/aijacob/tokenpulse) | Real limits and token counts for Claude, ChatGPT, Gemini, Grok, Claude Code and Codex | ★ 5 |
+| [aintmathing](https://github.com/aijacob/aintmathing) | Spellcheck for numbers. Check if the totals, percentages and dates in a PDF, Word, Excel or PowerPoint file are right.... | ★ 4 |
+| [baseload](https://github.com/aijacob/baseload) | Shows what every agent session costs before you type, and fails PRs that go over budget | ★ 4 |
+| [bilge](https://github.com/aijacob/bilge) | Removes dead files, exports and dependencies only when your build and tests prove it's safe | ★ 4 |
+| [chartcrime](https://github.com/aijacob/chartcrime) | Misleading chart checker for PowerPoint, Excel and Word. Finds truncated axes, 3-D pies, slices over 100% and wrong... | ★ 4 |
+| [handoff](https://github.com/aijacob/handoff) | Restores your coding agent's context after /clear, compaction or a closed session | ★ 4 |
+| [nocap](https://github.com/aijacob/nocap) | Security scanner for AI agent skills, plugins and MCP servers. Is that Claude, Cursor or Codex skill safe to install?... | ★ 4 |
+| [nogif](https://github.com/aijacob/nogif) | Turn terminal commands into an animated SVG for your README. Runs your real commands, follows light and dark mode, and... | ★ 4 |
+| [receipts](https://github.com/aijacob/receipts) | Makes coding agents show proof before they claim "done" | ★ 4 |
+| [sellfirst](https://github.com/aijacob/sellfirst) | Validate a startup idea before you build it. Claude skill, plugin and CLI that locks a demand test (landing page smoke... | ★ 4 |
+| [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch | ★ 4 |
+| [skillissue](https://github.com/aijacob/skillissue) | Malware scanner for AI agent skills and plugins. Is that Claude, Codex or Cursor skill safe to install? Finds prompt... | ★ 4 |
+| [slopguard](https://github.com/aijacob/slopguard) | Stops hallucinated package installs (slopsquatting guard) | ★ 4 |
+| [sneakyedit](https://github.com/aijacob/sneakyedit) | Compare two versions of a contract (Word, PDF, text) and find the changes nobody marked. Explains each edit in plain... | ★ 4 |
+| [spillcheck](https://github.com/aijacob/spillcheck) | See what your file is secretly giving away before you send it. Finds tracked changes, hidden sheets, text under black... | ★ 4 |
+| [toochonky](https://github.com/aijacob/toochonky) | Compress a PDF, PowerPoint, Word, Excel, photo, GIF or video to an exact size: 100 KB, 2 MB or any upload limit. Free... | ★ 4 |
+| [vesyra](https://github.com/aijacob/vesyra) | Control plane for coding agents on desktop and phone: metered tokens, approved actions | ★ 4 |
+| [womm](https://github.com/aijacob/womm) | Works on my machine? Cross-platform checker that finds what in your repo will break on Windows, macOS or Linux, and... | ★ 4 |
+| [spreadsheesh](https://github.com/aijacob/spreadsheesh) | Turn an Excel spreadsheet into a web calculator. Converts .xlsx to one offline HTML file with the formulas working... | ★ 3 |
+| [throwshade](https://github.com/aijacob/throwshade) | Get the real CSS box-shadow and border-radius from a screenshot. Measures the pixels and names the Tailwind, Material... | ★ 3 |
+| [forgetmeknot](https://github.com/aijacob/forgetmeknot) | Encrypted, local-first memory for AI agents. No server, no API key, no poisoned memories | ★ 2 |
 
 </details>
 
 <details>
-<summary><b>Launch and ship</b> (7 repos)</summary>
+<summary><b>Launch and ship</b> (8 repos)</summary>
 
 | Repo | What it does | Stars |
 |---|---|---|
-| [crowsnest](https://github.com/aijacob/crowsnest) | Web security hygiene scanner that backs every finding with reproducible evidence | ★ 5 |
-| [berthpass](https://github.com/aijacob/berthpass) | Self-hosted OTP by email, WhatsApp and SMS, with SDKs and WordPress and Shopify plugins | ★ 4 |
-| [flexit](https://github.com/aijacob/flexit) | Turns any project into a launch video with voiceover, music, subtitles and every social format | ★ 4 |
-| [golive](https://github.com/aijacob/golive) | One command that scores your site for launch day: go or no-go, with fixes | ★ 4 |
-| [figurehead](https://github.com/aijacob/figurehead) | Launch readiness audit for GitHub repos: README, metadata, community files, releases and CI | ★ 3 |
-| [preflight](https://github.com/aijacob/preflight) | Pre-launch security audit for AI-built apps | ★ 3 |
-| [wakebook](https://github.com/aijacob/wakebook) | Turns git history into a changelog, release notes and launch posts | ★ 3 |
+| [crowsnest](https://github.com/aijacob/crowsnest) | Web security hygiene scanner that backs every finding with reproducible evidence | ★ 6 |
+| [berthpass](https://github.com/aijacob/berthpass) | Self-hosted OTP by email, WhatsApp and SMS, with SDKs and WordPress and Shopify plugins | ★ 5 |
+| [flexit](https://github.com/aijacob/flexit) | Turns any project into a launch video with voiceover, music, subtitles and every social format | ★ 5 |
+| [golive](https://github.com/aijacob/golive) | One command that scores your site for launch day: go or no-go, with fixes | ★ 5 |
+| [figurehead](https://github.com/aijacob/figurehead) | Launch readiness audit for GitHub repos: README, metadata, community files, releases and CI | ★ 4 |
+| [preflight](https://github.com/aijacob/preflight) | Pre-launch security audit for AI-built apps | ★ 4 |
+| [wakebook](https://github.com/aijacob/wakebook) | Turns git history into a changelog, release notes and launch posts | ★ 4 |
+| [gotghosted](https://github.com/aijacob/gotghosted) | See what your website looks like when a third-party service goes down. Cuts off Cloudflare, Google Fonts, Stripe, your... | ★ 3 |
 
 </details>
 
@@ -165,10 +168,10 @@
 
 | Repo | What it does | Stars |
 |---|---|---|
-| [hollr](https://github.com/aijacob/hollr) | Omnichannel support desk in one binary: live chat, email, WhatsApp, Instagram, Arabic built in | ★ 4 |
-| [hushchart](https://github.com/aijacob/hushchart) | Open source, self-hosted clinic management system (EMR) with end-to-end encrypted medical records: appointments, lab... | ★ 3 |
-| [marsad](https://github.com/aijacob/marsad) | Marsad (مرصد): a live globe of earthquakes, storms, ships, aircraft and satellites, in English and Arabic | ★ 3 |
-| [wheelhouse](https://github.com/aijacob/wheelhouse) | Remote control between laptop and phone, both ways, encrypted end to end | ★ 3 |
+| [hollr](https://github.com/aijacob/hollr) | Omnichannel support desk in one binary: live chat, email, WhatsApp, Instagram, Arabic built in | ★ 5 |
+| [hushchart](https://github.com/aijacob/hushchart) | Open source, self-hosted clinic management system (EMR) with end-to-end encrypted medical records: appointments, lab... | ★ 4 |
+| [marsad](https://github.com/aijacob/marsad) | Marsad (مرصد): a live globe of earthquakes, storms, ships, aircraft and satellites, in English and Arabic | ★ 4 |
+| [wheelhouse](https://github.com/aijacob/wheelhouse) | Remote control between laptop and phone, both ways, encrypted end to end | ★ 4 |
 
 </details>
 
@@ -177,10 +180,10 @@
 
 | Repo | What it does | Stars |
 |---|---|---|
-| [ai-marketing-116-countries](https://github.com/aijacob/ai-marketing-116-countries) | Replication files: who uses AI for marketing, country by country. Data tables, code and analysis plan for 116... | ★ 3 |
-| [facevalue](https://github.com/aijacob/facevalue) | Put your face on money. Free banknote portrait generator: turn any photo into a vector engraving on a fictional note.... | ★ 3 |
-| [sus](https://github.com/aijacob/sus) | Free scam checker for Claude. Paste a suspicious text, email, link or QR code and find out if it's a scam, without... | ★ 3 |
-| [uncrinkle](https://github.com/aijacob/uncrinkle) | Turn phone photos of paper into clean, flat PDF scans. Finds the page, flattens curled sheets, removes shadows. Free... | ★ 3 |
+| [ai-marketing-116-countries](https://github.com/aijacob/ai-marketing-116-countries) | Replication files: who uses AI for marketing, country by country. Data tables, code and analysis plan for 116... | ★ 4 |
+| [facevalue](https://github.com/aijacob/facevalue) | Put your face on money. Free banknote portrait generator: turn any photo into a vector engraving on a fictional note.... | ★ 4 |
+| [sus](https://github.com/aijacob/sus) | Free scam checker for Claude. Paste a suspicious text, email, link or QR code and find out if it's a scam, without... | ★ 4 |
+| [uncrinkle](https://github.com/aijacob/uncrinkle) | Turn phone photos of paper into clean, flat PDF scans. Finds the page, flattens curled sheets, removes shadows. Free... | ★ 4 |
 
 </details>
 
