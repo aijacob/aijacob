@@ -102,8 +102,8 @@
 | [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? | ★ 7 |
 | [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit | ★ 5 |
 | [adrizz](https://github.com/aijacob/adrizz) | Ten ad styles your coding agent can draw entirely in code, in 35 languages. No image model, no API key | ★ 5 |
+| [doesitclick](https://github.com/aijacob/doesitclick) | Press every button, load every page, see what breaks. Real-browser checks for web pages as an agent skill, CLI and... | ★ 5 |
 | [dhad](https://github.com/aijacob/dhad) | Finds what breaks Arabic websites and fixes what it safely can | ★ 4 |
-| [doesitclick](https://github.com/aijacob/doesitclick) | Press every button, load every page, see what breaks. Real-browser checks for web pages as an agent skill, CLI and... | ★ 4 |
 | [hoistline](https://github.com/aijacob/hoistline) | Checks your link previews as every real crawler sees them | ★ 4 |
 | [offing](https://github.com/aijacob/offing) | Watches competitor pricing, headlines, offers, CTAs and pixels | ★ 4 |
 | [onbrand](https://github.com/aijacob/onbrand) | Learns how your brand writes and keeps every draft on it | ★ 4 |
