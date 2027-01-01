@@ -6,10 +6,10 @@
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { drawRoom, TILES } from "./lib/room.mjs";
+import { roomTiles } from "./lib/live.mjs";
 import { drawLink, drawShip, drawStats, drawYard, LINKS } from "./lib/cards.mjs";
 import { drawBook, drawRest, drawSign, PER_SHELF } from "./lib/library.mjs";
-import { fetchWeather, skyNow } from "./lib/sky.mjs";
+import { fetchWeather } from "./lib/sky.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const json = async (f) => JSON.parse(await readFile(path.join(root, f), "utf8"));
@@ -51,25 +51,8 @@ export async function renderLive(now = new Date(), weather, out = path.join(root
   if (weather === undefined) weather = await weatherNow(now);
   const [data, state, books] = [await json("room/data.json"), await json("room/state.json"), await json("room/books.json")];
   await mkdir(out, { recursive: true });
-  const room = drawRoom(data, state, books, now, weather);
-  const sky = skyNow(now, weather);
-  const time = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Dubai", hour: "2-digit", minute: "2-digit" }).format(now);
-  const report = `${weather ? `${sky.temp} degrees and ` : ""}${sky.label.toLowerCase()} at ${time}`;
-  const titles = {
-    sign: `Athul Iyju Jacob. Marketer who ships code. Dubai: ${report}`,
-    window: `A window over Dubai, ${report}`,
-    lamp: `A desk lamp, switched ${state.lamp.on ? "on" : "off"}`,
-    screen: `A screen with the latest commits: ${data.commits.slice(0, 6).map((c) => `${c.repo}, ${c.message}`).join("; ")}`,
-    shelf: `A bookshelf with the most starred repos, a ship in a bottle and ${data.stars} stars`,
-    plant: "A potted plant that grows when visitors water it",
-    log: `The ship's log, signed by ${state.log.total} visitors`,
-    crate: "An Old Port crate",
-    phone: "A red telephone",
-    cat: "The office cat",
-  };
-  for (const { id, box, css } of TILES) {
-    await writeFile(path.join(out, `${id}.svg`), room.tile(...box, { title: titles[id], css: css + (id === "screen" ? room.screenCss : "") }));
-  }
+  const { tiles, report } = roomTiles({ data, state, books }, now, weather);
+  for (const [id, svg] of Object.entries(tiles)) await writeFile(path.join(out, `${id}.svg`), svg);
   if (weather) await writeFile(path.join(out, "weather.json"), `${JSON.stringify(weather)}\n`);
   return report;
 }

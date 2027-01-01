@@ -280,7 +280,7 @@ function drawShelves(c, data, repos) {
   const shelf = (y) => c.rect(171, y, 62, 2, C.teakLight).rect(171, y + 2, 62, 1, C.teakDark).rect(176, y + 3, 1.5, 2, C.brassDark).rect(226.5, y + 3, 1.5, 2, C.brassDark);
   shelf(57);
   // The twenty most starred repos, in the bindings they have in the library below
-  const top = [...repos].sort((a, b) => b.stars - a.stars || a.name.localeCompare(b.name)).slice(0, 20);
+  const top = [...repos].sort((a, b) => b.stars - a.stars || (a.name < b.name ? -1 : 1)).slice(0, 20);
   const books = repos.filter((r) => top.includes(r)).map((r) => BINDING[r.category] || BINDING.more);
   const heights = [13, 15, 12.5, 14, 16, 13.5, 12, 15.5, 14.5, 13];
   books.forEach((color, i) => {
