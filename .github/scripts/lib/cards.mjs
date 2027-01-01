@@ -1,18 +1,19 @@
 // The cards under the room: link signs, the numbers, a container yard and a cargo ship.
 import { Canvas, textWidth } from "./pixel.mjs";
-import { C, shares } from "./room.mjs";
+import { C } from "./palette.mjs";
+import { shares } from "./room.mjs";
 
 const num = (v) => v.toLocaleString("en-US");
 
 export const LINKS = [
-  ["website", "WEBSITE"], ["oldport", "OLD PORT"], ["linkedin", "LINKEDIN"],
-  ["behance", "BEHANCE"], ["instagram", "INSTAGRAM"], ["email", "EMAIL"],
+  ["website", "WEBSITE"], ["oldport", "OLD PORT"], ["org", "OLD PORT GITHUB"], ["linkedin", "LINKEDIN"],
+  ["behance", "BEHANCE"], ["instagram", "INSTAGRAM"], ["email", "EMAIL"], ["call", "CALL ME"],
 ];
 export function drawLink(label) {
   const c = new Canvas();
-  c.rect(1, 1, 38, 11, C.line).rect(1.6, 1.6, 36.8, 9.8, C.panel).rect(1.6, 1.6, 1.2, 9.8, C.red);
-  c.text(label, 20.6, 4.7, { scale: 0.55, align: "center" });
-  return c.tile(0, 0, 40, 13, { title: label });
+  c.rect(0.8, 0.8, 58.4, 13.4, C.line).rect(1.4, 1.4, 57.2, 12.2, C.panel).rect(1.4, 1.4, 1.4, 12.2, C.red);
+  c.text(label, 30.7, 5.2, { scale: 0.62, align: "center" });
+  return c.tile(0, 0, 60, 15, { title: label });
 }
 
 export function drawStats(data) {

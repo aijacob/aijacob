@@ -1,4 +1,4 @@
-// Rebuilds the tool tables in README.md from your live public repos.
+// Rebuilds the library and the tool tables in README.md, and writes room/books.json, from your live public repos.
 // No dependencies. Runs in GitHub Actions (Node 20+) or locally:
 //   GITHUB_TOKEN=xxx node .github/scripts/build-readme.mjs
 // Local test without the network: REPOS_JSON=path/to/repos.json node .github/scripts/build-readme.mjs
@@ -6,6 +6,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { PER_SHELF } from "./lib/library.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const config = JSON.parse(await readFile(path.join(root, "profile.config.json"), "utf8"));
@@ -72,20 +73,35 @@ const groups = new Map(config.categories.map((c) => [c.id, []]));
 for (const r of repos) groups.get(pickCategory(r)).push(r);
 
 const sections = [];
+const books = [];
 for (const cat of config.categories) {
   const list = groups.get(cat.id);
   if (!list.length) continue;
   list.sort((x, y) => (y.stargazers_count - x.stargazers_count) || x.name.localeCompare(y.name));
+  books.push(...list.map((r) => ({ name: r.name, url: r.html_url, category: cat.id, stars: r.stargazers_count, about: config.overrides[r.name]?.description || clean(r.description) })));
   const noun = list.length === 1 ? "repo" : "repos";
   sections.push(
     `<details${cat.open ? " open" : ""}>\n<summary><b>${cat.title}</b> (${list.length} ${noun})</summary>\n\n${table(list)}\n\n</details>`
   );
 }
 
+// One picture per book and no spaces between them, or the shelves break
+const attr = (t) => t.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const picture = (file, alt, width) => `<img align="top" src="assets/library/${file}.svg" alt="${attr(alt)}" width="${width}%"/>`;
+const slot = Math.floor(1e5 / PER_SHELF) / 1000;
+const rest = (PER_SHELF - (books.length % PER_SHELF)) % PER_SHELF;
+const library = [
+  picture("_sign", `The library: ${books.length} books, every one a repo`, 100),
+  ...books.map((b) => `<a href="${b.url}">${picture(b.name, `${b.name}: ${b.about}`, slot)}</a>`),
+  rest ? picture("_rest", "", Math.floor(slot * rest * 1000) / 1000) : "",
+].join("");
+await writeFile(path.join(root, "room", "books.json"), `${JSON.stringify(books.map(({ about, ...b }) => b), null, 1)}\n`);
+
 const count = repos.length;
 
 let readme = await readFile(readmePath, "utf8");
 const before = readme;
+readme = replaceBetween(readme, "LIBRARY", library);
 readme = replaceBetween(readme, "TOOLS", `\n\n${sections.join("\n\n")}\n\n`);
 
 if (readme !== before) {

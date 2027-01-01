@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 56" width="68" height="224" preserveAspectRatio="none" role="img" aria-label="vesyra" shape-rendering="crispEdges">
+<title>vesyra</title>
+<style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="17" height="56" fill="#23160F"/>
+<rect x="0" y="0" width="17" height="1.6" fill="#150D09"/>
+<rect x="0" y="52" width="17" height="2.6" fill="#96603C"/>
+<rect x="0" y="54.6" width="17" height="1.4" fill="#56331F"/>
+<rect x="0.7" y="7" width="15.6" height="45" fill="#447da9"/>
+<rect x="0.7" y="7" width="1" height="45" fill="#6d9abc"/>
+<rect x="15" y="7" width="1.3" height="45" fill="#305675"/>
+<rect x="0.7" y="8.8" width="15.6" height="0.8" fill="#D9A441"/>
+<rect x="0.7" y="49" width="15.6" height="0.8" fill="#D9A441"/>
+<path transform="translate(12.00 11.80) rotate(90)" d="M0 2h1v3h-1zM1 5h1v1h-1zM2 6h1v1h-1zM3 5h1v1h-1zM4 2h1v3h-1zM6 3h1v3h-1zM7 2h1v1h-1zM7 4h1v1h-1zM7 6h1v1h-1zM8 2h1v1h-1zM8 4h1v1h-1zM8 6h1v1h-1zM9 2h1v1h-1zM9 4h1v1h-1zM9 6h1v1h-1zM10 3h1v2h-1zM12 3h1v1h-1zM12 6h1v1h-1zM13 2h1v1h-1zM13 4h1v1h-1zM13 6h1v1h-1zM14 2h1v1h-1zM14 4h1v1h-1zM14 6h1v1h-1zM15 2h1v1h-1zM15 4h1v1h-1zM15 6h1v1h-1zM16 2h1v1h-1zM16 5h1v1h-1zM18 2h1v2h-1zM18 6h1v1h-1zM19 4h1v1h-1zM19 7h1v1h-1zM20 4h1v1h-1zM20 7h1v1h-1zM21 4h1v1h-1zM21 7h1v1h-1zM22 2h1v5h-1zM24 2h1v5h-1zM25 3h1v1h-1zM26 2h1v1h-1zM27 2h1v1h-1zM28 3h1v1h-1zM30 5h1v1h-1zM31 2h1v1h-1zM31 4h1v1h-1zM31 6h1v1h-1zM32 2h1v1h-1zM32 4h1v1h-1zM32 6h1v1h-1zM33 3h1v4h-1zM34 6h1v1h-1z" fill="#F1EDE3" shape-rendering="geometricPrecision"/>
+</svg>

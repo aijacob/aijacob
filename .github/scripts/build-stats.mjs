@@ -1,5 +1,5 @@
 // Collects the GitHub numbers the room shows and writes them to room/data.json,
-// then draws the room, so the profile does not depend on a third-party image service being up.
+// then draws the cards and books, so the profile does not depend on a third-party image service being up.
 // No dependencies. Runs in GitHub Actions (Node 20+) or locally:
 //   GITHUB_TOKEN=xxx node .github/scripts/build-stats.mjs
 // Local test without the network: STATS_JSON=path/to/response.json node .github/scripts/build-stats.mjs
@@ -7,7 +7,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { render } from "./render-room.mjs";
+import { renderCards } from "./render-room.mjs";
 import { plain } from "./lib/pixel.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -192,7 +192,7 @@ const data = {
   days: Array.from({ length: 70 }, (_, i) => back(69 - i)).map((date) => ({ date, count: days.get(date) || 0 })),
 };
 await writeFile(path.join(root, "room", "data.json"), `${JSON.stringify(data, null, 1)}\n`);
-await render();
+await renderCards();
 
 console.log(`Streaks: current ${s.current.length}, longest ${s.longest.length}, total ${s.total}.`);
 console.log(`Room data: ${data.tools} tools, ${data.stars} stars, ${data.commits12m} commits; ${commits.map((c) => c.repo).join(", ")}.`);
