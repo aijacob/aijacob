@@ -1,0 +1,282 @@
+{
+ "tools": 54,
+ "stars": 246,
+ "commits12m": 962,
+ "pulls": 311,
+ "streak": {
+  "current": 4,
+  "longest": 19
+ },
+ "languages": [
+  {
+   "name": "JavaScript",
+   "color": "#f1e05a",
+   "size": 600
+  },
+  {
+   "name": "TypeScript",
+   "color": "#3178c6",
+   "size": 274
+  },
+  {
+   "name": "Python",
+   "color": "#3572A5",
+   "size": 56
+  },
+  {
+   "name": "HTML",
+   "color": "#e34c26",
+   "size": 25
+  },
+  {
+   "name": "CSS",
+   "color": "#663399",
+   "size": 25
+  },
+  {
+   "name": "Go",
+   "color": "#00ADD8",
+   "size": 21
+  }
+ ],
+ "commits": [
+  {
+   "repo": "unbot",
+   "message": "Score headings on their own"
+  },
+  {
+   "repo": "throwshade",
+   "message": "Read shadows on dark pages"
+  },
+  {
+   "repo": "dhad",
+   "message": "Flag mirrored icons in RTL"
+  },
+  {
+   "repo": "forgetmeknot",
+   "message": "Encrypt the index at rest"
+  },
+  {
+   "repo": "readornah",
+   "message": "Skip lockfiles in the quiz"
+  },
+  {
+   "repo": "sus",
+   "message": "Explain shortened links"
+  }
+ ],
+ "weeks": [
+  {
+   "start": "2025-12-28",
+   "count": 0
+  },
+  {
+   "start": "2026-01-04",
+   "count": 0
+  },
+  {
+   "start": "2026-01-11",
+   "count": 0
+  },
+  {
+   "start": "2026-01-18",
+   "count": 0
+  },
+  {
+   "start": "2026-01-25",
+   "count": 0
+  },
+  {
+   "start": "2026-02-01",
+   "count": 0
+  },
+  {
+   "start": "2026-02-08",
+   "count": 3
+  },
+  {
+   "start": "2026-02-15",
+   "count": 20
+  },
+  {
+   "start": "2026-02-22",
+   "count": 20
+  },
+  {
+   "start": "2026-03-01",
+   "count": 3
+  },
+  {
+   "start": "2026-03-08",
+   "count": 8
+  },
+  {
+   "start": "2026-03-15",
+   "count": 20
+  },
+  {
+   "start": "2026-03-22",
+   "count": 12
+  },
+  {
+   "start": "2026-03-29",
+   "count": 5
+  },
+  {
+   "start": "2026-04-05",
+   "count": 20
+  },
+  {
+   "start": "2026-04-12",
+   "count": 0
+  },
+  {
+   "start": "2026-04-19",
+   "count": 20
+  },
+  {
+   "start": "2026-04-26",
+   "count": 0
+  },
+  {
+   "start": "2026-05-03",
+   "count": 12
+  },
+  {
+   "start": "2026-05-10",
+   "count": 8
+  },
+  {
+   "start": "2026-05-17",
+   "count": 20
+  },
+  {
+   "start": "2026-05-24",
+   "count": 3
+  },
+  {
+   "start": "2026-05-31",
+   "count": 3
+  },
+  {
+   "start": "2026-06-07",
+   "count": 5
+  },
+  {
+   "start": "2026-06-14",
+   "count": 12
+  },
+  {
+   "start": "2026-06-21",
+   "count": 20
+  },
+  {
+   "start": "2026-06-28",
+   "count": 20
+  },
+  {
+   "start": "2026-07-05",
+   "count": 12
+  },
+  {
+   "start": "2026-07-12",
+   "count": 12
+  },
+  {
+   "start": "2026-07-19",
+   "count": 5
+  },
+  {
+   "start": "2026-07-26",
+   "count": 3
+  },
+  {
+   "start": "2026-08-02",
+   "count": 3
+  },
+  {
+   "start": "2026-08-09",
+   "count": 5
+  },
+  {
+   "start": "2026-08-16",
+   "count": 3
+  },
+  {
+   "start": "2026-08-23",
+   "count": 20
+  },
+  {
+   "start": "2026-08-30",
+   "count": 12
+  },
+  {
+   "start": "2026-09-06",
+   "count": 5
+  },
+  {
+   "start": "2026-09-13",
+   "count": 0
+  },
+  {
+   "start": "2026-09-20",
+   "count": 5
+  },
+  {
+   "start": "2026-09-27",
+   "count": 0
+  },
+  {
+   "start": "2026-10-04",
+   "count": 3
+  },
+  {
+   "start": "2026-10-11",
+   "count": 20
+  },
+  {
+   "start": "2026-10-18",
+   "count": 0
+  },
+  {
+   "start": "2026-10-25",
+   "count": 8
+  },
+  {
+   "start": "2026-11-01",
+   "count": 0
+  },
+  {
+   "start": "2026-11-08",
+   "count": 8
+  },
+  {
+   "start": "2026-11-15",
+   "count": 241
+  },
+  {
+   "start": "2026-11-22",
+   "count": 272
+  },
+  {
+   "start": "2026-11-29",
+   "count": 304
+  },
+  {
+   "start": "2026-12-06",
+   "count": 219
+  },
+  {
+   "start": "2026-12-13",
+   "count": 302
+  },
+  {
+   "start": "2026-12-20",
+   "count": 321
+  },
+  {
+   "start": "2026-12-27",
+   "count": 229
+  }
+ ]
+}

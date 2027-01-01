@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 86 62 40" width="248" height="160" role="img" aria-label="A potted plant that grows when visitors water it" shape-rendering="crispEdges">
+<title>A potted plant that grows when visitors water it</title>
+<style>
+.sway{animation:sway 5s ease-in-out infinite;transform-origin:25px 104px}
+@keyframes sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.6deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="12" height="105" fill="#182233"/>
+<rect x="0" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="12" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="12" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="24" y="0" width="12" height="105" fill="#182233"/>
+<rect x="24" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="36" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="36" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="48" y="0" width="12" height="105" fill="#182233"/>
+<rect x="48" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="60" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="60" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="0" y="105" width="240" height="3" fill="#56331F"/>
+<rect x="0" y="108" width="240" height="18" fill="#3A2A22"/>
+<rect x="0" y="113" width="49" height="0.8" fill="#2E211B"/>
+<rect x="52" y="113" width="49" height="0.8" fill="#2E211B"/>
+<rect x="0" y="119" width="23" height="0.8" fill="#2E211B"/>
+<rect x="26" y="119" width="49" height="0.8" fill="#2E211B"/>
+<rect x="0" y="124.5" width="37" height="0.8" fill="#2E211B"/>
+<rect x="40" y="124.5" width="49" height="0.8" fill="#2E211B"/>
+<path d="M75 64H90L104 105H61z" fill="#FFD56B" opacity=".09"/>
+<g class="sway"><rect x="24.3" y="93.7" width="1.4" height="11.299999999999997" fill="#617638"/><path d="M24.5 100.5h-7.5v1.2h-2v2h9.5z" fill="#617638"/><path d="M25.5 97.4h6.8v1.2h2v2h-8.8z" fill="#7F9A4E"/><path d="M24.5 94.3h-6.1v1.2h-2v2h8.1z" fill="#7F9A4E"/></g>
+<rect x="16" y="104.5" width="18" height="3.5" fill="#B4532F"/>
+<path d="M17.5 108H32.5L30.5 119H19.5z" fill="#B4532F"/><path d="M17.5 108H32.5L32.3 109.2H17.7z" fill="#8C3E22"/>
+<rect x="31" y="95" width="27.5" height="7.5" fill="#F1EDE3"/>
+<path d="M31 97.2v3l-2-1.5z" fill="#F1EDE3"/>
+<path transform="translate(33.5 97)" d="M0 0h0.5v3h-0.5zM0.5 3h0.5v0.5h-0.5zM1 1.5h0.5v1.5h-0.5zM1.5 3h0.5v0.5h-0.5zM2 0h0.5v3h-0.5zM3 1h0.5v2.5h-0.5zM3.5 0.5h0.5v0.5h-0.5zM3.5 2h0.5v0.5h-0.5zM4 0h0.5v0.5h-0.5zM4 2h0.5v0.5h-0.5zM4.5 0.5h0.5v0.5h-0.5zM4.5 2h0.5v0.5h-0.5zM5 1h0.5v2.5h-0.5zM6 0h0.5v1h-0.5zM6.5 0h0.5v0.5h-0.5zM7 0h0.5v3.5h-0.5zM7.5 0h0.5v0.5h-0.5zM8 0h0.5v1h-0.5zM9 0h0.5v3.5h-0.5zM9.5 0h0.5v0.5h-0.5zM9.5 1.5h0.5v0.5h-0.5zM9.5 3h0.5v0.5h-0.5zM10 0h0.5v0.5h-0.5zM10 1.5h0.5v0.5h-0.5zM10 3h0.5v0.5h-0.5zM10.5 0h0.5v0.5h-0.5zM10.5 1.5h0.5v0.5h-0.5zM10.5 3h0.5v0.5h-0.5zM11 0h0.5v0.5h-0.5zM11 3h0.5v0.5h-0.5zM12 0h0.5v3.5h-0.5zM12.5 0h0.5v0.5h-0.5zM12.5 1.5h0.5v0.5h-0.5zM13 0h0.5v0.5h-0.5zM13 1.5h0.5v1h-0.5zM13.5 0h0.5v0.5h-0.5zM13.5 1.5h0.5v0.5h-0.5zM13.5 2.5h0.5v0.5h-0.5zM14 0.5h0.5v1h-0.5zM14 3h0.5v0.5h-0.5zM17 0h0.5v3.5h-0.5zM17.5 0.5h0.5v0.5h-0.5zM18 1h0.5v1.5h-0.5zM18.5 0.5h0.5v0.5h-0.5zM19 0h0.5v3.5h-0.5zM20 0h0.5v3.5h-0.5zM20.5 0h0.5v0.5h-0.5zM20.5 1.5h0.5v0.5h-0.5zM20.5 3h0.5v0.5h-0.5zM21 0h0.5v0.5h-0.5zM21 1.5h0.5v0.5h-0.5zM21 3h0.5v0.5h-0.5zM21.5 0h0.5v0.5h-0.5zM21.5 1.5h0.5v0.5h-0.5zM21.5 3h0.5v0.5h-0.5zM22 0h0.5v0.5h-0.5zM22 3h0.5v0.5h-0.5z" fill="#0B0D14" shape-rendering="geometricPrecision"/>
+<rect x="0" y="125" width="240" height="1" fill="#0B0D14"/>
+<rect x="0" y="0" width="1" height="126" fill="#0B0D14"/>
+</svg>

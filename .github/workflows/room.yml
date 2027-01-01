@@ -1,0 +1,52 @@
+name: Room visitors
+
+# A visitor opens an issue titled "room: feed the cat", the room is redrawn, the issue is answered and closed.
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "47 */6 * * *" # lets the cat fall asleep and picks up anything missed
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: room
+  cancel-in-progress: false
+
+jobs:
+  visit:
+    # Ordinary issues do not start the job
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'room:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Apply visits
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "Athul Iyju Jacob"
+          git config user.email "aijacob@oldport.ae"
+          # Each try starts from the newest commit, so a push race is simply redone
+          for try in 1 2 3; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git reset -q --hard FETCH_HEAD
+            node .github/scripts/room-visits.mjs apply
+            git add README.md room/state.json assets/room
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -q -m "Update the room"
+            if git push -q origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+          done
+          exit 1
+
+      - name: Answer and close
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/room-visits.mjs reply

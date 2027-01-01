@@ -1,40 +1,32 @@
 <!-- Profile README for github.com/aijacob. Lives in a public repo named exactly "aijacob". -->
+<!-- The room is one drawing cut into tiles so each object can be a link. Keep the tiles on one line: a space between them breaks the picture. -->
+
+<p align="center"><a href="https://athuliyjujacob.com"><img align="top" src="assets/room/sign.svg" alt="Athul Iyju Jacob. Marketer who ships code." width="100%"/></a><a href="https://oldport.ae"><img align="top" src="assets/room/window.svg" alt="Window over Dubai. Opens Old Port Solutions." width="29.166%"/></a><a href="https://github.com/aijacob/aijacob/issues/new?title=room%3A%20flip%20the%20lamp&amp;body=Press%20the%20green%20button%20below%20and%20the%20room%20changes%20in%20about%20a%20minute.%20No%20need%20to%20write%20anything."><img align="top" src="assets/room/lamp.svg" alt="Desk lamp. Click to switch it on or off." width="10.416%"/></a><a href="https://github.com/aijacob?tab=repositories"><img align="top" src="assets/room/screen.svg" alt="Screen with my latest commits. Opens my repositories." width="29.583%"/></a><a href="https://github.com/aijacob?tab=repositories&amp;q=&amp;type=&amp;language=&amp;sort=stargazers"><img align="top" src="assets/room/shelf.svg" alt="Bookshelf, one book for every 5% of my code. Opens my most starred repositories." width="30.833%"/></a><a href="https://github.com/aijacob/aijacob/issues/new?title=room%3A%20water%20the%20plant&amp;body=Press%20the%20green%20button%20below%20and%20the%20room%20changes%20in%20about%20a%20minute.%20No%20need%20to%20write%20anything."><img align="top" src="assets/room/plant.svg" alt="Potted plant. Click to water it." width="25.833%"/></a><a href="https://github.com/aijacob/aijacob/issues/new?title=room%3A%20sign%20the%20log&amp;body=Press%20the%20green%20button%20below%20and%20the%20room%20changes%20in%20about%20a%20minute.%20No%20need%20to%20write%20anything."><img align="top" src="assets/room/log.svg" alt="The ship's log. Click to sign it." width="45.833%"/></a><a href="https://github.com/aijacob/aijacob/issues/new?title=room%3A%20feed%20the%20cat&amp;body=Press%20the%20green%20button%20below%20and%20the%20room%20changes%20in%20about%20a%20minute.%20No%20need%20to%20write%20anything."><img align="top" src="assets/room/cat.svg" alt="The office cat. Click to feed it." width="28.333%"/></a></p>
 
 <p align="center">
-  <img src="assets/header.png" alt="Athul Iyju Jacob. Marketer who ships code. Open-source tools for marketers and Claude Code users. MD, Old Port Solutions, Dubai." width="100%"/>
+  <b>Everything in the room does something.</b><br/>
+  <a href="https://github.com/aijacob/aijacob/issues/new?title=room%3A%20flip%20the%20lamp&amp;body=Press%20the%20green%20button%20below%20and%20the%20room%20changes%20in%20about%20a%20minute.%20No%20need%20to%20write%20anything.">Flip the lamp</a> ·
+  <a href="https://github.com/aijacob/aijacob/issues/new?title=room%3A%20feed%20the%20cat&amp;body=Press%20the%20green%20button%20below%20and%20the%20room%20changes%20in%20about%20a%20minute.%20No%20need%20to%20write%20anything.">Feed the cat</a> ·
+  <a href="https://github.com/aijacob/aijacob/issues/new?title=room%3A%20water%20the%20plant&amp;body=Press%20the%20green%20button%20below%20and%20the%20room%20changes%20in%20about%20a%20minute.%20No%20need%20to%20write%20anything.">Water the plant</a> ·
+  <a href="https://github.com/aijacob/aijacob/issues/new?title=room%3A%20sign%20the%20log&amp;body=Press%20the%20green%20button%20below%20and%20the%20room%20changes%20in%20about%20a%20minute.%20No%20need%20to%20write%20anything.">Sign the log</a><br/>
+  <sub><!-- VISITOR:START -->Each one opens an issue for you to submit. The room changes for everyone about a minute later.<!-- VISITOR:END --></sub>
 </p>
 
-<p align="center">
-  <a href="https://athuliyjujacob.com"><img src="https://img.shields.io/badge/Website-athuliyjujacob.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="https://oldport.ae"><img src="https://img.shields.io/badge/Old%20Port-oldport.ae-0B3D91?style=for-the-badge&logo=anchor&logoColor=white" alt="Old Port"/></a>
-  <a href="mailto:aijacob@oldport.ae"><img src="https://img.shields.io/badge/Email-aijacob%40oldport.ae-D14836?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/athuliyjujacob"><img src="https://img.shields.io/badge/LinkedIn-athuliyjujacob-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.behance.net/athuliyju05"><img src="https://img.shields.io/badge/Behance-athuliyju05-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
-  <a href="https://instagram.com/athuliyjujacob"><img src="https://img.shields.io/badge/Instagram-@athuliyjujacob-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aijacob&style=flat-square&color=0B3D91&label=Profile+views" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/aijacob?style=flat-square&logo=github&label=Followers&color=111111" alt="Followers"/>
-  <!-- COUNT:START -->
-  <img src="https://img.shields.io/badge/Open%20source%20tools-54-2EA043?style=flat-square" alt="Open source tools"/>
-  <!-- COUNT:END -->
-  <img src="https://img.shields.io/badge/Websites%20shipped-100%2B-8957E5?style=flat-square" alt="Websites shipped"/>
-  <img src="https://img.shields.io/badge/AI%20certified-Dubai%20Future%20Foundation-F2A900?style=flat-square" alt="AI certified"/>
-</p>
-
----
+<p align="center"><a href="https://athuliyjujacob.com"><img align="top" src="assets/room/link-website.svg" alt="Website" width="16.66%"/></a><a href="https://oldport.ae"><img align="top" src="assets/room/link-oldport.svg" alt="Old Port" width="16.66%"/></a><a href="https://www.linkedin.com/in/athuliyjujacob"><img align="top" src="assets/room/link-linkedin.svg" alt="LinkedIn" width="16.66%"/></a><a href="https://www.behance.net/athuliyju05"><img align="top" src="assets/room/link-behance.svg" alt="Behance" width="16.66%"/></a><a href="https://instagram.com/athuliyjujacob"><img align="top" src="assets/room/link-instagram.svg" alt="Instagram" width="16.66%"/></a><a href="mailto:aijacob@oldport.ae"><img align="top" src="assets/room/link-email.svg" alt="Email aijacob@oldport.ae" width="16.66%"/></a></p>
 
 ### About me
 
-- 6+ years in marketing across e-commerce, EdTech, healthcare, B2B and tech
-- Performance marketing, Meta ads, analytics, brand strategy and web builds
-- Background in animation and graphic design, so the tools I ship are meant to look good too
-- Founder of Old Port Design LLP, MD of Old Port Solutions LLC, co-founder of Gaatly
-- Featured in Gulf Magazine and Indian Express for branding work
-- Independent researcher on LLMs, brand visibility in AI answers, and digital wellbeing
+I'm a marketer who builds his own tools. 6+ years across e-commerce, EdTech, healthcare, B2B and tech: performance marketing, Meta ads, analytics, brand strategy and more than 100 websites.
 
----
+I studied animation and graphic design, so the tools are meant to look good too. I founded Old Port Design LLP, I'm MD of Old Port Solutions LLC and I co-founded Gaatly. Gulf Magazine and Indian Express have covered my branding work, and I hold an AI certification from the Dubai Future Foundation.
+
+On the side I research LLMs, how brands show up in AI answers, and digital wellbeing.
+
+<p align="center"><img src="assets/room/stats.svg" alt="GitHub numbers: open source tools, stars, commits in a year, pull requests and best streak" width="100%"/></p>
+
+<p align="center"><img src="assets/room/yard.svg" alt="My contributions over the last year, one stack of containers per week" width="100%"/></p>
+
+<p align="center"><img src="assets/room/ship.svg" alt="The languages I write, as cargo on a container ship" width="100%"/></p>
 
 ### Featured
 
@@ -43,8 +35,6 @@
   <a href="https://github.com/aijacob/citable"><img src="https://repository-images.githubusercontent.com/1488441944/091ba95d-9063-49e1-a1ed-a41f04f1e98d" alt="citable" width="32%"/></a>
   <a href="https://github.com/aijacob/adproof"><img src="https://repository-images.githubusercontent.com/1491200282/f77ca1db-3675-430a-88da-814cac242177" alt="adproof" width="32%"/></a>
 </p>
-
----
 
 ### See them running
 
@@ -86,14 +76,12 @@
   </tr>
 </table>
 
----
-
 ### All projects
 
 <!-- Tool tables below are rebuilt daily by .github/workflows/update-readme.yml. Edit profile.config.json, not this block. -->
 <!-- TOOLS:START -->
 
-<details open>
+<details>
 <summary><b>Tools for marketers</b> (12 repos)</summary>
 
 | Repo | What it does | Stars |
@@ -189,42 +177,16 @@
 
 <!-- TOOLS:END -->
 
----
-
 ### Stack
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress"/>
-  <img src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white" alt="Elementor"/>
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce"/>
-  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"/>
-  <img src="https://img.shields.io/badge/Meta%20Ads-0467DF?style=flat-square&logo=meta&logoColor=white" alt="Meta Ads"/>
-  <img src="https://img.shields.io/badge/Hostinger-673DE6?style=flat-square&logo=hostinger&logoColor=white" alt="Hostinger"/>
+| | |
+|---|---|
+| **Code** | JavaScript, TypeScript, Python, Go, PHP, Node.js, Unity |
+| **Web** | HTML, CSS, WordPress, Elementor, WooCommerce, Hostinger |
+| **Ship and test** | GitHub Actions, Playwright, Claude Code |
+| **Marketing** | Meta Ads |
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aijacob&style=flat-square&color=E5242B&label=Visitors+to+the+office" alt="Profile views"/><br/>
+  <sub>Building in Dubai. Say hi at aijacob@oldport.ae. The flags above the desk spell AIJACOB.</sub>
 </p>
-
----
-
-### GitHub stats
-
-<p>
-  <img align="top" height="165" src="assets/stats.svg" alt="GitHub stats"/>
-  <img align="top" height="165" src="assets/top-langs.svg" alt="Most used languages"/>
-</p>
-<p>
-  <img src="assets/streak.svg" alt="Contribution streak"/>
-</p>
-
----
-
-<p align="center"><sub>Building in Dubai. Say hi at aijacob@oldport.ae</sub></p>

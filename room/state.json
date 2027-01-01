@@ -1,0 +1,6 @@
+{
+  "lamp": { "on": true },
+  "plant": { "level": 3, "wateredAt": null },
+  "cat": { "fedAt": null },
+  "log": { "total": 0, "recent": [] }
+}

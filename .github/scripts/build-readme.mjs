@@ -1,4 +1,4 @@
-// Rebuilds the tool tables and the tool count in README.md from your live public repos.
+// Rebuilds the tool tables in README.md from your live public repos.
 // No dependencies. Runs in GitHub Actions (Node 20+) or locally:
 //   GITHUB_TOKEN=xxx node .github/scripts/build-readme.mjs
 // Local test without the network: REPOS_JSON=path/to/repos.json node .github/scripts/build-readme.mjs
@@ -83,12 +83,10 @@ for (const cat of config.categories) {
 }
 
 const count = repos.length;
-const badge = `\n  <img src="https://img.shields.io/badge/Open%20source%20tools-${count}-2EA043?style=flat-square" alt="Open source tools"/>\n  `;
 
 let readme = await readFile(readmePath, "utf8");
 const before = readme;
 readme = replaceBetween(readme, "TOOLS", `\n\n${sections.join("\n\n")}\n\n`);
-readme = replaceBetween(readme, "COUNT", badge);
 
 if (readme !== before) {
   await writeFile(readmePath, readme);

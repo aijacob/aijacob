@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 34 25 52" width="100" height="208" role="img" aria-label="A desk lamp, switched on" shape-rendering="crispEdges">
+<title>A desk lamp, switched on</title>
+<style>
+.dial{animation:dial 80s linear infinite;transform-origin:82.5px 44.5px;transform:rotate(-40deg)}
+@keyframes dial{from{transform:rotate(-40deg)}to{transform:rotate(320deg)}}
+.cord{animation:cord 4s ease-in-out infinite;transform-origin:88px 64px}
+@keyframes cord{50%{transform:rotate(5deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="60" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="72" y="0" width="12" height="105" fill="#182233"/>
+<rect x="72" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="84" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="84" y="0" width="0.6" height="105" fill="#131B29"/>
+<path d="M75 64H90L104 105H61z" fill="#FFD56B" opacity=".09"/>
+<path d="M74.5 64H90.5L97 86H68z" fill="#FFD56B" opacity=".2"/>
+<g shape-rendering="geometricPrecision"><circle cx="82.5" cy="44.5" r="7.5" fill="#9C6F22"/><circle cx="82.5" cy="44.5" r="6.6" fill="#D9A441"/>
+<g class="dial"><path d="M76.8 44.5a5.7 5.7 0 0 1 11.4 0z" fill="#8CCBF0"/><path d="M76.8 44.5a5.7 5.7 0 0 0 11.4 0z" fill="#141D40"/><circle cx="82.5" cy="41.7" r="1.5" fill="#FFD56B"/><circle cx="82.5" cy="47.3" r="1.4" fill="#F1EDE3"/><circle cx="83.2" cy="46.9" r="1.2" fill="#141D40"/></g><path d="M81.5 37h2l-1 2.6z" fill="#E5242B"/></g>
+<rect x="77" y="84" width="11" height="2" fill="#9C6F22"/>
+<rect x="81.7" y="64" width="1.6" height="20" fill="#D9A441"/>
+<path d="M78 54H87L91 64H74z" fill="#FFD56B"/><path d="M74.4 63H90.6L91 64H74z" fill="#FFF2C4"/>
+<g class="cord"><rect x="87.7" y="64" width=".6" height="7" fill="#9C6F22"/><rect x="87" y="71" width="2" height="2" fill="#E5242B"/></g>
+</svg>
