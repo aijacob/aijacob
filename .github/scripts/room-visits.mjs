@@ -34,7 +34,8 @@ if (process.argv[2] === "apply") {
   const open = await api("/issues?state=open&sort=created&direction=asc&per_page=100");
   const visits = open
     .filter((i) => !i.pull_request && actionFor(i.title))
-    .map((i) => ({ number: i.number, title: i.title, login: i.user.login }));
+    .map((i) => ({ number: i.number, title: i.title, login: i.user.login }))
+    .sort((a, b) => a.number - b.number);
   const state = JSON.parse(await readFile(statePath, "utf8"));
   const replies = applyVisits(state, visits, now);
   passTime(state, now);
