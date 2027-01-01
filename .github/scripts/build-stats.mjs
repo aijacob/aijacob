@@ -30,7 +30,7 @@ const QUERY = `query ($login: String!, $after: String) {
         isArchived
         isDisabled
         stargazerCount
-        defaultBranchRef { target { ... on Commit { history(first: 10) { nodes { messageHeadline committedDate author { user { login } } } } } } }
+        defaultBranchRef { target { ... on Commit { history(first: 20) { nodes { messageHeadline committedDate author { user { login } } } } } } }
         languages(first: 20, orderBy: { field: SIZE, direction: DESC }) { edges { size node { name color } } }
       }
     }
@@ -138,19 +138,25 @@ const own = user.contributionsCollection.commitContributionsByRepository
   .filter((c) => isOwnRepo(c.repository))
   .reduce((n, c) => n + c.contributions.totalCount, 0);
 
-// The newest commit of each repo, newest first, without merges and release chores
-const skip = /^(merge|bump|revert|release|chore\(?release|v?\d+\.\d+)/i;
-const commits = repos
+// The newest commit of each repo that says something: no merges, releases, CI or dependency chores,
+// and no message twice when the same change went to several repos
+const chore = /^(merge|bump|revert|release|ci|chore|build|docs|test|style)\b|^v?\d+\.\d+|\d+\.\d+\.\d+|dependenc|changelog/i;
+const seen = new Set();
+const commits = [];
+const candidates = repos
   .filter((r) => !config.exclude.includes(r.name))
-  .flatMap((r) => {
-    const c = (r.defaultBranchRef?.target?.history?.nodes || []).find(
-      (n) => n.author?.user?.login === config.user && !skip.test(n.messageHeadline)
-    );
-    return c ? [{ repo: r.name, message: plain(c.messageHeadline.replace(/\s*\(#\d+\)$/, "")), at: c.committedDate }] : [];
-  })
-  .sort((a, b) => b.at.localeCompare(a.at))
-  .slice(0, 6)
-  .map(({ repo, message }) => ({ repo, message }));
+  .flatMap((r) =>
+    (r.defaultBranchRef?.target?.history?.nodes || [])
+      .filter((n) => n.author?.user?.login === config.user && !chore.test(n.messageHeadline))
+      .map((n) => ({ repo: r.name, message: plain(n.messageHeadline.replace(/\s*\(#\d+\)$/, "")), at: n.committedDate }))
+  )
+  .sort((a, b) => b.at.localeCompare(a.at));
+for (const { repo, message } of candidates) {
+  if (commits.length === 6) break;
+  if (seen.has(repo) || seen.has(message)) continue;
+  seen.add(repo).add(message);
+  commits.push({ repo, message });
+}
 
 const totals = new Map();
 for (const r of repos) {
