@@ -1,6 +1,23 @@
 {
-  "lamp": { "on": true },
-  "plant": { "level": 3, "wateredAt": null },
-  "cat": { "fedAt": null },
-  "log": { "total": 0, "recent": [] }
+  "lamp": {
+    "on": true
+  },
+  "plant": {
+    "level": 3,
+    "wateredAt": null,
+    "wiltedAt": "2027-01-01T08:34:11.940Z"
+  },
+  "cat": {
+    "fedAt": "2027-01-01T08:34:11.940Z"
+  },
+  "log": {
+    "total": 1,
+    "recent": [
+      "aijacob"
+    ]
+  },
+  "last": {
+    "login": "aijacob",
+    "did": "fed the cat"
+  }
 }
