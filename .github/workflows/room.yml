@@ -1,26 +1,32 @@
-name: Room visitors
+name: Room
 
+# Keeps the room in step with Dubai: time of day, weather, and what visitors do.
 # A visitor opens an issue titled "room: feed the cat", the room is redrawn, the issue is answered and closed.
 on:
   issues:
     types: [opened]
+  watch:
+    types: [started]
   schedule:
-    - cron: "47 */6 * * *" # lets the cat fall asleep and picks up anything missed
+    - cron: "4,14,24,34,44,54 * * * *" # GitHub runs these late or skips some when it is busy
+  workflow_run:
+    workflows: ["Update profile README"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
   contents: write
   issues: write
 
-concurrency:
-  group: room
-  cancel-in-progress: false
-
 jobs:
-  visit:
+  room:
     # Ordinary issues do not start the job
     if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'room:')
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: room
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
 
@@ -39,12 +45,21 @@ jobs:
             git fetch -q origin "$GITHUB_REF_NAME"
             git reset -q --hard FETCH_HEAD
             node .github/scripts/room-visits.mjs apply
-            git add README.md room/state.json assets/room
+            git add README.md room/state.json
             if git diff --cached --quiet; then exit 0; fi
             git commit -q -m "Update the room"
             if git push -q origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
           done
           exit 1
+
+      - name: Draw the room and put it on the live branch
+        run: |
+          node .github/scripts/render-room.mjs live
+          # One commit without history, replaced every time
+          export GIT_INDEX_FILE="$RUNNER_TEMP/live-index"
+          git --work-tree=live add -A -f .
+          commit=$(git commit-tree "$(git write-tree)" -m "The room right now")
+          git push -q -f origin "$commit:refs/heads/live"
 
       - name: Answer and close
         env:

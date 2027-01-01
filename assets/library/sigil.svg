@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 56" width="68" height="224" preserveAspectRatio="none" role="img" aria-label="sigil" shape-rendering="crispEdges">
+<title>sigil</title>
+<style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="17" height="56" fill="#23160F"/>
+<rect x="0" y="0" width="17" height="1.6" fill="#150D09"/>
+<rect x="0" y="52" width="17" height="2.6" fill="#96603C"/>
+<rect x="0" y="54.6" width="17" height="1.4" fill="#56331F"/>
+<rect x="0.7" y="5" width="15.6" height="47" fill="#275980"/>
+<rect x="0.7" y="5" width="1" height="47" fill="#577e9c"/>
+<rect x="15" y="5" width="1.3" height="47" fill="#1d3e5a"/>
+<rect x="0.7" y="6.8" width="15.6" height="0.8" fill="#D9A441"/>
+<rect x="0.7" y="49" width="15.6" height="0.8" fill="#D9A441"/>
+<path transform="translate(12.00 16.80) rotate(90)" d="M0 3h1v1h-1zM0 6h1v1h-1zM1 2h1v1h-1zM1 4h1v1h-1zM1 6h1v1h-1zM2 2h1v1h-1zM2 4h1v1h-1zM2 6h1v1h-1zM3 2h1v1h-1zM3 4h1v1h-1zM3 6h1v1h-1zM4 2h1v1h-1zM4 5h1v1h-1zM6 2h1v1h-1zM6 6h1v1h-1zM7 0h1v1h-1zM7 2h1v5h-1zM8 6h1v1h-1zM10 3h1v2h-1zM11 2h1v1h-1zM11 5h1v1h-1zM11 7h1v1h-1zM12 2h1v1h-1zM12 5h1v1h-1zM12 7h1v1h-1zM13 2h1v3h-1zM13 7h1v1h-1zM14 3h1v4h-1zM16 2h1v1h-1zM16 6h1v1h-1zM17 0h1v1h-1zM17 2h1v5h-1zM18 6h1v1h-1zM20 0h1v1h-1zM20 6h1v1h-1zM21 0h1v7h-1zM22 6h1v1h-1z" fill="#F1EDE3" shape-rendering="geometricPrecision"/>
+</svg>

@@ -29,14 +29,14 @@ jobs:
           node-version: 20
 
       - name: Test
-        run: node --test .github/scripts/visitors.test.mjs
+        run: node --test .github/scripts/visitors.test.mjs .github/scripts/sky.test.mjs
 
-      - name: Rebuild tool tables
+      - name: Rebuild the library and tool tables
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node .github/scripts/build-readme.mjs
 
-      - name: Fetch the numbers and draw the room
+      - name: Fetch the numbers and draw the cards and books
         id: stats
         continue-on-error: true # keep the last good pictures if the API is down
         env:
@@ -45,7 +45,7 @@ jobs:
 
       - name: Commit if changed
         run: |
-          git add README.md room/data.json assets/room
+          git add -A README.md room/data.json room/books.json assets/room assets/library
           if git diff --cached --quiet; then
             echo "README already up to date."
             exit 0

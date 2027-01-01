@@ -1,12 +1,11 @@
 // Lets visitors change the room through issues.
-//   node .github/scripts/room-visits.mjs apply   reads open "room:" issues, updates room/state.json, redraws
+//   node .github/scripts/room-visits.mjs apply   reads open "room:" issues, updates room/state.json
 //   node .github/scripts/room-visits.mjs reply   answers and closes the issues that were applied
 // Issue titles are only compared with a fixed list. They never reach a shell or the page.
 import { readFile, rm, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { actionFor, applyVisits, passTime } from "./lib/visitors.mjs";
-import { render } from "./render-room.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const repo = process.env.GITHUB_REPOSITORY;
@@ -41,7 +40,6 @@ if (process.argv[2] === "apply") {
   passTime(state, now);
   await writeFile(statePath, `${JSON.stringify(state, null, 2)}\n`);
   await writeFile(repliesPath, JSON.stringify(replies));
-  await render(now);
   if (state.last) {
     const { login, did } = state.last;
     const readme = await readFile(readmePath, "utf8");

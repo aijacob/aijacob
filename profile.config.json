@@ -5,27 +5,32 @@
     {
       "id": "marketers",
       "title": "Tools for marketers",
+      "shelf": "Marketing",
       "open": true,
       "topics": ["marketing", "seo", "geo", "aeo", "ads", "facebook-ads", "cro", "conversion-rate-optimization", "copywriting", "brand-voice", "marketing-analytics", "content-marketing", "growth", "tracking", "competitive-intelligence", "open-graph", "link-preview", "rtl", "arabic"]
     },
     {
       "id": "agents",
       "title": "Tools for Claude Code and AI agents",
+      "shelf": "AI agents",
       "topics": ["claude-code", "claude-skill", "agent-skills", "ai-agents", "coding-agent", "multi-agent", "mcp", "llm", "agents"]
     },
     {
       "id": "launch",
       "title": "Launch and ship",
+      "shelf": "Launch and ship",
       "topics": ["launch", "changelog", "release-notes", "semver", "security", "devops", "deployment", "community-health", "developer-tools"]
     },
     {
       "id": "apps",
       "title": "Self-hosted apps",
+      "shelf": "Self-hosted apps",
       "topics": ["self-hosted", "app", "webapp", "electron", "android", "ios", "game", "helpdesk"]
     },
     {
       "id": "more",
       "title": "More tools",
+      "shelf": "More",
       "topics": []
     }
   ],

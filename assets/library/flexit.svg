@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 56" width="68" height="224" preserveAspectRatio="none" role="img" aria-label="flexit" shape-rendering="crispEdges">
+<title>flexit</title>
+<style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="17" height="56" fill="#23160F"/>
+<rect x="0" y="0" width="17" height="1.6" fill="#150D09"/>
+<rect x="0" y="52" width="17" height="2.6" fill="#96603C"/>
+<rect x="0" y="54.6" width="17" height="1.4" fill="#56331F"/>
+<rect x="0.7" y="6" width="15.6" height="46" fill="#a57b32"/>
+<rect x="0.7" y="6" width="1" height="46" fill="#b9985f"/>
+<rect x="15" y="6" width="1.3" height="46" fill="#6f5528"/>
+<rect x="0.7" y="7.8" width="15.6" height="0.8" fill="#6E4A12"/>
+<rect x="0.7" y="49" width="15.6" height="0.8" fill="#6E4A12"/>
+<path transform="translate(12.00 13.80) rotate(90)" d="M0 3h1v1h-1zM1 1h1v6h-1zM2 0h1v1h-1zM2 3h1v1h-1zM3 1h1v1h-1zM5 0h1v1h-1zM5 6h1v1h-1zM6 0h1v7h-1zM7 6h1v1h-1zM9 3h1v3h-1zM10 2h1v1h-1zM10 4h1v1h-1zM10 6h1v1h-1zM11 2h1v1h-1zM11 4h1v1h-1zM11 6h1v1h-1zM12 2h1v1h-1zM12 4h1v1h-1zM12 6h1v1h-1zM13 3h1v2h-1zM15 2h1v1h-1zM15 6h1v1h-1zM16 3h1v1h-1zM16 5h1v1h-1zM17 4h1v1h-1zM18 3h1v1h-1zM18 5h1v1h-1zM19 2h1v1h-1zM19 6h1v1h-1zM21 2h1v1h-1zM21 6h1v1h-1zM22 0h1v1h-1zM22 2h1v5h-1zM23 6h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM27 0h1v6h-1zM28 2h1v1h-1zM28 6h1v1h-1zM29 2h1v1h-1zM29 5h1v1h-1z" fill="#0B0D14" shape-rendering="geometricPrecision"/>
+</svg>

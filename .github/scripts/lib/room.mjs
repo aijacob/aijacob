@@ -1,16 +1,8 @@
 // Draws the harbour office: one 240 x 126 scene, cut into tiles so each object can be its own link.
 import { Canvas, textSvg, spriteSvg, textWidth, fit } from "./pixel.mjs";
+import { mix, skyNow } from "./sky.mjs";
+import { BINDING, C } from "./palette.mjs";
 
-export const C = {
-  ink: "#0B0D14", panel: "#10141F", line: "#262D3D",
-  wallA: "#182233", wallB: "#1B263A", seam: "#131B29",
-  cream: "#F1EDE3", muted: "#98A2B5", red: "#E5242B",
-  teak: "#7A4B2E", teakDark: "#56331F", teakLight: "#96603C",
-  floor: "#3A2A22", floorDark: "#2E211B",
-  brass: "#D9A441", brassDark: "#9C6F22", lamp: "#FFD56B",
-  leaf: "#3E9B5B", leafDark: "#2C7344", pot: "#B4532F", potDark: "#8C3E22",
-};
-const DAY = 80; // seconds for one day outside the window
 
 // International maritime signal flags, 10 x 8
 function flag(letter, x, y, i) {
@@ -68,34 +60,20 @@ const CSS = `
 @keyframes wave{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
 `;
 const WINDOW_CSS = `
-.sky{fill:#7FC3EE;animation:sky ${DAY}s linear infinite}
-@keyframes sky{0%,30%{fill:#7FC3EE}40%{fill:#E58A6B}50%,80%{fill:#101A3A}90%{fill:#D98F8A}100%{fill:#7FC3EE}}
-.low{fill:#B7DFF3;animation:low ${DAY}s linear infinite}
-@keyframes low{0%,30%{fill:#B7DFF3}40%{fill:#F6B26B}50%,80%{fill:#1B2750}90%{fill:#F0B49A}100%{fill:#B7DFF3}}
-.far{fill:#7FA3C0;animation:far ${DAY}s linear infinite}
-@keyframes far{0%,30%{fill:#7FA3C0}40%{fill:#A0607A}50%,80%{fill:#18224A}90%{fill:#8E6A8A}100%{fill:#7FA3C0}}
-.near{fill:#4F7596;animation:near ${DAY}s linear infinite}
-@keyframes near{0%,30%{fill:#4F7596}40%{fill:#6B3F60}50%,80%{fill:#0B1230}90%{fill:#5E4A70}100%{fill:#4F7596}}
-.sea{fill:#2F7FA8;animation:sea ${DAY}s linear infinite}
-@keyframes sea{0%,30%{fill:#2F7FA8}40%{fill:#8C5068}50%,80%{fill:#0E1A42}90%{fill:#6F5F86}100%{fill:#2F7FA8}}
-.night{opacity:0;animation:night ${DAY}s linear infinite}
-@keyframes night{0%,42%{opacity:0}52%,78%{opacity:1}88%,100%{opacity:0}}
-.sun{transform:translate(20px,46px);animation:sun ${DAY}s linear infinite}
-@keyframes sun{0%{transform:translate(20px,46px)}20%{transform:translate(38px,45px)}42%{transform:translate(58px,72px)}43%,86%{transform:translate(4px,74px)}100%{transform:translate(20px,46px)}}
-.moon{transform:translate(0,80px);animation:moon ${DAY}s linear infinite}
-@keyframes moon{0%,44%{transform:translate(8px,76px)}60%{transform:translate(24px,46px)}84%{transform:translate(60px,76px)}100%{transform:translate(60px,80px)}}
 .dhow{transform:translateX(18px);animation:sail 46s linear infinite}
 @keyframes sail{0%{transform:translateX(18px)}52%{transform:translateX(66px)}52.01%{transform:translateX(-14px)}100%{transform:translateX(18px)}}
 .bob{animation:bob 2.6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(.6px)}}
-.cloud{animation:drift 70s linear infinite}
-@keyframes drift{0%{transform:translateX(0)}60%{transform:translateX(60px)}60.01%{transform:translateX(-30px)}100%{transform:translateX(0)}}
+@keyframes drift{0%{transform:translateX(0)}60%{transform:translateX(64px)}60.01%{transform:translateX(-42px)}100%{transform:translateX(0)}}
 .glint{animation:glint 2.4s steps(2) infinite}
 @keyframes glint{50%{transform:translateX(2px)}}
+.haze{animation:haze 24s ease-in-out infinite}
+@keyframes haze{50%{transform:translateX(6px)}}
+@keyframes fall{to{transform:translate(-6px,39px)}}
+.bolt{opacity:0;animation:bolt 9s linear infinite}
+@keyframes bolt{0%,60%{opacity:0}61%,63%{opacity:.9}66%,100%{opacity:0}}
 `;
 const DIAL_CSS = `
-.dial{animation:dial ${DAY}s linear infinite;transform-origin:82.5px 44.5px;transform:rotate(-40deg)}
-@keyframes dial{from{transform:rotate(-40deg)}to{transform:rotate(320deg)}}
 .cord{animation:cord 4s ease-in-out infinite;transform-origin:88px 64px}
 @keyframes cord{50%{transform:rotate(5deg)}}
 `;
@@ -113,6 +91,10 @@ const CAT_CSS = `
 .lid{opacity:0;animation:lid 5s steps(1) infinite}
 @keyframes lid{94%{opacity:1}}
 `;
+const PHONE_CSS = `
+.ring{animation:ring 7s linear infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes ring{0%,80%,100%{transform:none}82%,86%,90%,94%{transform:translateY(-.6px) rotate(-5deg)}84%,88%,92%,96%{transform:translateY(-.6px) rotate(5deg)}}
+`;
 const PLANT_CSS = `
 .sway{animation:sway 5s ease-in-out infinite;transform-origin:25px 104px}
 @keyframes sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.6deg)}}
@@ -127,8 +109,9 @@ function tag(c, label, x, y, point = "down", px = 0) {
   c.text(label, x + 2.5, y + 2, { scale: 0.5, fill: C.ink });
 }
 
-export function drawRoom(data, state, now = new Date()) {
+export function drawRoom(data, state, books, now = new Date(), weather = null) {
   const c = new Canvas();
+  const sky = skyNow(now, weather);
   const lit = state.lamp.on;
   const hoursSince = (iso) => (iso ? (now - new Date(iso)) / 36e5 : Infinity);
   const fed = hoursSince(state.cat.fedAt) < 24;
@@ -145,8 +128,8 @@ export function drawRoom(data, state, now = new Date()) {
     for (let x = -off; x < 240; x += 52) c.rect(Math.max(0, x), y, Math.min(49, 240 - x, x + 49), 0.8, C.floorDark);
   }
   if (lit) {
-    c.add([40, 46, 90, 62], `<path d="M75 64H90L104 105H61z" fill="${C.lamp}" opacity=".09"/>`);
-    c.add([64, 48, 40, 38], `<path d="M74.5 64H90.5L97 86H68z" fill="${C.lamp}" opacity=".2"/>`);
+    c.add([40, 46, 90, 62], `<path d="M75 64H90L104 105H61z" fill="${C.lamp}" opacity="${(0.07 + sky.night * 0.08).toFixed(3)}"/>`);
+    c.add([64, 48, 40, 38], `<path d="M74.5 64H90.5L97 86H68z" fill="${C.lamp}" opacity="${(0.16 + sky.night * 0.14).toFixed(3)}"/>`);
   }
 
   // Name board on two ropes
@@ -164,13 +147,24 @@ export function drawRoom(data, state, now = new Date()) {
     c.add([x - 2, y - 1, 14, 11], flag(l, x, y, i))
   );
 
-  drawWindow(c);
+  // Weather plate under the flags
+  if (sky.temp !== null) {
+    c.rect(11, 20, 38, 14, C.brassDark).rect(11.8, 20.8, 36.4, 12.4, "#121A26");
+    const t = String(sky.temp);
+    const w = textWidth(t, 0.8);
+    c.text(t, 14, 22.2, { scale: 0.8 }).text("C", 14 + w + 2.9, 22.2, { scale: 0.8 });
+    c.add([14 + w, 22, 3, 3], `<path fill-rule="evenodd" d="M${14 + w + 0.7} 22.2h1.6v1.6h-1.6zM${14 + w + 1.2} 22.7v.6h.6v-.6z" fill="${C.cream}"/>`);
+    c.text("DUBAI", 46, 23.6, { scale: 0.45, fill: C.muted, align: "right" });
+    c.text(sky.label, 14, 29.4, { scale: 0.42, fill: C.lamp });
+  }
 
-  // Day dial: sun half up by day, moon half up by night, in step with the window
+  drawWindow(c, sky);
+
+  // Day dial: points at the real hour in Dubai, sun half up by day, moon half up by night
   c.add([74, 36, 17, 17], `<g shape-rendering="geometricPrecision"><circle cx="82.5" cy="44.5" r="7.5" fill="${C.brassDark}"/><circle cx="82.5" cy="44.5" r="6.6" fill="${C.brass}"/>
-<g class="dial"><path d="M76.8 44.5a5.7 5.7 0 0 1 11.4 0z" fill="#8CCBF0"/><path d="M76.8 44.5a5.7 5.7 0 0 0 11.4 0z" fill="#141D40"/><circle cx="82.5" cy="41.7" r="1.5" fill="${C.lamp}"/><circle cx="82.5" cy="47.3" r="1.4" fill="${C.cream}"/><circle cx="83.2" cy="46.9" r="1.2" fill="#141D40"/></g><path d="M81.5 37h2l-1 2.6z" fill="${C.red}"/></g>`);
+<g transform="rotate(${sky.hour.toFixed(1)} 82.5 44.5)"><path d="M76.8 44.5a5.7 5.7 0 0 1 11.4 0z" fill="#8CCBF0"/><path d="M76.8 44.5a5.7 5.7 0 0 0 11.4 0z" fill="#141D40"/><circle cx="82.5" cy="41.7" r="1.5" fill="${C.lamp}"/><circle cx="82.5" cy="47.3" r="1.4" fill="${C.cream}"/><circle cx="83.2" cy="46.9" r="1.2" fill="#141D40"/></g><path d="M81.5 37h2l-1 2.6z" fill="${C.red}"/></g>`);
 
-  drawShelves(c, data);
+  drawShelves(c, data, books);
   drawPlant(c, state, thirsty);
 
   // Desk, crate and the ship's log
@@ -196,10 +190,12 @@ export function drawRoom(data, state, now = new Date()) {
   c.add([73, 53, 19, 12], `<path d="M78 54H87L91 64H74z" fill="${lit ? C.lamp : "#6E6654"}"/><path d="M74.4 63H90.6L91 64H74z" fill="${lit ? "#FFF2C4" : "#4E483B"}"/>`);
 
   drawCat(c, fed);
+  drawPhone(c);
 
-  // With the lamp off the room goes dim, but the screen and the window keep their own light
-  if (!lit) {
-    c.add([0, 0, 240, 126], `<path d="M0 0H240V126H0zM8 40V79H64V40zM99 42V77H161V42z" fill-rule="evenodd" fill="#05070F" opacity=".47"/>`);
+  // The room follows the daylight, and goes dim with the lamp off. Screen and window keep their own light.
+  const dim = lit ? sky.night * 0.16 : 0.27 + sky.night * 0.2;
+  if (dim > 0.01) {
+    c.add([0, 0, 240, 126], `<path d="M0 0H240V126H0zM8 40V79H64V40zM99 42V77H161V42z" fill-rule="evenodd" fill="#05070F" opacity="${dim.toFixed(3)}"/>`);
   }
   drawMonitor(c, data, lit);
 
@@ -207,7 +203,8 @@ export function drawRoom(data, state, now = new Date()) {
   c.add([85, 64, 6, 12], `<g class="cord"><rect x="87.7" y="64" width=".6" height="7" fill="${C.brassDark}"/><rect x="87" y="71" width="2" height="2" fill="${C.red}"/></g>`);
   if (!lit) tag(c, "LIGHT", 73.5, 75, "none");
   if (thirsty) tag(c, "WATER ME", 31, 95, "left");
-  if (!fed) tag(c, "FEED ME", 205, 93.5, "down", 4);
+  if (!fed) tag(c, "FEED ME", 191, 93.5, "down", 18);
+  tag(c, "CALL", 172, 87.8, "down", 6);
 
   // Notched corners
   const k = (x, y, w, h) => c.rect(x, y, w, h, C.ink);
@@ -215,7 +212,8 @@ export function drawRoom(data, state, now = new Date()) {
   return c;
 }
 
-function drawWindow(c) {
+function drawWindow(c, sky) {
+  const k = sky.colors;
   c.rect(5, 37, 62, 45, C.teakDark).rect(6.5, 38.5, 59, 42, C.teak).rect(3, 80.5, 66, 3, C.teakLight).rect(3, 83.5, 66, 1.2, C.teakDark);
   const lights = [];
   for (const [x, y] of [[11, 66], [13, 63], [19, 67], [22, 64], [27, 61], [27, 66], [32, 60], [33, 65], [39, 66], [45.5, 60], [47, 64], [46, 55], [47, 50], [52, 66], [56, 63], [58, 67], [61, 65], [16, 60]]) {
@@ -223,18 +221,33 @@ function drawWindow(c) {
   }
   const stars = [[12, 44], [19, 49], [25, 42], [33, 52], [40, 44], [52, 47], [57, 42], [61, 53], [30, 46], [55, 55]]
     .map(([x, y]) => `<rect x="${x}" y="${y}" width=".7" height=".7"/>`).join("");
+  const shown = sky.night > 0.35 ? Math.min(1, (sky.night - 0.35) * 2) : 0; // stars and city lights
+  const clear = ["clear", "partly"].includes(sky.kind) ? 1 : sky.kind === "dust" || sky.kind === "fog" ? 0.25 : 0;
+  const bodyX = (11 + sky.progress * 50).toFixed(1);
+  const bodyY = (71 - Math.sin(sky.progress * Math.PI) * 25).toFixed(1);
+  const pace = Math.round(Math.min(160, Math.max(24, 1000 / Math.max(sky.wind, 1)))); // clouds cross faster in more wind
+  const cloudShapes = ["M12 47h9v-1h-2v-1h-4v1h-3z", "M44 51h7v-1h-2v-1h-3v1h-2z", "M27 44h11v-1h-2v-2h-5v1h-2v1h-2z", "M52 45h12v-2h-3v-1h-5v1h-4z", "M6 42h16v-2H6zM8 44h10v-2H8z", "M34 42h20v-2H34zM38 44h12v-2H38z"];
+  const clouds = cloudShapes.slice(0, sky.clouds).map((d, i) => `<path d="${d}" style="animation:drift ${Math.round(pace * (1 + (i % 3) * 0.3))}s linear infinite"/>`).join("");
+  const rain = Array.from({ length: sky.drops }, (_, i) => {
+    const x = 8 + ((i * 23.7) % 62), dur = (0.9 + (i % 5) * 0.12).toFixed(2);
+    return `<path d="M${x.toFixed(1)} 36l-.4 2.6h.5l.4-2.6z" style="animation:fall ${dur}s linear -${((i * 0.37) % 1).toFixed(2)}s infinite"/>`;
+  }).join("");
   c.add([8, 40, 56, 39], `<svg x="8" y="40" width="56" height="39" viewBox="8 40 56 39">
-<rect class="sky" x="8" y="40" width="56" height="31"/><rect class="low" x="8" y="63" width="56" height="8" opacity=".8"/>
-<g class="night" fill="${C.cream}">${stars}</g>
-<g class="sun"><path d="M-3-2h1v-1h4v1h1v4h-1v1h-4v-1h-1z" fill="#FFE08A"/></g>
-<g class="moon"><path d="M-2-3h4v1h-2v1h-1v2h1v1h2v1h-4v-1h-1v-4h1z" fill="${C.cream}"/></g>
-<g class="cloud" fill="#fff" opacity=".85"><path d="M12 47h9v-1h-2v-1h-4v1h-3zM44 51h7v-1h-2v-1h-3v1h-2z"/></g>
-<path class="far" d="M8 71V65h3v-2h4v4h3v-5h3v3h3v6zM36 71v-7h3v-2h4v9zM50 71v-8h4v2h3v-4h3v5h4v5z"/>
-<path class="near" d="M25 71V60l3.5-4v15zM30.5 71V58.5l3.5-4V71zM43.5 71v-9h1v-6h1v-6h.8v-5h.4v-3h.5v3h.4v5h.800v6h1v6h1v9zM12 71c0-6 1-11 5-15 .8 5 1 10 1 15zM17.8 56v-2h.5v17h-.5zM53 71v-4h6v4z"/>
-<g class="night" fill="#FFD98A">${lights.join("")}</g>
-<rect class="sea" x="8" y="71" width="56" height="8"/>
-<g class="glint" fill="#fff" opacity=".28"><path d="M10 73h5v.5h-5zM24 74.5h7v.5h-7zM40 72.8h4v.5h-4zM50 75.5h8v.5h-8zM14 77h6v.5h-6zM34 77.2h5v.5h-5z"/></g>
+<rect fill="${k.sky}" x="8" y="40" width="56" height="31"/><rect fill="${k.low}" x="8" y="63" width="56" height="8" opacity=".8"/>
+<g fill="${C.cream}" opacity="${(shown * clear).toFixed(2)}">${stars}</g>
+${sky.up
+  ? `<path transform="translate(${bodyX} ${bodyY})" d="M-3-2h1v-1h4v1h1v4h-1v1h-4v-1h-1z" fill="${sky.elevation < 8 ? "#FFC061" : "#FFE08A"}" opacity="${clear || 0.15}"/>`
+  : `<path transform="translate(${bodyX} ${bodyY})" d="M-2-3h4v1h-2v1h-1v2h1v1h2v1h-4v-1h-1v-4h1z" fill="${C.cream}" opacity="${(clear * Math.max(0.4, sky.night)).toFixed(2)}"/>`}
+<g fill="${sky.cloudColor}" opacity=".9">${clouds}</g>
+${sky.kind === "storm" ? `<path class="bolt" d="M41 45h3l-2 5h2.5l-5 9 1.5-6.5H38.5z" fill="#FFF2C4"/>` : ""}
+<path fill="${k.far}" d="M8 71V65h3v-2h4v4h3v-5h3v3h3v6zM36 71v-7h3v-2h4v9zM50 71v-8h4v2h3v-4h3v5h4v5z"/>
+<path fill="${k.near}" d="M25 71V60l3.5-4v15zM30.5 71V58.5l3.5-4V71zM43.5 71v-9h1v-6h1v-6h.8v-5h.4v-3h.5v3h.4v5h.800v6h1v6h1v9zM12 71c0-6 1-11 5-15 .8 5 1 10 1 15zM17.8 56v-2h.5v17h-.5zM53 71v-4h6v4z"/>
+<g fill="#FFD98A" opacity="${shown.toFixed(2)}">${lights.join("")}</g>
+<rect fill="${k.sea}" x="8" y="71" width="56" height="8"/>
+<g class="glint" fill="#fff" opacity="${(0.28 - sky.night * 0.16).toFixed(2)}"><path d="M10 73h5v.5h-5zM24 74.5h7v.5h-7zM40 72.8h4v.5h-4zM50 75.5h8v.5h-8zM14 77h6v.5h-6zM34 77.2h5v.5h-5z"/></g>
 <g class="dhow"><g class="bob"><path d="M4.5 65.5v7h.6v-7z" fill="#4A2C1B"/><path d="M5.3 65.3L11 72H5.3zM4.3 66.5V72H1.5z" fill="#F4EBD8"/><path d="M0 72.5h12.5l-1.8 2.6H2z" fill="#6B3E24"/><path d="M.3 72.5h12v.6H.3z" fill="${C.red}"/></g></g>
+${sky.haze ? `<g class="haze" fill="${sky.veilColor}" opacity="${sky.haze}"><path d="M0 50h74v9H0zM-6 62h80v12H-6z"/><path d="M0 44h74v32H0z" opacity=".5"/></g>` : ""}
+<g fill="${mix("#E4F0F7", "#8FA6C4", sky.night)}" opacity=".75">${rain}</g>
 </svg>`);
   c.rect(35.2, 40, 1.6, 39, C.teak).rect(8, 57.7, 56, 1.3, C.teak);
 }
@@ -263,11 +276,12 @@ function drawMonitor(c, data, lit) {
   c.add([153, 79, 3, 6], `<path d="M153 79.5h2.5v4.5h-2.5v-1h1.5v-2.5h-1.5z" fill="${mug[1]}"/>`);
 }
 
-function drawShelves(c, data) {
+function drawShelves(c, data, repos) {
   const shelf = (y) => c.rect(171, y, 62, 2, C.teakLight).rect(171, y + 2, 62, 1, C.teakDark).rect(176, y + 3, 1.5, 2, C.brassDark).rect(226.5, y + 3, 1.5, 2, C.brassDark);
   shelf(57);
-  // Twenty books, one for every 5% of the code
-  const books = shares(data.languages, 20).flatMap((count, i) => Array(count).fill(data.languages[i].color));
+  // The twenty most starred repos, in the bindings they have in the library below
+  const top = [...repos].sort((a, b) => b.stars - a.stars || a.name.localeCompare(b.name)).slice(0, 20);
+  const books = repos.filter((r) => top.includes(r)).map((r) => BINDING[r.category] || BINDING.more);
   const heights = [13, 15, 12.5, 14, 16, 13.5, 12, 15.5, 14.5, 13];
   books.forEach((color, i) => {
     const h = heights[(i * 7) % 10];
@@ -313,9 +327,18 @@ function drawCat(c, fed) {
     c.add([199, 105, 8, 3], `<path class="lid" d="M200 105.5h1v2h-1zM205 105.5h1v2h-1z" fill="${CAT.w}"/>`);
   } else {
     c.add([188, 108, 28, 12], `<g class="breath">${spriteSvg(189, 108.5, CAT_SLEEP, CAT)}</g>`);
-    c.text("z", 184, 100, { scale: 0.7, fill: C.muted, attrs: "" });
-    c.add([180, 90, 14, 14], `<g class="z">${textSvg("Z", 188, 97, 0.8, C.cream)}</g>`);
+    c.text("z", 219, 101, { scale: 0.7, fill: C.muted, attrs: "" });
+    c.add([218, 86, 14, 20], `<g class="z">${textSvg("Z", 222, 97, 0.8, C.cream)}</g>`);
   }
+}
+
+const PHONE = { r: "#D3222A", d: "#8E151B" };
+function drawPhone(c) {
+  c.rect(173, 108, 2, 11, C.teakDark).rect(183.5, 108, 2, 11, C.teakDark).rect(170.5, 106.5, 17.5, 2, C.teakLight).rect(171.5, 108.5, 15.5, 1, C.teak);
+  c.sprite(171.7, 98.5, ["....d.....d....", "...rrrrrrrrr...", "..rrrrrrrrrrr..", "..rrrrrrrrrrr..", ".rrrrrrrrrrrrr.", ".rrrrrrrrrrrrr.", ".rrrrrrrrrrrrr.", "ddddddddddddddd"], PHONE);
+  const holes = Array.from({ length: 9 }, (_, i) => `<circle cx="${(179.2 + Math.cos((i * 36 - 30) * (Math.PI / 180)) * 1.75).toFixed(2)}" cy="${(102.6 - Math.sin((i * 36 - 30) * (Math.PI / 180)) * 1.75).toFixed(2)}" r=".42"/>`).join("");
+  c.add([176, 99, 7, 7], `<g shape-rendering="geometricPrecision"><circle cx="179.2" cy="102.6" r="2.8" fill="${C.cream}"/><g fill="${C.ink}">${holes}</g><circle cx="179.2" cy="102.6" r=".8" fill="#D3222A"/></g>`);
+  c.add([170, 94, 19, 8], `<g class="ring">${spriteSvg(171.7, 97.3, ["..rrrrrrrrrrr..", ".rrrrrrrrrrrrr.", ".ddd.......ddd."], PHONE)}</g>`);
 }
 
 // Whole items per entry that add up to total, every entry getting at least one
@@ -337,6 +360,8 @@ export const TILES = [
   { id: "screen", box: [95, 34, 71, 52], css: SCREEN_CSS },
   { id: "shelf", box: [166, 34, 74, 52], css: "" },
   { id: "plant", box: [0, 86, 62, 40], css: PLANT_CSS },
-  { id: "log", box: [62, 86, 110, 40], css: "" },
-  { id: "cat", box: [172, 86, 68, 40], css: CAT_CSS },
+  { id: "log", box: [62, 86, 78, 40], css: "" },
+  { id: "crate", box: [140, 86, 28, 40], css: "" },
+  { id: "phone", box: [168, 86, 21, 40], css: PHONE_CSS },
+  { id: "cat", box: [189, 86, 51, 40], css: CAT_CSS },
 ];
