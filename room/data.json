@@ -42,27 +42,27 @@
  "commits": [
   {
    "repo": "ada",
-   "message": "ADA 1.12.0"
+   "message": "Face to face: framing, a camera that sways, clothes, places, a clock,..."
   },
   {
    "repo": "optrix",
    "message": "Make the tests run on Windows"
   },
   {
-   "repo": "dhad",
-   "message": "Update a development dependency with a known vulnerability"
+   "repo": "gotghosted",
+   "message": "Refuse impossible addresses at once"
   },
   {
-   "repo": "pagelift",
-   "message": "CI: read-only token"
+   "repo": "vesyra",
+   "message": "Stop on mistyped options instead of starting the server"
   },
   {
-   "repo": "onbrand",
-   "message": "CI: read-only token"
+   "repo": "flexit",
+   "message": "Give the plugin the same version as the package"
   },
   {
-   "repo": "hollr",
-   "message": "CI: read-only token"
+   "repo": "skillissue",
+   "message": "README: use a release of the Action that exists"
   }
  ],
  "weeks": [
