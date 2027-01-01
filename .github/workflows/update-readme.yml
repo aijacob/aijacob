@@ -8,8 +8,7 @@ on:
     branches: [main]
     paths:
       - profile.config.json
-      - .github/scripts/build-readme.mjs
-      - .github/scripts/build-stats.mjs
+      - .github/scripts/**
       - .github/workflows/update-readme.yml
 
 permissions:
@@ -29,20 +28,24 @@ jobs:
         with:
           node-version: 20
 
+      - name: Test
+        run: node --test .github/scripts/visitors.test.mjs
+
       - name: Rebuild tool tables
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node .github/scripts/build-readme.mjs
 
-      - name: Redraw stats cards
-        continue-on-error: true # keep the last good cards if the API is down
+      - name: Fetch the numbers and draw the room
+        id: stats
+        continue-on-error: true # keep the last good pictures if the API is down
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node .github/scripts/build-stats.mjs
 
       - name: Commit if changed
         run: |
-          git add README.md assets/stats.svg assets/top-langs.svg assets/streak.svg
+          git add README.md room/data.json assets/room
           if git diff --cached --quiet; then
             echo "README already up to date."
             exit 0
@@ -50,4 +53,6 @@ jobs:
           git config user.name "Athul Iyju Jacob"
           git config user.email "aijacob@oldport.ae"
           git commit -m "Update profile README"
+          # A visitor may have changed the room in the meantime
+          git pull --rebase -X theirs
           git push
