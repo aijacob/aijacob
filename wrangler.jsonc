@@ -1,0 +1,8 @@
+{
+  // Lets Cloudflare deploy the live room straight from this repo. See worker/README.md.
+  "name": "harbour-office",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": true }
+}
