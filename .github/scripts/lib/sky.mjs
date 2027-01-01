@@ -78,23 +78,45 @@ export function skyNow(now = new Date(), weather = null) {
   };
 }
 
-// Live reading, no key needed. Returns null when the service is down.
-export async function fetchWeather() {
-  const at = `latitude=${DUBAI.lat}&longitude=${DUBAI.lon}`;
-  const get = async (url) => {
-    for (let i = 0; i < 3; i++) {
-      try {
-        const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
-        if (res.ok) return (await res.json()).current;
-      } catch {}
-      await new Promise((r) => setTimeout(r, 1500));
+// Live reading, no keys needed. Open-Meteo first, MET Norway if it does not answer. Null when both are down.
+const AGENT = { "User-Agent": "aijacob-profile-readme github.com/aijacob/aijacob" };
+async function get(url, tries = 3) {
+  for (let i = 1; i <= tries; i++) {
+    try {
+      const res = await fetch(url, { headers: AGENT, signal: AbortSignal.timeout(10000) });
+      if (res.ok) return await res.json();
+      console.log(`${new URL(url).host} answered ${res.status}: ${(await res.text()).slice(0, 200)}`);
+    } catch (e) {
+      console.log(`${new URL(url).host} failed: ${e.cause?.code || e.message}`);
     }
-    return null;
-  };
-  const [w, air] = await Promise.all([
-    get(`https://api.open-meteo.com/v1/forecast?${at}&current=temperature_2m,weather_code,wind_speed_10m`),
-    get(`https://air-quality-api.open-meteo.com/v1/air-quality?${at}&current=dust`),
+    if (i < tries) await new Promise((r) => setTimeout(r, 2000 * i));
+  }
+  return null;
+}
+
+// MET Norway names its conditions, for example "lightrainshowers_day" or "heavyrainandthunder"
+export function codeFromSymbol(symbol = "") {
+  if (symbol.includes("thunder")) return 95;
+  if (/heavyrain|^rain|sleet|snow/.test(symbol)) return 63;
+  if (symbol.includes("rain")) return 51;
+  return { fog: 45, cloudy: 3, partlycloudy: 2, fair: 1 }[symbol.split("_")[0]] ?? 0;
+}
+
+export async function fetchWeather() {
+  const { lat, lon } = DUBAI;
+  const at = new Date().toISOString();
+  const [open, air] = await Promise.all([
+    get(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code,wind_speed_10m`),
+    get(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=dust`, 1),
   ]);
-  if (!w || !Number.isFinite(w.temperature_2m) || !Number.isFinite(w.weather_code)) return null;
-  return { temp: w.temperature_2m, code: w.weather_code, wind: w.wind_speed_10m ?? 12, dust: air?.dust ?? 0, at: new Date().toISOString() };
+  const dust = air?.current?.dust ?? 0;
+  const w = open?.current;
+  if (Number.isFinite(w?.temperature_2m) && Number.isFinite(w?.weather_code)) {
+    return { temp: w.temperature_2m, code: w.weather_code, wind: w.wind_speed_10m ?? 12, dust, at, source: "Open-Meteo" };
+  }
+  const met = await get(`https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=${lat}&lon=${lon}`);
+  const now = met?.properties?.timeseries?.findLast((t) => new Date(t.time) <= new Date()) ?? met?.properties?.timeseries?.[0];
+  const m = now?.data?.instant?.details;
+  if (!Number.isFinite(m?.air_temperature)) return null;
+  return { temp: m.air_temperature, code: codeFromSymbol(now.data.next_1_hours?.summary?.symbol_code), wind: (m.wind_speed ?? 3) * 3.6, dust, at, source: "MET Norway" };
 }

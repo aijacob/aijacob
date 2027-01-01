@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { condition, mix, skyNow, sun } from "./lib/sky.mjs";
+import { codeFromSymbol, condition, mix, skyNow, sun } from "./lib/sky.mjs";
 
 const at = (t) => new Date(`${t}+04:00`);
 
@@ -27,4 +27,8 @@ test("weather codes become conditions", () => {
   assert.equal(condition(null), "clear");
   assert.equal(skyNow(at("2027-01-01T12:00")).temp, null);
   assert.equal(mix("#000000", "#ffffff", 0.5), "#808080");
+});
+
+test("MET Norway symbols become weather codes", () => {
+  assert.deepEqual(["clearsky_night", "fair_day", "partlycloudy_night", "cloudy", "fog", "lightrainshowers_day", "rain", "heavyrainandthunder"].map(codeFromSymbol), [0, 1, 2, 3, 45, 51, 63, 95]);
 });
