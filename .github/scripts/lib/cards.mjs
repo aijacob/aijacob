@@ -1,5 +1,5 @@
 // The cards under the room: link signs, the numbers, a container yard and a cargo ship.
-import { Canvas, textWidth } from "./pixel.mjs";
+import { Canvas, textSvg, textWidth } from "./pixel.mjs";
 import { C } from "./palette.mjs";
 import { shares } from "./room.mjs";
 
@@ -89,8 +89,9 @@ export function drawShip(data) {
   });
   ship += `<g transform="translate(170.5 0)"><path d="M22 24h14v15H22zM24 21h9v3h-9zM27 17h3v4h-3z" fill="${C.cream}"/><path d="M27 17h3v1.5h-3z" fill="${C.red}"/><path d="M24 26h2v2h-2zM28 26h2v2h-2zM32 26h2v2h-2zM24 31h2v2h-2zM28 31h2v2h-2zM32 31h2v2h-2z" fill="#2F6F8F"/></g>`;
   ship += `<path d="M10 39H222L218 50H19z" fill="#8E1F26"/><path d="M10 39H222L221.5 40.5H11.5z" fill="${C.cream}"/>`;
+  // Inside the group: an animated transform on the name itself would replace its position
+  ship += textSvg("OLD PORT", 24, 41.8, 0.5, C.cream);
   c.add([10, 15, 215, 36], `<g class="ship">${ship}</g>`);
-  c.text("OLD PORT", 24, 42.5, { scale: 0.5, attrs: 'class="ship"' });
   let waves = "";
   for (let x = -12; x < 252; x += 12) waves += `M${x} 48h6v-1h3v1h3v3h-12z`;
   c.add([0, 46, 240, 8], `<path class="sea1" d="${waves}" fill="#24587A"/>`);
