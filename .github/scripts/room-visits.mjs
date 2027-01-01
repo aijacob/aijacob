@@ -50,7 +50,7 @@ if (process.argv[2] === "apply") {
 } else if (process.argv[2] === "reply") {
   for (const { number, text } of JSON.parse(await readFile(repliesPath, "utf8"))) {
     await api(`/issues/${number}/comments`, "POST", {
-      body: `${text}\n\nThe [profile](https://github.com/${owner}) shows it within about five minutes, once GitHub refreshes its image cache.`,
+      body: `${text}\n\nThe [profile](https://github.com/${owner}) shows it within a few minutes, once GitHub refreshes its image cache.`,
     });
     await api(`/issues/${number}`, "PATCH", { state: "closed", state_reason: "completed" });
   }

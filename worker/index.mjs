@@ -12,7 +12,7 @@ const IDS = new Set(TILES.map((t) => t.id));
 const MINUTE = 60e3;
 
 async function json(url) {
-  const res = await fetch(url, { signal: AbortSignal.timeout(4000), cf: { cacheTtl: 120, cacheEverything: true } });
+  const res = await fetch(url, { signal: AbortSignal.timeout(4000), cf: { cacheTtl: 60, cacheEverything: true } });
   if (!res.ok) throw new Error(`${url} answered ${res.status}`);
   return res.json();
 }
@@ -36,7 +36,8 @@ function remember(ttl, load) {
   };
 }
 
-const files = remember(2 * MINUTE, async () => {
+// GitHub itself serves these up to five minutes old
+const files = remember(MINUTE, async () => {
   const [data, state, books] = await Promise.all(["data", "state", "books"].map((f) => json(`${RAW}/main/room/${f}.json`)));
   return { data, state, books };
 });
