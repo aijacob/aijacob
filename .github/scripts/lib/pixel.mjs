@@ -24,41 +24,53 @@ const GLYPHS = new Map(
 const glyph = (ch) => GLYPHS.get(ch) || GLYPHS.get("?");
 
 // Anything the font cannot draw becomes a plain equivalent or is dropped
-export const plain = (s) =>
-  String(s ?? "")
-    .normalize("NFKD")
-    .replace(/[\u2018\u2019]/g, "'")
-    .replace(/[\u201C\u201D]/g, '"')
-    .replace(/[\u2013\u2014]/g, "-")
-    .replace(/\u2026/g, "...")
-    .replace(/[^\x20-\x7E]/g, "")
-    .replace(/\s+/g, " ")
-    .trim();
+export function plain(s) {
+  s = String(s ?? "");
+  if (/[^\x20-\x7E]/.test(s)) {
+    s = s
+      .normalize("NFKD")
+      .replace(/[\u2018\u2019]/g, "'")
+      .replace(/[\u201C\u201D]/g, '"')
+      .replace(/[\u2013\u2014]/g, "-")
+      .replace(/\u2026/g, "...")
+      .replace(/[^\x20-\x7E]/g, (c) => (/\s/.test(c) ? " " : ""));
+  }
+  return s.replace(/\s+/g, " ").trim();
+}
 
-export const textWidth = (s, scale = 1) =>
-  ([...s].reduce((n, ch) => n + glyph(ch).length + 1, 0) - 1) * scale;
+export function textWidth(s, scale = 1) {
+  let w = -1;
+  for (const ch of s) w += glyph(ch).length + 1;
+  return w * scale;
+}
 
 export function fit(s, width, scale) {
   s = plain(s);
   if (textWidth(s, scale) <= width) return s;
-  while (s && textWidth(`${s}..`, scale) > width) s = s.slice(0, -1);
-  return `${s.trimEnd()}..`;
+  let left = width / scale - textWidth("..");
+  let end = 0;
+  while (end < s.length && (left -= glyph(s[end]).length + 1) >= 0) end++;
+  return `${s.slice(0, end).trimEnd()}..`;
 }
 
-const n = (v) => +v.toFixed(2);
+const n = (v) => Math.round(v * 100) / 100;
 export const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 export function textPath(s, scale = 1) {
+  const back = `h${n(-scale)}z`;
+  const wide = `h${n(scale)}v`;
+  const steps = Array.from({ length: 9 }, (_, i) => n(i * scale));
   let d = "";
   let x = 0;
   for (const ch of s) {
     for (const col of glyph(ch)) {
+      const left = n(x * scale);
       for (let y = 0; y < 8; y++) {
         if (!((col >> y) & 1)) continue;
         let h = 1;
         while ((col >> (y + h)) & 1) h++;
-        d += `M${n(x * scale)} ${n(y * scale)}h${n(scale)}v${n(h * scale)}h${n(-scale)}z`;
+        d += `M${left} ${steps[y]}${wide}${steps[h]}${back}`;
         y += h;
       }
       x++;

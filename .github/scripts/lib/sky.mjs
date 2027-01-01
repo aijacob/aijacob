@@ -80,10 +80,10 @@ export function skyNow(now = new Date(), weather = null) {
 
 // Live reading, no keys needed. Open-Meteo first, MET Norway if it does not answer. Null when both are down.
 const AGENT = { "User-Agent": "aijacob-profile-readme github.com/aijacob/aijacob" };
-async function get(url, tries = 3) {
+async function get(url, tries, timeout) {
   for (let i = 1; i <= tries; i++) {
     try {
-      const res = await fetch(url, { headers: AGENT, signal: AbortSignal.timeout(10000) });
+      const res = await fetch(url, { headers: AGENT, signal: AbortSignal.timeout(timeout) });
       if (res.ok) return await res.json();
       console.log(`${new URL(url).host} answered ${res.status}: ${(await res.text()).slice(0, 200)}`);
     } catch (e) {
@@ -102,19 +102,19 @@ export function codeFromSymbol(symbol = "") {
   return { fog: 45, cloudy: 3, partlycloudy: 2, fair: 1 }[symbol.split("_")[0]] ?? 0;
 }
 
-export async function fetchWeather() {
+export async function fetchWeather({ tries = 3, timeout = 10000 } = {}) {
   const { lat, lon } = DUBAI;
   const at = new Date().toISOString();
   const [open, air] = await Promise.all([
-    get(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code,wind_speed_10m`),
-    get(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=dust`, 1),
+    get(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code,wind_speed_10m`, tries, timeout),
+    get(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=dust`, 1, timeout),
   ]);
   const dust = air?.current?.dust ?? 0;
   const w = open?.current;
   if (Number.isFinite(w?.temperature_2m) && Number.isFinite(w?.weather_code)) {
     return { temp: w.temperature_2m, code: w.weather_code, wind: w.wind_speed_10m ?? 12, dust, at, source: "Open-Meteo" };
   }
-  const met = await get(`https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=${lat}&lon=${lon}`);
+  const met = await get(`https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=${lat}&lon=${lon}`, tries, timeout);
   const now = met?.properties?.timeseries?.findLast((t) => new Date(t.time) <= new Date()) ?? met?.properties?.timeseries?.[0];
   const m = now?.data?.instant?.details;
   if (!Number.isFinite(m?.air_temperature)) return null;
