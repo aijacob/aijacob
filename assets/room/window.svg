@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 34 70 52" width="280" height="208" role="img" aria-label="A window over Dubai, where a day passes every 80 seconds" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 34 70 52" width="280" height="208" preserveAspectRatio="none" role="img" aria-label="A window over Dubai, where a day passes every 80 seconds" shape-rendering="crispEdges">
 <title>A window over Dubai, where a day passes every 80 seconds</title>
 <style>
 .sky{fill:#7FC3EE;animation:sky 80s linear infinite}

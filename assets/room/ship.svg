@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 66" width="960" height="264" role="img" aria-label="Languages: JavaScript 60.0%, TypeScript 27.4%, Python 5.6%, HTML 2.5%, CSS 2.5%, Go 2.1%" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 66" width="960" height="264" preserveAspectRatio="none" role="img" aria-label="Languages: JavaScript 60.0%, TypeScript 27.4%, Python 5.6%, HTML 2.5%, CSS 2.5%, Go 2.1%" shape-rendering="crispEdges">
 <title>Languages: JavaScript 60.0%, TypeScript 27.4%, Python 5.6%, HTML 2.5%, CSS 2.5%, Go 2.1%</title>
 <style>.ship{animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(.9px)}}.sea1{animation:sea 3s linear infinite}@keyframes sea{to{transform:translateX(12px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x="0" y="0" width="240" height="66" fill="#10141F"/>
