@@ -93,7 +93,7 @@ export class Canvas {
       .filter(({ box: [bx, by, bw, bh] }) => bx < x + w && bx + bw > x && by < y + h && by + bh > y)
       .map((i) => i.svg)
       .join("\n");
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x} ${y} ${w} ${h}" width="${n(w * 4)}" height="${n(h * 4)}" role="img" aria-label="${esc(title)}" shape-rendering="crispEdges">
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x} ${y} ${w} ${h}" width="${n(w * 4)}" height="${n(h * 4)}" preserveAspectRatio="none" role="img" aria-label="${esc(title)}" shape-rendering="crispEdges">
 <title>${esc(title)}</title>
 <style>${css}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 ${defs ? `<defs>${defs}</defs>\n` : ""}${body}

@@ -24,7 +24,7 @@ On the side I research LLMs, how brands show up in AI answers, and digital wellb
 
 <p align="center"><img src="assets/room/stats.svg" alt="GitHub numbers: open source tools, stars, commits in a year, pull requests and best streak" width="100%"/></p>
 
-<p align="center"><img src="assets/room/yard.svg" alt="My contributions over the last year, one stack of containers per week" width="100%"/></p>
+<p align="center"><img src="assets/room/yard.svg" alt="My contributions: the year in total and the last ten weeks as stacks of containers, one stack a day" width="100%"/></p>
 
 <p align="center"><img src="assets/room/ship.svg" alt="The languages I write, as cargo on a container ship" width="100%"/></p>
 

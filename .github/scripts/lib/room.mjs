@@ -102,8 +102,6 @@ const DIAL_CSS = `
 const SCREEN_CSS = `
 .cur{animation:blink 1.1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.steam{animation:steam 3s linear infinite}
-@keyframes steam{0%{opacity:0;transform:translateY(1px)}40%{opacity:.5}100%{opacity:0;transform:translateY(-4px)}}
 `;
 const CAT_CSS = `
 .z{opacity:.9;animation:z 3.6s linear infinite}
@@ -263,7 +261,6 @@ function drawMonitor(c, data, lit) {
   const mug = lit ? [C.cream, "#CFC8B8", C.red] : ["#6F6E70", "#5B5A5E", "#701A22"];
   c.rect(146, 78, 7, 8, mug[0]).rect(146, 80.5, 7, 2, mug[2]);
   c.add([153, 79, 3, 6], `<path d="M153 79.5h2.5v4.5h-2.5v-1h1.5v-2.5h-1.5z" fill="${mug[1]}"/>`);
-  c.add([147, 70, 6, 8], `<path class="steam" d="M148 76v-2h1v-2h1v2h-1v2zM151 75v-2h.8v2z" fill="${C.cream}" opacity=".3"/>`);
 }
 
 function drawShelves(c, data) {

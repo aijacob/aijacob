@@ -140,7 +140,7 @@ const own = user.contributionsCollection.commitContributionsByRepository
 
 // The newest commit of each repo that says something: no merges, releases, CI or dependency chores,
 // and no message twice when the same change went to several repos
-const chore = /^(merge|bump|revert|release|ci|chore|build|docs|test|style)\b|^v?\d+\.\d+|\d+\.\d+\.\d+|dependenc|changelog/i;
+const chore = /^(merge|bump|revert|release|ci|chore|build|docs|test|style|readme)\b|^v?\d+\.\d+|\d+\.\d+\.\d+|dependenc|changelog/i;
 const seen = new Set();
 const commits = [];
 const candidates = repos
@@ -173,20 +173,12 @@ if (!langs.length) throw new Error("No languages returned");
 const days = await contributionDays();
 const s = streaks(days);
 
-// 53 weeks, each starting on a Sunday, ending with this one
-const sunday = new Date(`${s.today}T00:00:00Z`);
-sunday.setUTCDate(sunday.getUTCDate() - sunday.getUTCDay());
-const weeks = Array.from({ length: 53 }, (_, i) => {
-  const date = new Date(sunday);
-  date.setUTCDate(date.getUTCDate() - (52 - i) * 7);
-  const start = date.toISOString().slice(0, 10);
-  let count = 0;
-  for (let d = 0; d < 7; d++) {
-    count += days.get(date.toISOString().slice(0, 10)) || 0;
-    date.setUTCDate(date.getUTCDate() + 1);
-  }
-  return { start, count };
-});
+const back = (n) => {
+  const date = new Date(`${s.today}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() - n);
+  return date.toISOString().slice(0, 10);
+};
+const yearAgo = back(364);
 
 const data = {
   tools: repos.filter((r) => !r.isArchived && !r.isDisabled && !config.exclude.includes(r.name)).length,
@@ -196,7 +188,8 @@ const data = {
   streak: { current: s.current.length, longest: s.longest.length },
   languages: langs.map(({ name, color, size }) => ({ name, color, size })),
   commits,
-  weeks,
+  contributions12m: [...days].reduce((n, [date, count]) => (date >= yearAgo ? n + count : n), 0),
+  days: Array.from({ length: 70 }, (_, i) => back(69 - i)).map((date) => ({ date, count: days.get(date) || 0 })),
 };
 await writeFile(path.join(root, "room", "data.json"), `${JSON.stringify(data, null, 1)}\n`);
 await render();

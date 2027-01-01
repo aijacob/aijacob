@@ -37,40 +37,37 @@ const LIVERY = ["#C8323A", "#2F6F8F", "#D9A441", "#4E8C6A"]; // one container co
 
 export function drawYard(data) {
   const c = new Canvas();
-  const weeks = data.weeks.slice(-53);
-  const max = Math.max(...weeks.map((w) => w.count), 1);
+  const { days } = data;
+  const max = Math.max(...days.map((d) => d.count), 1);
   const unit = [1, 2, 5, 10, 20, 25, 50, 100, 200, 500].find((u) => max / u <= 9) || 1000;
-  const ground = 54;
-  c.rect(0, 0, 240, 66, C.panel).rect(0, ground, 240, 12, "#1B2230").rect(0, ground, 240, 0.8, "#39445A");
+  const ground = 52;
+  const step = 2.95;
+  c.rect(0, 0, 240, 62, C.panel).rect(0, ground, 240, 10, "#1B2230").rect(0, ground, 240, 0.8, "#39445A");
   c.text("CONTAINER YARD", 8, 6, { scale: 0.6 });
-  c.text(`${num(weeks.reduce((n, w) => n + w.count, 0))} contributions in a year. One box is ${unit}.`, 8, 13, { scale: 0.45, fill: C.muted });
-  // Gantry crane working the newest stack
-  const end = 8 + (weeks.length - 1) * 3.9;
+  c.text(`${num(data.contributions12m)} contributions in a year. Below, the last ten weeks:`, 8, 13, { scale: 0.45, fill: C.muted });
+  c.text(`one stack a day, one box for ${unit === 1 ? "each" : `every ${unit}`}.`, 8, 18, { scale: 0.45, fill: C.muted });
+  // Gantry crane over the newest stack, behind the boxes
+  const end = 8 + (days.length - 1) * step;
   const steel = "#E0A030";
-  c.rect(end - 7, 11, 1.5, ground - 11, steel).rect(end + 13, 11, 1.5, ground - 11, steel).rect(end - 22, 10, 42, 2, steel).rect(end - 22, 12, 42, 0.6, "#8C6218");
-  c.rect(end - 8, ground - 1.5, 3.5, 1.5, "#5B6478").rect(end + 12, ground - 1.5, 3.5, 1.5, "#5B6478");
+  c.rect(end - 9, 11, 1.5, ground - 11, steel).rect(end + 15, 11, 1.5, ground - 11, steel).rect(end - 24, 10, 44, 2, steel).rect(end - 24, 12, 44, 0.6, "#8C6218");
+  c.rect(end - 10, ground - 1.5, 3.5, 1.5, "#5B6478").rect(end + 14, ground - 1.5, 3.5, 1.5, "#5B6478");
   // Its own viewport, so the cable never shows above the gantry
-  c.add([end - 2, 8, 16, 46], `<svg x="${end - 2}" y="8" width="16" height="46" viewBox="${end - 2} 8 16 46"><g class="hoist"><rect x="${end + 6.3}" y="-26" width=".5" height="40" fill="${C.muted}"/><rect x="${end + 4.8}" y="14" width="3.5" height="2.9" fill="${C.red}"/></g><rect x="${end + 4}" y="8" width="5" height="4.6" fill="${C.cream}"/></svg>`);
+  c.add([end, 8, 16, 44], `<svg x="${end}" y="8" width="16" height="44" viewBox="${end} 8 16 44"><g class="hoist"><rect x="${end + 7.3}" y="-26" width=".5" height="40" fill="${C.muted}"/><rect x="${end + 6.2}" y="14" width="2.7" height="2.7" fill="${C.red}"/></g><rect x="${end + 5}" y="8" width="5" height="4.6" fill="${C.cream}"/></svg>`);
   let lastMonth = null;
-  let labelled = -99;
-  weeks.forEach((w, i) => {
-    const x = 8 + i * 3.9;
-    const month = new Date(`${w.start}T00:00:00Z`).getUTCMonth();
-    const boxes = w.count ? Math.max(1, Math.round(w.count / unit)) : 0;
+  days.forEach(({ date, count }, i) => {
+    const x = 8 + i * step;
+    const month = +date.slice(5, 7) - 1;
+    const boxes = count ? Math.max(1, Math.round(count / unit)) : 0;
     for (let b = 0; b < boxes; b++) {
-      const y = ground - (b + 1) * 3.2;
-      c.rect(x, y, 3.5, 2.9, LIVERY[month % 4]).rect(x + 1, y + 0.6, 0.35, 1.7, C.ink, 'opacity=".35"').rect(x + 2.1, y + 0.6, 0.35, 1.7, C.ink, 'opacity=".35"');
+      const y = ground - (b + 1) * 3;
+      c.rect(x, y, 2.6, 2.7, LIVERY[month % 4]).rect(x + 1.1, y + 0.6, 0.35, 1.5, C.ink, 'opacity=".35"');
     }
-    if (month !== lastMonth && x - labelled > 13) {
-      c.text(MONTHS[month], x, ground + 4, { scale: 0.45, fill: C.muted });
-      labelled = x;
-    }
+    if (month !== lastMonth && i < days.length - 4) c.text(MONTHS[month], x, ground + 3.5, { scale: 0.45, fill: C.muted });
     lastMonth = month;
   });
-  return c.tile(0, 0, 240, 66, {
-    title: `${num(weeks.reduce((n, w) => n + w.count, 0))} contributions in the last year, drawn as stacked containers by week`,
-    css: `.hoist{animation:hoist 9s ease-in-out infinite}@keyframes hoist{0%,12%{transform:none}50%,62%{transform:translateY(36px)}100%{transform:none}}`,
-    defs: "",
+  return c.tile(0, 0, 240, 62, {
+    title: `${num(data.contributions12m)} contributions in a year, with the last ten weeks drawn as stacks of containers, one stack a day`,
+    css: `.hoist{animation:hoist 9s ease-in-out infinite}@keyframes hoist{0%,12%{transform:none}50%,62%{transform:translateY(34px)}100%{transform:none}}`,
   });
 }
 
