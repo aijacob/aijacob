@@ -1,6 +1,7 @@
 name: Room
 
-# Keeps the room in step with Dubai: time of day, weather, and what visitors do.
+# Applies what visitors do. The pictures on the profile come from the Cloudflare worker in worker/,
+# and the live branch keeps the last drawing as its fallback.
 # A visitor opens an issue titled "room: feed the cat", the room is redrawn, the issue is answered and closed.
 on:
   issues:
@@ -8,7 +9,7 @@ on:
   watch:
     types: [started]
   schedule:
-    - cron: "4,14,24,34,44,54 * * * *" # GitHub runs these late or skips some when it is busy
+    - cron: "23 * * * *" # picks up anything missed
   workflow_run:
     workflows: ["Update profile README"]
     types: [completed]
