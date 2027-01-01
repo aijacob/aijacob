@@ -81,17 +81,17 @@ On the side I research LLMs, how brands show up in AI answers, and digital wellb
 <!-- Tool tables below are rebuilt daily by .github/workflows/update-readme.yml. Edit profile.config.json, not this block. -->
 <!-- TOOLS:START -->
 
-<details>
+<details open>
 <summary><b>Tools for marketers</b> (12 repos)</summary>
 
 | Repo | What it does | Stars |
 |---|---|---|
-| [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice | ★ 10 |
-| [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? | ★ 7 |
-| [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit | ★ 5 |
-| [adrizz](https://github.com/aijacob/adrizz) | Ten ad styles your coding agent can draw entirely in code, in 35 languages. No image model, no API key | ★ 5 |
-| [doesitclick](https://github.com/aijacob/doesitclick) | Press every button, load every page, see what breaks. Real-browser checks for web pages as an agent skill, CLI and... | ★ 5 |
-| [dhad](https://github.com/aijacob/dhad) | Finds what breaks Arabic websites and fixes what it safely can | ★ 4 |
+| [unbot](https://github.com/aijacob/unbot) | Scores writing 0 to 100 for AI tells and rewrites it in your voice | ★ 11 |
+| [citable](https://github.com/aijacob/citable) | GEO audit: can ChatGPT, Perplexity, Claude and Gemini crawl, read and cite your site? | ★ 8 |
+| [adproof](https://github.com/aijacob/adproof) | Ad copy linter for Meta, Google, LinkedIn and TikTok: limits, policy risk, hooks and CTA fit | ★ 6 |
+| [adrizz](https://github.com/aijacob/adrizz) | Ten ad styles your coding agent can draw entirely in code, in 35 languages. No image model, no API key | ★ 6 |
+| [doesitclick](https://github.com/aijacob/doesitclick) | Press every button, load every page, see what breaks. Real-browser checks for web pages as an agent skill, CLI and... | ★ 6 |
+| [dhad](https://github.com/aijacob/dhad) | Finds what breaks Arabic websites and fixes what it safely can | ★ 5 |
 | [hoistline](https://github.com/aijacob/hoistline) | Checks your link previews as every real crawler sees them | ★ 4 |
 | [offing](https://github.com/aijacob/offing) | Watches competitor pricing, headlines, offers, CTAs and pixels | ★ 4 |
 | [onbrand](https://github.com/aijacob/onbrand) | Learns how your brand writes and keeps every draft on it | ★ 4 |
@@ -106,10 +106,12 @@ On the side I research LLMs, how brands show up in AI answers, and digital wellb
 
 | Repo | What it does | Stars |
 |---|---|---|
+| [ada](https://github.com/aijacob/ada) | A multi-agent companion made of light, with long-term memory, voice and an offline mode | ★ 6 |
 | [agentpulse](https://github.com/aijacob/agentpulse) | Self-hosted observability for AI agents and LLM apps | ★ 6 |
+| [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs | ★ 6 |
 | [unslop-kit](https://github.com/aijacob/unslop-kit) | 28 free Claude Code skills that find and fix AI-looking UI and copy | ★ 6 |
-| [ada](https://github.com/aijacob/ada) | A multi-agent companion made of light, with long-term memory, voice and an offline mode | ★ 5 |
-| [nemesis](https://github.com/aijacob/nemesis) | AI security agent: scans, verifies and fixes findings as tested PRs | ★ 5 |
+| [nocap](https://github.com/aijacob/nocap) | Security scanner for AI agent skills, plugins and MCP servers. Is that Claude, Cursor or Codex skill safe to install?... | ★ 5 |
+| [nogif](https://github.com/aijacob/nogif) | Turn terminal commands into an animated SVG for your README. Runs your real commands, follows light and dark mode, and... | ★ 5 |
 | [optrix](https://github.com/aijacob/optrix) | Twelve least-privilege Claude Code helpers with a guard written in code | ★ 5 |
 | [sigil](https://github.com/aijacob/sigil) | Agent teams for Claude Code that prove their work, with receipts, review and a kill switch | ★ 5 |
 | [tokenpulse](https://github.com/aijacob/tokenpulse) | Real limits and token counts for Claude, ChatGPT, Gemini, Grok, Claude Code and Codex | ★ 5 |
@@ -120,8 +122,6 @@ On the side I research LLMs, how brands show up in AI answers, and digital wellb
 | [chartcrime](https://github.com/aijacob/chartcrime) | Misleading chart checker for PowerPoint, Excel and Word. Finds truncated axes, 3-D pies, slices over 100% and wrong... | ★ 4 |
 | [forgetmeknot](https://github.com/aijacob/forgetmeknot) | Encrypted, local-first memory for AI agents. No server, no API key, no poisoned memories | ★ 4 |
 | [handoff](https://github.com/aijacob/handoff) | Restores your coding agent's context after /clear, compaction or a closed session | ★ 4 |
-| [nocap](https://github.com/aijacob/nocap) | Security scanner for AI agent skills, plugins and MCP servers. Is that Claude, Cursor or Codex skill safe to install?... | ★ 4 |
-| [nogif](https://github.com/aijacob/nogif) | Turn terminal commands into an animated SVG for your README. Runs your real commands, follows light and dark mode, and... | ★ 4 |
 | [receipts](https://github.com/aijacob/receipts) | Makes coding agents show proof before they claim "done" | ★ 4 |
 | [sellfirst](https://github.com/aijacob/sellfirst) | Validate a startup idea before you build it. Claude skill, plugin and CLI that locks a demand test (landing page smoke... | ★ 4 |
 | [skillissue](https://github.com/aijacob/skillissue) | Malware scanner for AI agent skills and plugins. Is that Claude, Codex or Cursor skill safe to install? Finds prompt... | ★ 4 |
@@ -144,9 +144,9 @@ On the side I research LLMs, how brands show up in AI answers, and digital wellb
 | [berthpass](https://github.com/aijacob/berthpass) | Self-hosted OTP by email, WhatsApp and SMS, with SDKs and WordPress and Shopify plugins | ★ 5 |
 | [flexit](https://github.com/aijacob/flexit) | Turns any project into a launch video with voiceover, music, subtitles and every social format | ★ 5 |
 | [golive](https://github.com/aijacob/golive) | One command that scores your site for launch day: go or no-go, with fixes | ★ 5 |
+| [preflight](https://github.com/aijacob/preflight) | Pre-launch security audit for AI-built apps | ★ 5 |
 | [wakebook](https://github.com/aijacob/wakebook) | Turns git history into a changelog, release notes and launch posts | ★ 5 |
 | [figurehead](https://github.com/aijacob/figurehead) | Launch readiness audit for GitHub repos: README, metadata, community files, releases and CI | ★ 4 |
-| [preflight](https://github.com/aijacob/preflight) | Pre-launch security audit for AI-built apps | ★ 4 |
 | [gotghosted](https://github.com/aijacob/gotghosted) | See what your website looks like when a third-party service goes down. Cuts off Cloudflare, Google Fonts, Stripe, your... | ★ 3 |
 
 </details>

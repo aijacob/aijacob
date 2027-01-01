@@ -1,8 +1,8 @@
 {
  "tools": 54,
- "stars": 246,
- "commits12m": 962,
- "pulls": 311,
+ "stars": 257,
+ "commits12m": 963,
+ "pulls": 314,
  "streak": {
   "current": 4,
   "longest": 19
@@ -11,58 +11,58 @@
   {
    "name": "JavaScript",
    "color": "#f1e05a",
-   "size": 600
+   "size": 14583541
   },
   {
    "name": "TypeScript",
    "color": "#3178c6",
-   "size": 274
+   "size": 6642828
   },
   {
    "name": "Python",
    "color": "#3572A5",
-   "size": 56
+   "size": 1360900
   },
   {
    "name": "HTML",
    "color": "#e34c26",
-   "size": 25
+   "size": 603737
   },
   {
    "name": "CSS",
    "color": "#663399",
-   "size": 25
+   "size": 595084
   },
   {
    "name": "Go",
    "color": "#00ADD8",
-   "size": 21
+   "size": 500873
   }
  ],
  "commits": [
   {
-   "repo": "unbot",
-   "message": "Score headings on their own"
+   "repo": "ada",
+   "message": "ADA 1.12.0"
   },
   {
-   "repo": "throwshade",
-   "message": "Read shadows on dark pages"
+   "repo": "optrix",
+   "message": "Make the tests run on Windows"
   },
   {
    "repo": "dhad",
-   "message": "Flag mirrored icons in RTL"
+   "message": "Update a development dependency with a known vulnerability"
   },
   {
-   "repo": "forgetmeknot",
-   "message": "Encrypt the index at rest"
+   "repo": "pagelift",
+   "message": "CI: read-only token"
   },
   {
-   "repo": "readornah",
-   "message": "Skip lockfiles in the quiz"
+   "repo": "onbrand",
+   "message": "CI: read-only token"
   },
   {
-   "repo": "sus",
-   "message": "Explain shortened links"
+   "repo": "hollr",
+   "message": "CI: read-only token"
   }
  ],
  "weeks": [
@@ -88,43 +88,43 @@
   },
   {
    "start": "2026-02-01",
-   "count": 0
+   "count": 1
   },
   {
    "start": "2026-02-08",
-   "count": 3
+   "count": 0
   },
   {
    "start": "2026-02-15",
-   "count": 20
+   "count": 0
   },
   {
    "start": "2026-02-22",
-   "count": 20
+   "count": 0
   },
   {
    "start": "2026-03-01",
-   "count": 3
+   "count": 0
   },
   {
    "start": "2026-03-08",
-   "count": 8
+   "count": 0
   },
   {
    "start": "2026-03-15",
-   "count": 20
+   "count": 0
   },
   {
    "start": "2026-03-22",
-   "count": 12
+   "count": 0
   },
   {
    "start": "2026-03-29",
-   "count": 5
+   "count": 0
   },
   {
    "start": "2026-04-05",
-   "count": 20
+   "count": 0
   },
   {
    "start": "2026-04-12",
@@ -132,7 +132,7 @@
   },
   {
    "start": "2026-04-19",
-   "count": 20
+   "count": 0
   },
   {
    "start": "2026-04-26",
@@ -140,79 +140,79 @@
   },
   {
    "start": "2026-05-03",
-   "count": 12
+   "count": 0
   },
   {
    "start": "2026-05-10",
-   "count": 8
+   "count": 0
   },
   {
    "start": "2026-05-17",
-   "count": 20
+   "count": 0
   },
   {
    "start": "2026-05-24",
-   "count": 3
+   "count": 0
   },
   {
    "start": "2026-05-31",
-   "count": 3
+   "count": 0
   },
   {
    "start": "2026-06-07",
-   "count": 5
+   "count": 0
   },
   {
    "start": "2026-06-14",
-   "count": 12
+   "count": 0
   },
   {
    "start": "2026-06-21",
-   "count": 20
+   "count": 0
   },
   {
    "start": "2026-06-28",
-   "count": 20
+   "count": 0
   },
   {
    "start": "2026-07-05",
-   "count": 12
+   "count": 0
   },
   {
    "start": "2026-07-12",
-   "count": 12
+   "count": 0
   },
   {
    "start": "2026-07-19",
-   "count": 5
+   "count": 0
   },
   {
    "start": "2026-07-26",
-   "count": 3
+   "count": 0
   },
   {
    "start": "2026-08-02",
-   "count": 3
+   "count": 0
   },
   {
    "start": "2026-08-09",
-   "count": 5
+   "count": 0
   },
   {
    "start": "2026-08-16",
-   "count": 3
+   "count": 0
   },
   {
    "start": "2026-08-23",
-   "count": 20
+   "count": 0
   },
   {
    "start": "2026-08-30",
-   "count": 12
+   "count": 0
   },
   {
    "start": "2026-09-06",
-   "count": 5
+   "count": 0
   },
   {
    "start": "2026-09-13",
@@ -220,7 +220,7 @@
   },
   {
    "start": "2026-09-20",
-   "count": 5
+   "count": 0
   },
   {
    "start": "2026-09-27",
@@ -228,11 +228,11 @@
   },
   {
    "start": "2026-10-04",
-   "count": 3
+   "count": 94
   },
   {
    "start": "2026-10-11",
-   "count": 20
+   "count": 44
   },
   {
    "start": "2026-10-18",
@@ -240,43 +240,43 @@
   },
   {
    "start": "2026-10-25",
-   "count": 8
-  },
-  {
-   "start": "2026-11-01",
    "count": 0
   },
   {
+   "start": "2026-11-01",
+   "count": 37
+  },
+  {
    "start": "2026-11-08",
-   "count": 8
+   "count": 40
   },
   {
    "start": "2026-11-15",
-   "count": 241
+   "count": 16
   },
   {
    "start": "2026-11-22",
-   "count": 272
+   "count": 1
   },
   {
    "start": "2026-11-29",
-   "count": 304
+   "count": 0
   },
   {
    "start": "2026-12-06",
-   "count": 219
+   "count": 293
   },
   {
    "start": "2026-12-13",
-   "count": 302
+   "count": 234
   },
   {
    "start": "2026-12-20",
-   "count": 321
+   "count": 627
   },
   {
    "start": "2026-12-27",
-   "count": 229
+   "count": 377
   }
  ]
 }
