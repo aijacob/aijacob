@@ -1,6 +1,6 @@
 {
   "lamp": {
-    "on": true
+    "on": false
   },
   "plant": {
     "level": 5,
@@ -11,13 +11,14 @@
     "fedAt": "2027-01-02T00:45:28.912Z"
   },
   "log": {
-    "total": 1,
+    "total": 2,
     "recent": [
+      "CyberZenithX",
       "aijacob"
     ]
   },
   "last": {
     "login": "CyberZenithX",
-    "did": "watered the plant"
+    "did": "flipped the lamp"
   }
 }
