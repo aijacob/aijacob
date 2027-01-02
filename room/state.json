@@ -3,8 +3,8 @@
     "on": true
   },
   "plant": {
-    "level": 4,
-    "wateredAt": "2027-01-01T08:36:23.510Z",
+    "level": 5,
+    "wateredAt": "2027-01-02T00:45:56.224Z",
     "wiltedAt": "2027-01-01T08:34:11.940Z"
   },
   "cat": {
@@ -18,6 +18,6 @@
   },
   "last": {
     "login": "CyberZenithX",
-    "did": "fed the cat"
+    "did": "watered the plant"
   }
 }
