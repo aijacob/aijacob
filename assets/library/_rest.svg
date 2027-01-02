@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 56" width="136" height="224" preserveAspectRatio="none" role="img" aria-label="A globe at the end of the shelf" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 56" width="68" height="224" preserveAspectRatio="none" role="img" aria-label="A globe at the end of the shelf" shape-rendering="crispEdges">
 <title>A globe at the end of the shelf</title>
 <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x="0" y="0" width="34" height="56" fill="#23160F"/>
-<rect x="0" y="0" width="34" height="1.6" fill="#150D09"/>
-<rect x="0" y="52" width="34" height="2.6" fill="#96603C"/>
-<rect x="0" y="54.6" width="34" height="1.4" fill="#56331F"/>
-<g shape-rendering="geometricPrecision"><circle cx="17" cy="39" r="6" fill="#2F7FA8"/><path d="M13 36l3-2 3 1-1 3-3 1zM17 41l3-2 2 1-2 3.5-2 .5z" fill="#3E9B5B"/><path d="M22.5 33a8 8 0 0 1-5.500 13.8" fill="none" stroke="#D9A441" stroke-width="1"/></g><path d="M16.3 46h1.400v4h-1.400zM13 50h8v2h-8z" fill="#9C6F22"/>
+<rect x="0" y="0" width="17" height="56" fill="#23160F"/>
+<rect x="0" y="0" width="17" height="1.6" fill="#150D09"/>
+<rect x="0" y="52" width="17" height="2.6" fill="#96603C"/>
+<rect x="0" y="54.6" width="17" height="1.4" fill="#56331F"/>
+<g shape-rendering="geometricPrecision"><circle cx="8.5" cy="39" r="6" fill="#2F7FA8"/><path d="M4.5 36l3-2 3 1-1 3-3 1zM8.5 41l3-2 2 1-2 3.5-2 .5z" fill="#3E9B5B"/><path d="M14 33a8 8 0 0 1-5.500 13.8" fill="none" stroke="#D9A441" stroke-width="1"/></g><path d="M7.8 46h1.400v4h-1.400zM4.5 50h8v2h-8z" fill="#9C6F22"/>
 </svg>

@@ -1,45 +1,49 @@
 {
- "tools": 54,
- "stars": 257,
- "commits12m": 965,
- "pulls": 323,
+ "tools": 55,
+ "stars": 258,
+ "commits12m": 979,
+ "pulls": 329,
  "streak": {
-  "current": 5,
+  "current": 6,
   "longest": 19
  },
  "languages": [
   {
    "name": "JavaScript",
    "color": "#f1e05a",
-   "size": 14583541
+   "size": 14664695
   },
   {
    "name": "TypeScript",
    "color": "#3178c6",
-   "size": 6642828
+   "size": 7082659
   },
   {
    "name": "Python",
    "color": "#3572A5",
-   "size": 1360900
+   "size": 1363705
+  },
+  {
+   "name": "Kotlin",
+   "color": "#A97BFF",
+   "size": 1133096
   },
   {
    "name": "HTML",
    "color": "#e34c26",
-   "size": 603737
+   "size": 625998
   },
   {
    "name": "CSS",
    "color": "#663399",
    "size": 595084
-  },
-  {
-   "name": "Go",
-   "color": "#00ADD8",
-   "size": 500873
   }
  ],
  "commits": [
+  {
+   "repo": "larch",
+   "message": "Public page and privacy policy"
+  },
   {
    "repo": "ada",
    "message": "Face to face: framing, a camera that sways, clothes, places, a clock,..."
@@ -59,18 +63,10 @@
   {
    "repo": "flexit",
    "message": "Give the plugin the same version as the package"
-  },
-  {
-   "repo": "nemesis",
-   "message": "Stop on mistyped options, and name a real release of the Action"
   }
  ],
- "contributions12m": 1785,
+ "contributions12m": 1813,
  "days": [
-  {
-   "date": "2026-10-24",
-   "count": 0
-  },
   {
    "date": "2026-10-25",
    "count": 0
@@ -345,7 +341,11 @@
   },
   {
    "date": "2027-01-01",
-   "count": 21
+   "count": 36
+  },
+  {
+   "date": "2027-01-02",
+   "count": 13
   }
  ]
 }
