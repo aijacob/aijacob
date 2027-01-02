@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 34 25 52" width="100" height="208" preserveAspectRatio="none" role="img" aria-label="A desk lamp, switched off" shape-rendering="crispEdges">
+<title>A desk lamp, switched off</title>
+<style>
+.cord{animation:cord 4s ease-in-out infinite;transform-origin:88px 64px}
+@keyframes cord{50%{transform:rotate(5deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="60" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="72" y="0" width="12" height="105" fill="#182233"/>
+<rect x="72" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="84" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="84" y="0" width="0.6" height="105" fill="#131B29"/>
+<g shape-rendering="geometricPrecision"><circle cx="82.5" cy="44.5" r="7.5" fill="#9C6F22"/><circle cx="82.5" cy="44.5" r="6.6" fill="#D9A441"/>
+<g transform="rotate(176.7 82.5 44.5)"><path d="M76.8 44.5a5.7 5.7 0 0 1 11.4 0z" fill="#8CCBF0"/><path d="M76.8 44.5a5.7 5.7 0 0 0 11.4 0z" fill="#141D40"/><circle cx="82.5" cy="41.7" r="1.5" fill="#FFD56B"/><circle cx="82.5" cy="47.3" r="1.4" fill="#F1EDE3"/><circle cx="83.2" cy="46.9" r="1.2" fill="#141D40"/></g><path d="M81.5 37h2l-1 2.6z" fill="#E5242B"/></g>
+<rect x="77" y="84" width="11" height="2" fill="#9C6F22"/>
+<rect x="81.7" y="64" width="1.6" height="20" fill="#D9A441"/>
+<path d="M78 54H87L91 64H74z" fill="#6E6654"/><path d="M74.4 63H90.6L91 64H74z" fill="#4E483B"/>
+<path d="M0 0H240V126H0zM8 40V79H64V40zM99 42V77H161V42z" fill-rule="evenodd" fill="#05070F" opacity="0.470"/>
+<path d="M100 81H160L168 86H92z" fill="#8FD3A8" opacity=".07"/>
+<g class="cord"><rect x="87.7" y="64" width=".6" height="7" fill="#9C6F22"/><rect x="87" y="71" width="2" height="2" fill="#E5242B"/></g>
+<rect x="73.5" y="75" width="18.5" height="7.5" fill="#F1EDE3"/>
+<path transform="translate(76 77)" d="M0 0h0.5v3.5h-0.5zM0.5 3h0.5v0.5h-0.5zM1 3h0.5v0.5h-0.5zM1.5 3h0.5v0.5h-0.5zM2 3h0.5v0.5h-0.5zM3 0h0.5v0.5h-0.5zM3 3h0.5v0.5h-0.5zM3.5 0h0.5v3.5h-0.5zM4 0h0.5v0.5h-0.5zM4 3h0.5v0.5h-0.5zM5 0.5h0.5v2.5h-0.5zM5.5 0h0.5v0.5h-0.5zM5.5 3h0.5v0.5h-0.5zM6 0h0.5v0.5h-0.5zM6 3h0.5v0.5h-0.5zM6.5 0h0.5v0.5h-0.5zM6.5 2h0.5v0.5h-0.5zM6.5 3h0.5v0.5h-0.5zM7 0h0.5v1h-0.5zM7 2h0.5v1.5h-0.5zM8 0h0.5v3.5h-0.5zM8.5 1.5h0.5v0.5h-0.5zM9 1.5h0.5v0.5h-0.5zM9.5 1.5h0.5v0.5h-0.5zM10 0h0.5v3.5h-0.5zM11 0h0.5v1h-0.5zM11.5 0h0.5v0.5h-0.5zM12 0h0.5v3.5h-0.5zM12.5 0h0.5v0.5h-0.5zM13 0h0.5v1h-0.5z" fill="#0B0D14" shape-rendering="geometricPrecision"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="168 86 21 40" width="84" height="160" preserveAspectRatio="none" role="img" aria-label="A red telephone" shape-rendering="crispEdges">
+<title>A red telephone</title>
+<style>
+.ring{animation:ring 7s linear infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes ring{0%,80%,100%{transform:none}82%,86%,90%,94%{transform:translateY(-.6px) rotate(-5deg)}84%,88%,92%,96%{transform:translateY(-.6px) rotate(5deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="168" y="0" width="12" height="105" fill="#182233"/>
+<rect x="168" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="180" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="180" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="0" y="105" width="240" height="3" fill="#56331F"/>
+<rect x="0" y="108" width="240" height="18" fill="#3A2A22"/>
+<rect x="156" y="113" width="49" height="0.8" fill="#2E211B"/>
+<rect x="130" y="119" width="49" height="0.8" fill="#2E211B"/>
+<rect x="182" y="119" width="49" height="0.8" fill="#2E211B"/>
+<rect x="144" y="124.5" width="49" height="0.8" fill="#2E211B"/>
+<rect x="70" y="86" width="102" height="2.8" fill="#96603C"/>
+<rect x="70" y="88.8" width="102" height="2.6" fill="#7A4B2E"/>
+<rect x="173" y="108" width="2" height="11" fill="#56331F"/>
+<rect x="183.5" y="108" width="2" height="11" fill="#56331F"/>
+<rect x="170.5" y="106.5" width="17.5" height="2" fill="#96603C"/>
+<rect x="171.5" y="108.5" width="15.5" height="1" fill="#7A4B2E"/>
+<g transform="translate(171.7 98.5)"><path fill="#8E151B" d="M4 0h1v1h-1zM10 0h1v1h-1zM0 7h15v1h-15z"/><path fill="#D3222A" d="M3 1h9v1h-9zM2 2h11v1h-11zM2 3h11v1h-11zM1 4h13v1h-13zM1 5h13v1h-13zM1 6h13v1h-13z"/></g>
+<g shape-rendering="geometricPrecision"><circle cx="179.2" cy="102.6" r="2.8" fill="#F1EDE3"/><g fill="#0B0D14"><circle cx="180.72" cy="103.47" r=".42"/><circle cx="180.94" cy="102.42" r=".42"/><circle cx="180.50" cy="101.43" r=".42"/><circle cx="179.56" cy="100.89" r=".42"/><circle cx="178.49" cy="101.00" r=".42"/><circle cx="177.68" cy="101.72" r=".42"/><circle cx="177.46" cy="102.78" r=".42"/><circle cx="177.90" cy="103.77" r=".42"/><circle cx="178.84" cy="104.31" r=".42"/></g><circle cx="179.2" cy="102.6" r=".8" fill="#D3222A"/></g>
+<g class="ring"><g transform="translate(171.7 97.3)"><path fill="#D3222A" d="M2 0h11v1h-11zM1 1h13v1h-13z"/><path fill="#8E151B" d="M1 2h3v1h-3zM11 2h3v1h-3z"/></g></g>
+<path d="M0 0H240V126H0zM8 40V79H64V40zM99 42V77H161V42z" fill-rule="evenodd" fill="#05070F" opacity="0.470"/>
+<rect x="172" y="87.8" width="16.5" height="7.5" fill="#F1EDE3"/>
+<path d="M178 95.3h3l-1.5 2z" fill="#F1EDE3"/>
+<path transform="translate(174.5 89.8)" d="M0 0.5h0.5v2.5h-0.5zM0.5 0h0.5v0.5h-0.5zM0.5 3h0.5v0.5h-0.5zM1 0h0.5v0.5h-0.5zM1 3h0.5v0.5h-0.5zM1.5 0h0.5v0.5h-0.5zM1.5 3h0.5v0.5h-0.5zM2 0.5h0.5v0.5h-0.5zM2 2.5h0.5v0.5h-0.5zM3 1h0.5v2.5h-0.5zM3.5 0.5h0.5v0.5h-0.5zM3.5 2h0.5v0.5h-0.5zM4 0h0.5v0.5h-0.5zM4 2h0.5v0.5h-0.5zM4.5 0.5h0.5v0.5h-0.5zM4.5 2h0.5v0.5h-0.5zM5 1h0.5v2.5h-0.5zM6 0h0.5v3.5h-0.5zM6.5 3h0.5v0.5h-0.5zM7 3h0.5v0.5h-0.5zM7.5 3h0.5v0.5h-0.5zM8 3h0.5v0.5h-0.5zM9 0h0.5v3.5h-0.5zM9.5 3h0.5v0.5h-0.5zM10 3h0.5v0.5h-0.5zM10.5 3h0.5v0.5h-0.5zM11 3h0.5v0.5h-0.5z" fill="#0B0D14" shape-rendering="geometricPrecision"/>
+<rect x="0" y="125" width="240" height="1" fill="#0B0D14"/>
+</svg>

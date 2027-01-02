@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="140 86 28 40" width="112" height="160" preserveAspectRatio="none" role="img" aria-label="An Old Port crate" shape-rendering="crispEdges">
+<title>An Old Port crate</title>
+<style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="132" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="144" y="0" width="12" height="105" fill="#182233"/>
+<rect x="144" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="156" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="156" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="0" y="105" width="240" height="3" fill="#56331F"/>
+<rect x="0" y="108" width="240" height="18" fill="#3A2A22"/>
+<rect x="104" y="113" width="49" height="0.8" fill="#2E211B"/>
+<rect x="156" y="113" width="49" height="0.8" fill="#2E211B"/>
+<rect x="130" y="119" width="49" height="0.8" fill="#2E211B"/>
+<rect x="92" y="124.5" width="49" height="0.8" fill="#2E211B"/>
+<rect x="144" y="124.5" width="49" height="0.8" fill="#2E211B"/>
+<rect x="142.5" y="100" width="21" height="16" fill="#7A4B2E"/>
+<rect x="142.5" y="100" width="21" height="1.5" fill="#96603C"/>
+<rect x="142.5" y="108" width="21" height="0.8" fill="#56331F"/>
+<rect x="142.5" y="114.5" width="21" height="1.5" fill="#56331F"/>
+<path transform="translate(.6 0)" d="M152 103h1v3.8h-1zM150.5 104h4v.7h-4zM149.5 105.5h.8v1h1.7v.800h-2.5zM154.7 105.5h.8v1.8h-2.5v-.800h1.7z" fill="#F1EDE3" opacity=".8"/>
+<path transform="translate(144 110.1)" d="M0 0.4h0.4v2h-0.4zM0.4 0h0.4v0.4h-0.4zM0.4 2.4h0.4v0.4h-0.4zM0.8 0h0.4v0.4h-0.4zM0.8 2.4h0.4v0.4h-0.4zM1.2 0h0.4v0.4h-0.4zM1.2 2.4h0.4v0.4h-0.4zM1.6 0.4h0.4v2h-0.4zM2.4 0h0.4v2.8h-0.4zM2.8 2.4h0.4v0.4h-0.4zM3.2 2.4h0.4v0.4h-0.4zM3.6 2.4h0.4v0.4h-0.4zM4 2.4h0.4v0.4h-0.4zM4.8 0h0.4v2.8h-0.4zM5.2 0h0.4v0.4h-0.4zM5.2 2.4h0.4v0.4h-0.4zM5.6 0h0.4v0.4h-0.4zM5.6 2.4h0.4v0.4h-0.4zM6 0h0.4v0.4h-0.4zM6 2.4h0.4v0.4h-0.4zM6.4 0.4h0.4v2h-0.4zM8.8 0h0.4v2.8h-0.4zM9.2 0h0.4v0.4h-0.4zM9.2 1.2h0.4v0.4h-0.4zM9.6 0h0.4v0.4h-0.4zM9.6 1.2h0.4v0.4h-0.4zM10 0h0.4v0.4h-0.4zM10 1.2h0.4v0.4h-0.4zM10.4 0.4h0.4v0.8h-0.4zM11.2 0.4h0.4v2h-0.4zM11.6 0h0.4v0.4h-0.4zM11.6 2.4h0.4v0.4h-0.4zM12 0h0.4v0.4h-0.4zM12 2.4h0.4v0.4h-0.4zM12.4 0h0.4v0.4h-0.4zM12.4 2.4h0.4v0.4h-0.4zM12.8 0.4h0.4v2h-0.4zM13.6 0h0.4v2.8h-0.4zM14 0h0.4v0.4h-0.4zM14 1.2h0.4v0.4h-0.4zM14.4 0h0.4v0.4h-0.4zM14.4 1.2h0.4v0.8h-0.4zM14.8 0h0.4v0.4h-0.4zM14.8 1.2h0.4v0.4h-0.4zM14.8 2h0.4v0.4h-0.4zM15.2 0.4h0.4v0.8h-0.4zM15.2 2.4h0.4v0.4h-0.4zM16 0h0.4v0.8h-0.4zM16.4 0h0.4v0.4h-0.4zM16.8 0h0.4v2.8h-0.4zM17.2 0h0.4v0.4h-0.4zM17.6 0h0.4v0.8h-0.4z" fill="#F1EDE3" shape-rendering="geometricPrecision"/>
+<rect x="164.5" y="90" width="3.5" height="26" fill="#56331F"/>
+<rect x="70" y="86" width="102" height="2.8" fill="#96603C"/>
+<rect x="70" y="88.8" width="102" height="2.6" fill="#7A4B2E"/>
+<path d="M0 0H240V126H0zM8 40V79H64V40zM99 42V77H161V42z" fill-rule="evenodd" fill="#05070F" opacity="0.470"/>
+<path d="M100 81H160L168 86H92z" fill="#8FD3A8" opacity=".07"/>
+<rect x="0" y="125" width="240" height="1" fill="#0B0D14"/>
+</svg>

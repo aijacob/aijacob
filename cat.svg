@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="189 86 51 40" width="204" height="160" preserveAspectRatio="none" role="img" aria-label="The office cat" shape-rendering="crispEdges">
+<title>The office cat</title>
+<style>
+.z{opacity:.9;animation:z 3.6s linear infinite}
+@keyframes z{0%{opacity:0;transform:translate(0,2px)}30%{opacity:.9}100%{opacity:0;transform:translate(4px,-8px)}}
+.breath{animation:breath 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes breath{50%{transform:scaleY(.95)}}
+.tail{animation:tail 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:0 100%}
+@keyframes tail{50%{transform:rotate(14deg)}}
+.lid{opacity:0;animation:lid 5s steps(1) infinite}
+@keyframes lid{94%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="180" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="192" y="0" width="12" height="105" fill="#182233"/>
+<rect x="192" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="204" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="204" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="216" y="0" width="12" height="105" fill="#182233"/>
+<rect x="216" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="228" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="228" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="0" y="105" width="240" height="3" fill="#56331F"/>
+<rect x="0" y="108" width="240" height="18" fill="#3A2A22"/>
+<rect x="156" y="113" width="49" height="0.8" fill="#2E211B"/>
+<rect x="208" y="113" width="32" height="0.8" fill="#2E211B"/>
+<rect x="182" y="119" width="49" height="0.8" fill="#2E211B"/>
+<rect x="234" y="119" width="6" height="0.8" fill="#2E211B"/>
+<rect x="144" y="124.5" width="49" height="0.8" fill="#2E211B"/>
+<rect x="196" y="124.5" width="44" height="0.8" fill="#2E211B"/>
+<path d="M221 115h12l-1.5 4.5h-9z" fill="#E5242B"/><path d="M221 114.5h12v1h-12z" fill="#F0585D"/><path d="M222.5 113.5h9v1h-9zM224 112.7h5v1h-5z" fill="#9A6236"/>
+<path class="tail" d="M210 117h4v-6h1v-3h2v4h-1v7h-6z" fill="#D98A45"/>
+<g transform="translate(196 101.5)"><path fill="#D98A45" d="M4 0h1v1h-1zM9 0h1v1h-1zM3 1h2v1h-2zM9 1h2v1h-2zM3 2h1v1h-1zM10 2h1v1h-1zM9 11h3v1h-3zM8 12h5v1h-5zM8 13h5v1h-5zM9 14h3v1h-3z"/><path fill="#EFE6D6" d="M5 1h1v1h-1zM8 1h1v1h-1zM4 2h6v1h-6zM3 3h8v1h-8zM3 4h1v1h-1zM5 4h4v1h-4zM10 4h1v1h-1zM3 5h1v1h-1zM5 5h4v1h-4zM10 5h1v1h-1zM3 6h3v1h-3zM8 6h3v1h-3zM4 7h6v1h-6zM3 9h9v1h-9zM2 10h11v1h-11zM2 11h7v1h-7zM12 11h3v1h-3zM2 12h6v1h-6zM13 12h2v1h-2zM2 13h6v1h-6zM13 13h2v1h-2zM2 14h2v1h-2zM5 14h4v1h-4zM12 14h3v1h-3zM2 15h2v1h-2zM5 15h10v1h-10zM2 16h2v1h-2zM5 16h10v1h-10zM1 17h3v1h-3zM5 17h10v1h-10z"/><path fill="#20242E" d="M4 4h1v1h-1zM9 4h1v1h-1zM4 5h1v1h-1zM9 5h1v1h-1z"/><path fill="#D9827A" d="M6 6h2v1h-2z"/><path fill="#E5242B" d="M4 8h4v1h-4zM9 8h1v1h-1z"/><path fill="#FFD56B" d="M8 8h1v1h-1z"/><path fill="#C9BCA6" d="M4 14h1v1h-1zM4 15h1v1h-1zM4 16h1v1h-1zM4 17h1v1h-1z"/></g>
+<path class="lid" d="M200 105.5h1v2h-1zM205 105.5h1v2h-1z" fill="#EFE6D6"/>
+<path d="M0 0H240V126H0zM8 40V79H64V40zM99 42V77H161V42z" fill-rule="evenodd" fill="#05070F" opacity="0.470"/>
+<rect x="0" y="125" width="240" height="1" fill="#0B0D14"/>
+<rect x="239" y="0" width="1" height="126" fill="#0B0D14"/>
+</svg>

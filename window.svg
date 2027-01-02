@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 34 70 52" width="280" height="208" preserveAspectRatio="none" role="img" aria-label="A window over Dubai, 20 degrees and clear night at 00:09" shape-rendering="crispEdges">
+<title>A window over Dubai, 20 degrees and clear night at 00:09</title>
+<style>
+.dhow{transform:translateX(18px);animation:sail 46s linear infinite}
+@keyframes sail{0%{transform:translateX(18px)}52%{transform:translateX(66px)}52.01%{transform:translateX(-14px)}100%{transform:translateX(18px)}}
+.bob{animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(.6px)}}
+@keyframes drift{0%{transform:translateX(0)}60%{transform:translateX(64px)}60.01%{transform:translateX(-42px)}100%{transform:translateX(0)}}
+.glint{animation:glint 2.4s steps(2) infinite}
+@keyframes glint{50%{transform:translateX(2px)}}
+.haze{animation:haze 24s ease-in-out infinite}
+@keyframes haze{50%{transform:translateX(6px)}}
+@keyframes fall{to{transform:translate(-6px,39px)}}
+.bolt{opacity:0;animation:bolt 9s linear infinite}
+@keyframes bolt{0%,60%{opacity:0}61%,63%{opacity:.9}66%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="12" height="105" fill="#182233"/>
+<rect x="0" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="12" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="12" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="24" y="0" width="12" height="105" fill="#182233"/>
+<rect x="24" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="36" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="36" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="48" y="0" width="12" height="105" fill="#182233"/>
+<rect x="48" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="60" y="0" width="12" height="105" fill="#1B263A"/>
+<rect x="60" y="0" width="0.6" height="105" fill="#131B29"/>
+<rect x="5" y="37" width="62" height="45" fill="#56331F"/>
+<rect x="6.5" y="38.5" width="59" height="42" fill="#7A4B2E"/>
+<rect x="3" y="80.5" width="66" height="3" fill="#96603C"/>
+<rect x="3" y="83.5" width="66" height="1.2" fill="#56331F"/>
+<svg x="8" y="40" width="56" height="39" viewBox="8 40 56 39">
+<rect fill="#101a3a" x="8" y="40" width="56" height="31"/><rect fill="#1b2750" x="8" y="63" width="56" height="8" opacity=".8"/>
+<g fill="#F1EDE3" opacity="1.00"><rect x="12" y="44" width=".7" height=".7"/><rect x="19" y="49" width=".7" height=".7"/><rect x="25" y="42" width=".7" height=".7"/><rect x="33" y="52" width=".7" height=".7"/><rect x="40" y="44" width=".7" height=".7"/><rect x="52" y="47" width=".7" height=".7"/><rect x="57" y="42" width=".7" height=".7"/><rect x="61" y="53" width=".7" height=".7"/><rect x="30" y="46" width=".7" height=".7"/><rect x="55" y="55" width=".7" height=".7"/></g>
+<path transform="translate(35.2 46.0)" d="M-2-3h4v1h-2v1h-1v2h1v1h2v1h-4v-1h-1v-4h1z" fill="#F1EDE3" opacity="1.00"/>
+<g fill="#626a81" opacity=".9"></g>
+
+<path fill="#18224a" d="M8 71V65h3v-2h4v4h3v-5h3v3h3v6zM36 71v-7h3v-2h4v9zM50 71v-8h4v2h3v-4h3v5h4v5z"/>
+<path fill="#0b1230" d="M25 71V60l3.5-4v15zM30.5 71V58.5l3.5-4V71zM43.5 71v-9h1v-6h1v-6h.8v-5h.4v-3h.5v3h.4v5h.800v6h1v6h1v9zM12 71c0-6 1-11 5-15 .8 5 1 10 1 15zM17.8 56v-2h.5v17h-.5zM53 71v-4h6v4z"/>
+<g fill="#FFD98A" opacity="1.00"><rect x="11" y="66" width=".9" height=".9"/><rect x="13" y="63" width=".9" height=".9"/><rect x="19" y="67" width=".9" height=".9"/><rect x="22" y="64" width=".9" height=".9"/><rect x="27" y="61" width=".9" height=".9"/><rect x="27" y="66" width=".9" height=".9"/><rect x="32" y="60" width=".9" height=".9"/><rect x="33" y="65" width=".9" height=".9"/><rect x="39" y="66" width=".9" height=".9"/><rect x="45.5" y="60" width=".9" height=".9"/><rect x="47" y="64" width=".9" height=".9"/><rect x="46" y="55" width=".9" height=".9"/><rect x="47" y="50" width=".9" height=".9"/><rect x="52" y="66" width=".9" height=".9"/><rect x="56" y="63" width=".9" height=".9"/><rect x="58" y="67" width=".9" height=".9"/><rect x="61" y="65" width=".9" height=".9"/><rect x="16" y="60" width=".9" height=".9"/></g>
+<rect fill="#0e1a42" x="8" y="71" width="56" height="8"/>
+<g class="glint" fill="#fff" opacity="0.12"><path d="M10 73h5v.5h-5zM24 74.5h7v.5h-7zM40 72.8h4v.5h-4zM50 75.5h8v.5h-8zM14 77h6v.5h-6zM34 77.2h5v.5h-5z"/></g>
+<g class="dhow"><g class="bob"><path d="M4.5 65.5v7h.6v-7z" fill="#4A2C1B"/><path d="M5.3 65.3L11 72H5.3zM4.3 66.5V72H1.5z" fill="#F4EBD8"/><path d="M0 72.5h12.5l-1.8 2.6H2z" fill="#6B3E24"/><path d="M.3 72.5h12v.6H.3z" fill="#E5242B"/></g></g>
+
+<g fill="#8fa6c4" opacity=".75"></g>
+</svg>
+<rect x="35.2" y="40" width="1.6" height="39" fill="#7A4B2E"/>
+<rect x="8" y="57.7" width="56" height="1.3" fill="#7A4B2E"/>
+<g class="sway"><rect x="24.3" y="87.5" width="1.4" height="17.5" fill="#2C7344"/><path d="M24.5 100.5h-7.5v-1.2h-2v2h9.5z" fill="#2C7344"/><path d="M25.5 97.4h6.8v-1.2h2v2h-8.8z" fill="#3E9B5B"/><path d="M24.5 94.3h-6.1v-1.2h-2v2h8.1z" fill="#3E9B5B"/><path d="M25.5 91.2h5.4v-1.2h2v2h-7.4z" fill="#3E9B5B"/><path d="M24.5 88.1h-4.7v-1.2h-2v2h6.7z" fill="#2C7344"/><path d="M23 84.5h4v1h1v2h-1v1h-4v-1h-1v-2h1z" fill="#E5242B"/><rect x="24.2" y="85.5" width="1.6" height="1.6" fill="#FFD56B"/></g>
+<path d="M0 0H240V126H0zM8 40V79H64V40zM99 42V77H161V42z" fill-rule="evenodd" fill="#05070F" opacity="0.470"/>
+<rect x="0" y="0" width="1" height="126" fill="#0B0D14"/>
+</svg>
